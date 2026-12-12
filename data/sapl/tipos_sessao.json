@@ -1,0 +1,29 @@
+[
+  {
+    "id": 3,
+    "__str__": "Especial",
+    "link_detail_backend": "/sistema/sessao-plenaria/tipo/3",
+    "metadata": {},
+    "nome": "Especial",
+    "quorum_minimo": 15,
+    "tipo_numeracao": 11
+  },
+  {
+    "id": 2,
+    "__str__": "Extraordinária",
+    "link_detail_backend": "/sistema/sessao-plenaria/tipo/2",
+    "metadata": {},
+    "nome": "Extraordinária",
+    "quorum_minimo": 15,
+    "tipo_numeracao": 11
+  },
+  {
+    "id": 1,
+    "__str__": "Ordinária",
+    "link_detail_backend": "/sistema/sessao-plenaria/tipo/1",
+    "metadata": {},
+    "nome": "Ordinária",
+    "quorum_minimo": 15,
+    "tipo_numeracao": 11
+  }
+]

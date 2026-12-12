@@ -1,0 +1,524 @@
+[
+  {
+    "id": 23,
+    "__str__": "Albert Dickson - Presidente",
+    "link_detail_backend": "",
+    "metadata": {},
+    "parlamentar": 34,
+    "cargo": 1,
+    "mesa_diretora": 2
+  },
+  {
+    "id": 78,
+    "__str__": "Eriko Jacome - Presidente",
+    "link_detail_backend": "",
+    "metadata": {},
+    "parlamentar": 12,
+    "cargo": 1,
+    "mesa_diretora": 9
+  },
+  {
+    "id": 70,
+    "__str__": "Eriko Jacome - Presidente",
+    "link_detail_backend": "",
+    "metadata": {},
+    "parlamentar": 12,
+    "cargo": 1,
+    "mesa_diretora": 8
+  },
+  {
+    "id": 64,
+    "__str__": "Eriko Jacome - Presidente",
+    "link_detail_backend": "",
+    "metadata": {},
+    "parlamentar": 12,
+    "cargo": 1,
+    "mesa_diretora": 6
+  },
+  {
+    "id": 50,
+    "__str__": "Paulinho Freire - Presidente",
+    "link_detail_backend": "",
+    "metadata": {},
+    "parlamentar": 25,
+    "cargo": 1,
+    "mesa_diretora": 5
+  },
+  {
+    "id": 42,
+    "__str__": "Paulinho Freire - Presidente",
+    "link_detail_backend": "",
+    "metadata": {},
+    "parlamentar": 25,
+    "cargo": 1,
+    "mesa_diretora": 4
+  },
+  {
+    "id": 36,
+    "__str__": "Paulinho Freire - Presidente",
+    "link_detail_backend": "",
+    "metadata": {},
+    "parlamentar": 25,
+    "cargo": 1,
+    "mesa_diretora": 3
+  },
+  {
+    "id": 29,
+    "__str__": "Paulinho Freire - Presidente",
+    "link_detail_backend": "",
+    "metadata": {},
+    "parlamentar": 25,
+    "cargo": 1,
+    "mesa_diretora": 1
+  },
+  {
+    "id": 59,
+    "__str__": "Aldo Clemente - Primeiro-Secretário",
+    "link_detail_backend": "",
+    "metadata": {},
+    "parlamentar": 43,
+    "cargo": 3,
+    "mesa_diretora": 6
+  },
+  {
+    "id": 52,
+    "__str__": "Felipe Alves - Primeiro-Secretário",
+    "link_detail_backend": "",
+    "metadata": {},
+    "parlamentar": 14,
+    "cargo": 3,
+    "mesa_diretora": 5
+  },
+  {
+    "id": 31,
+    "__str__": "Felipe Alves - Primeiro-Secretário",
+    "link_detail_backend": "",
+    "metadata": {},
+    "parlamentar": 14,
+    "cargo": 3,
+    "mesa_diretora": 1
+  },
+  {
+    "id": 38,
+    "__str__": "Felipe Alves - Primeiro-Secretário",
+    "link_detail_backend": "",
+    "metadata": {},
+    "parlamentar": 14,
+    "cargo": 3,
+    "mesa_diretora": 3
+  },
+  {
+    "id": 44,
+    "__str__": "Felipe Alves - Primeiro-Secretário",
+    "link_detail_backend": "",
+    "metadata": {},
+    "parlamentar": 14,
+    "cargo": 3,
+    "mesa_diretora": 4
+  },
+  {
+    "id": 25,
+    "__str__": "Franklin Capistrano - Primeiro-Secretário",
+    "link_detail_backend": "",
+    "metadata": {},
+    "parlamentar": 40,
+    "cargo": 3,
+    "mesa_diretora": 2
+  },
+  {
+    "id": 80,
+    "__str__": "Kleber Fernandes - Primeiro-Secretário",
+    "link_detail_backend": "",
+    "metadata": {},
+    "parlamentar": 20,
+    "cargo": 3,
+    "mesa_diretora": 9
+  },
+  {
+    "id": 72,
+    "__str__": "Kleber Fernandes - Primeiro-Secretário",
+    "link_detail_backend": "",
+    "metadata": {},
+    "parlamentar": 20,
+    "cargo": 3,
+    "mesa_diretora": 8
+  },
+  {
+    "id": 65,
+    "__str__": "Hermes Câmara - Primeiro Vice-Presidente",
+    "link_detail_backend": "",
+    "metadata": {},
+    "parlamentar": 80,
+    "cargo": 2,
+    "mesa_diretora": 6
+  },
+  {
+    "id": 24,
+    "__str__": "Júlio Protásio - Primeiro Vice-Presidente",
+    "link_detail_backend": "",
+    "metadata": {},
+    "parlamentar": 35,
+    "cargo": 2,
+    "mesa_diretora": 2
+  },
+  {
+    "id": 51,
+    "__str__": "Klaus Araújo - Primeiro Vice-Presidente",
+    "link_detail_backend": "",
+    "metadata": {},
+    "parlamentar": 19,
+    "cargo": 2,
+    "mesa_diretora": 5
+  },
+  {
+    "id": 43,
+    "__str__": "Klaus Araújo - Primeiro Vice-Presidente",
+    "link_detail_backend": "",
+    "metadata": {},
+    "parlamentar": 19,
+    "cargo": 2,
+    "mesa_diretora": 4
+  },
+  {
+    "id": 30,
+    "__str__": "Nina Souza - Primeiro Vice-Presidente",
+    "link_detail_backend": "",
+    "metadata": {},
+    "parlamentar": 24,
+    "cargo": 2,
+    "mesa_diretora": 1
+  },
+  {
+    "id": 37,
+    "__str__": "Nina Souza - Primeiro Vice-Presidente",
+    "link_detail_backend": "",
+    "metadata": {},
+    "parlamentar": 24,
+    "cargo": 2,
+    "mesa_diretora": 3
+  },
+  {
+    "id": 71,
+    "__str__": "Robson Carvalho - Primeiro Vice-Presidente",
+    "link_detail_backend": "",
+    "metadata": {},
+    "parlamentar": 28,
+    "cargo": 2,
+    "mesa_diretora": 8
+  },
+  {
+    "id": 79,
+    "__str__": "Robson Carvalho - Primeiro Vice-Presidente",
+    "link_detail_backend": "",
+    "metadata": {},
+    "parlamentar": 28,
+    "cargo": 2,
+    "mesa_diretora": 9
+  },
+  {
+    "id": 28,
+    "__str__": "Adão Eridan - Quarto Secretário",
+    "link_detail_backend": "",
+    "metadata": {},
+    "parlamentar": 42,
+    "cargo": 6,
+    "mesa_diretora": 2
+  },
+  {
+    "id": 69,
+    "__str__": "Camila Araújo - Quarto Secretário",
+    "link_detail_backend": "",
+    "metadata": {},
+    "parlamentar": 84,
+    "cargo": 6,
+    "mesa_diretora": 6
+  },
+  {
+    "id": 41,
+    "__str__": "Chagas Catarino - Quarto Secretário",
+    "link_detail_backend": "",
+    "metadata": {},
+    "parlamentar": 6,
+    "cargo": 6,
+    "mesa_diretora": 3
+  },
+  {
+    "id": 85,
+    "__str__": "Herberth Sena - Quarto Secretário",
+    "link_detail_backend": "",
+    "metadata": {},
+    "parlamentar": 81,
+    "cargo": 6,
+    "mesa_diretora": 9
+  },
+  {
+    "id": 77,
+    "__str__": "Herberth Sena - Quarto Secretário",
+    "link_detail_backend": "",
+    "metadata": {},
+    "parlamentar": 81,
+    "cargo": 6,
+    "mesa_diretora": 8
+  },
+  {
+    "id": 35,
+    "__str__": "Julia Arruda - Quarto Secretário",
+    "link_detail_backend": "",
+    "metadata": {},
+    "parlamentar": 18,
+    "cargo": 6,
+    "mesa_diretora": 1
+  },
+  {
+    "id": 57,
+    "__str__": "Nivaldo Bacurau - Quarto Secretário",
+    "link_detail_backend": "",
+    "metadata": {},
+    "parlamentar": 87,
+    "cargo": 6,
+    "mesa_diretora": 5
+  },
+  {
+    "id": 47,
+    "__str__": "Nivaldo Bacurau - Quarto Secretário",
+    "link_detail_backend": "",
+    "metadata": {},
+    "parlamentar": 87,
+    "cargo": 6,
+    "mesa_diretora": 4
+  },
+  {
+    "id": 45,
+    "__str__": "Aroldo Alves - Segundo-Secretário",
+    "link_detail_backend": "",
+    "metadata": {},
+    "parlamentar": 2,
+    "cargo": 4,
+    "mesa_diretora": 4
+  },
+  {
+    "id": 53,
+    "__str__": "Aroldo Alves - Segundo-Secretário",
+    "link_detail_backend": "",
+    "metadata": {},
+    "parlamentar": 2,
+    "cargo": 4,
+    "mesa_diretora": 5
+  },
+  {
+    "id": 73,
+    "__str__": "Camila Araújo - Segundo-Secretário",
+    "link_detail_backend": "",
+    "metadata": {},
+    "parlamentar": 84,
+    "cargo": 4,
+    "mesa_diretora": 8
+  },
+  {
+    "id": 81,
+    "__str__": "Camila Araújo - Segundo-Secretário",
+    "link_detail_backend": "",
+    "metadata": {},
+    "parlamentar": 84,
+    "cargo": 4,
+    "mesa_diretora": 9
+  },
+  {
+    "id": 39,
+    "__str__": "Dickson Nasser Júnior - Segundo-Secretário",
+    "link_detail_backend": "",
+    "metadata": {},
+    "parlamentar": 8,
+    "cargo": 4,
+    "mesa_diretora": 3
+  },
+  {
+    "id": 33,
+    "__str__": "Dickson Nasser Júnior - Segundo-Secretário",
+    "link_detail_backend": "",
+    "metadata": {},
+    "parlamentar": 8,
+    "cargo": 4,
+    "mesa_diretora": 1
+  },
+  {
+    "id": 60,
+    "__str__": "Felipe Alves - Segundo-Secretário",
+    "link_detail_backend": "",
+    "metadata": {},
+    "parlamentar": 14,
+    "cargo": 4,
+    "mesa_diretora": 6
+  },
+  {
+    "id": 26,
+    "__str__": "Ubaldo Fernandes - Segundo-Secretário",
+    "link_detail_backend": "",
+    "metadata": {},
+    "parlamentar": 38,
+    "cargo": 4,
+    "mesa_diretora": 2
+  },
+  {
+    "id": 74,
+    "__str__": "Daniel Santiago - Segundo Vice-Presidente",
+    "link_detail_backend": "",
+    "metadata": {},
+    "parlamentar": 94,
+    "cargo": 8,
+    "mesa_diretora": 8
+  },
+  {
+    "id": 82,
+    "__str__": "Daniel Santiago - Segundo Vice-Presidente",
+    "link_detail_backend": "",
+    "metadata": {},
+    "parlamentar": 94,
+    "cargo": 8,
+    "mesa_diretora": 9
+  },
+  {
+    "id": 54,
+    "__str__": "Luciano Nascimento - Segundo Vice-Presidente",
+    "link_detail_backend": "",
+    "metadata": {},
+    "parlamentar": 79,
+    "cargo": 8,
+    "mesa_diretora": 5
+  },
+  {
+    "id": 48,
+    "__str__": "Luciano Nascimento - Segundo Vice-Presidente",
+    "link_detail_backend": "",
+    "metadata": {},
+    "parlamentar": 79,
+    "cargo": 8,
+    "mesa_diretora": 4
+  },
+  {
+    "id": 66,
+    "__str__": "Preto Aquino - Segundo Vice-Presidente",
+    "link_detail_backend": "",
+    "metadata": {},
+    "parlamentar": 26,
+    "cargo": 8,
+    "mesa_diretora": 6
+  },
+  {
+    "id": 68,
+    "__str__": "Anderson Lopes da Silva - Terceiro Secretário",
+    "link_detail_backend": "",
+    "metadata": {},
+    "parlamentar": 86,
+    "cargo": 5,
+    "mesa_diretora": 6
+  },
+  {
+    "id": 76,
+    "__str__": "Anne Lagartixa - Terceiro Secretário",
+    "link_detail_backend": "",
+    "metadata": {},
+    "parlamentar": 106,
+    "cargo": 5,
+    "mesa_diretora": 8
+  },
+  {
+    "id": 84,
+    "__str__": "Anne Lagartixa - Terceiro Secretário",
+    "link_detail_backend": "",
+    "metadata": {},
+    "parlamentar": 106,
+    "cargo": 5,
+    "mesa_diretora": 9
+  },
+  {
+    "id": 34,
+    "__str__": "Chagas Catarino - Terceiro Secretário",
+    "link_detail_backend": "",
+    "metadata": {},
+    "parlamentar": 6,
+    "cargo": 5,
+    "mesa_diretora": 1
+  },
+  {
+    "id": 27,
+    "__str__": "Dickson Nasser Júnior - Terceiro Secretário",
+    "link_detail_backend": "",
+    "metadata": {},
+    "parlamentar": 41,
+    "cargo": 5,
+    "mesa_diretora": 2
+  },
+  {
+    "id": 40,
+    "__str__": "Julia Arruda - Terceiro Secretário",
+    "link_detail_backend": "",
+    "metadata": {},
+    "parlamentar": 18,
+    "cargo": 5,
+    "mesa_diretora": 3
+  },
+  {
+    "id": 56,
+    "__str__": "Preto Aquino - Terceiro Secretário",
+    "link_detail_backend": "",
+    "metadata": {},
+    "parlamentar": 26,
+    "cargo": 5,
+    "mesa_diretora": 5
+  },
+  {
+    "id": 46,
+    "__str__": "Preto Aquino - Terceiro Secretário",
+    "link_detail_backend": "",
+    "metadata": {},
+    "parlamentar": 26,
+    "cargo": 5,
+    "mesa_diretora": 4
+  },
+  {
+    "id": 67,
+    "__str__": "Brisa Bracchi - Terceiro Vice-Presidente",
+    "link_detail_backend": "",
+    "metadata": {},
+    "parlamentar": 85,
+    "cargo": 9,
+    "mesa_diretora": 6
+  },
+  {
+    "id": 49,
+    "__str__": "Julia Arruda - Terceiro Vice-Presidente",
+    "link_detail_backend": "",
+    "metadata": {},
+    "parlamentar": 18,
+    "cargo": 9,
+    "mesa_diretora": 4
+  },
+  {
+    "id": 55,
+    "__str__": "Julia Arruda - Terceiro Vice-Presidente",
+    "link_detail_backend": "",
+    "metadata": {},
+    "parlamentar": 18,
+    "cargo": 9,
+    "mesa_diretora": 5
+  },
+  {
+    "id": 83,
+    "__str__": "Tony Henrique - Terceiro Vice-Presidente",
+    "link_detail_backend": "",
+    "metadata": {},
+    "parlamentar": 97,
+    "cargo": 9,
+    "mesa_diretora": 9
+  },
+  {
+    "id": 75,
+    "__str__": "Tony Henrique - Terceiro Vice-Presidente",
+    "link_detail_backend": "",
+    "metadata": {},
+    "parlamentar": 97,
+    "cargo": 9,
+    "mesa_diretora": 8
+  }
+]

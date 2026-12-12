@@ -1,0 +1,33 @@
+{
+  "cidade": "Natal-RN",
+  "camara": "Câmara Municipal do Natal",
+  "gestao_atual": "leg-20",
+  "atualizado_em": "2026-12-12T19:59:38-03:00",
+  "gestoes": [
+    {
+      "id": "leg-20",
+      "legislatura": 20,
+      "titulo": "20ª Legislatura (2025–2028)",
+      "atual": true,
+      "periodo_dados": "2025-01-01 a 2026-12-10",
+      "atualizado_em": "2026-12-12T19:59:38-03:00",
+      "kpis": {
+        "vereadores_ativos": 29,
+        "sessoes_total": 219,
+        "sessoes_ordinarias_com_presenca": 213,
+        "media_presenca_pct": 72.4,
+        "total_materias": 16891,
+        "total_projetos_lei": 1765,
+        "total_requerimentos": 7713,
+        "total_homenagens": 731,
+        "total_perguntas_cobrancas": 587,
+        "total_outros": 6095,
+        "total_votacoes": 1886,
+        "total_votacoes_divergentes": 188,
+        "divergentes_com_vereador_identificado": 184,
+        "total_pares_repetidos": 1025,
+        "total_pares_repetidos_3plus": 442
+      }
+    }
+  ]
+}

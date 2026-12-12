@@ -1,0 +1,2830 @@
+[
+  {
+    "id": 71,
+    "__str__": "Adão Eridan",
+    "link_detail_backend": "/sistema/autor/71",
+    "metadata": {},
+    "autor_related": {
+      "value": 42,
+      "text": "Adão Eridan"
+    },
+    "object_id": 42,
+    "nome": "Adão Eridan",
+    "cargo": "",
+    "tipo": 1,
+    "content_type": 1,
+    "operadores": []
+  },
+  {
+    "id": 63,
+    "__str__": "Albert Dickson",
+    "link_detail_backend": "/sistema/autor/63",
+    "metadata": {},
+    "autor_related": {
+      "value": 34,
+      "text": "Albert Dickson"
+    },
+    "object_id": 34,
+    "nome": "ALBERT DICKSON",
+    "cargo": "",
+    "tipo": 1,
+    "content_type": 1,
+    "operadores": []
+  },
+  {
+    "id": 72,
+    "__str__": "Aldo Clemente",
+    "link_detail_backend": "/sistema/autor/72",
+    "metadata": {},
+    "autor_related": {
+      "value": 43,
+      "text": "Aldo Clemente"
+    },
+    "object_id": 43,
+    "nome": "Aldo Clemente",
+    "cargo": "",
+    "tipo": 1,
+    "content_type": 1,
+    "operadores": [
+      129
+    ]
+  },
+  {
+    "id": 62,
+    "__str__": "Amanda Gurgel",
+    "link_detail_backend": "/sistema/autor/62",
+    "metadata": {},
+    "autor_related": {
+      "value": 33,
+      "text": "Amanda Gurgel"
+    },
+    "object_id": 33,
+    "nome": "Amanda Gurgel",
+    "cargo": "",
+    "tipo": 1,
+    "content_type": 1,
+    "operadores": []
+  },
+  {
+    "id": 1,
+    "__str__": "Ana Paula",
+    "link_detail_backend": "/sistema/autor/1",
+    "metadata": {},
+    "autor_related": {
+      "value": 1,
+      "text": "Ana Paula"
+    },
+    "object_id": 1,
+    "nome": "Ana Paula",
+    "cargo": "",
+    "tipo": 1,
+    "content_type": 1,
+    "operadores": [
+      36
+    ]
+  },
+  {
+    "id": 138,
+    "__str__": "Anderson Lopes da Silva",
+    "link_detail_backend": "/sistema/autor/138",
+    "metadata": {},
+    "autor_related": {
+      "value": 86,
+      "text": "Anderson Lopes da Silva"
+    },
+    "object_id": 86,
+    "nome": "Anderson Lopes da Silva",
+    "cargo": "",
+    "tipo": 1,
+    "content_type": 1,
+    "operadores": [
+      130
+    ]
+  },
+  {
+    "id": 186,
+    "__str__": "Anne Lagartixa",
+    "link_detail_backend": "/sistema/autor/186",
+    "metadata": {},
+    "autor_related": {
+      "value": 106,
+      "text": "Anne Lagartixa"
+    },
+    "object_id": 106,
+    "nome": "Anne Lagartixa",
+    "cargo": "",
+    "tipo": 1,
+    "content_type": 1,
+    "operadores": [
+      218
+    ]
+  },
+  {
+    "id": 85,
+    "__str__": "Aquino Neto",
+    "link_detail_backend": "/sistema/autor/85",
+    "metadata": {},
+    "autor_related": {
+      "value": 56,
+      "text": "Aquino Neto"
+    },
+    "object_id": 56,
+    "nome": "Aquino Neto",
+    "cargo": "",
+    "tipo": 1,
+    "content_type": 1,
+    "operadores": []
+  },
+  {
+    "id": 102,
+    "__str__": "Aroldo Alves",
+    "link_detail_backend": "/sistema/autor/102",
+    "metadata": {},
+    "autor_related": {
+      "value": 2,
+      "text": "Aroldo Alves"
+    },
+    "object_id": 2,
+    "nome": "Aroldo Alves",
+    "cargo": "",
+    "tipo": 1,
+    "content_type": 1,
+    "operadores": [
+      64
+    ]
+  },
+  {
+    "id": 3,
+    "__str__": "Ary Gomes",
+    "link_detail_backend": "/sistema/autor/3",
+    "metadata": {},
+    "autor_related": {
+      "value": 3,
+      "text": "Ary Gomes"
+    },
+    "object_id": 3,
+    "nome": "Ary Gomes",
+    "cargo": "",
+    "tipo": 1,
+    "content_type": 1,
+    "operadores": [
+      39
+    ]
+  },
+  {
+    "id": 217,
+    "__str__": "Bancada de Vereadores",
+    "link_detail_backend": "/sistema/autor/217",
+    "metadata": {},
+    "autor_related": {
+      "value": 5,
+      "text": "Bancada de Vereadores"
+    },
+    "object_id": 5,
+    "nome": "Bancada de Vereadores",
+    "cargo": "",
+    "tipo": 5,
+    "content_type": 5,
+    "operadores": []
+  },
+  {
+    "id": 79,
+    "__str__": "Bertone  Marinho",
+    "link_detail_backend": "/sistema/autor/79",
+    "metadata": {},
+    "autor_related": {
+      "value": 50,
+      "text": "Bertone  Marinho"
+    },
+    "object_id": 50,
+    "nome": "Bertone  Marinho",
+    "cargo": "",
+    "tipo": 1,
+    "content_type": 1,
+    "operadores": []
+  },
+  {
+    "id": 4,
+    "__str__": "Bispo Francisco de Assis",
+    "link_detail_backend": "/sistema/autor/4",
+    "metadata": {},
+    "autor_related": {
+      "value": 4,
+      "text": "Bispo Francisco de Assis"
+    },
+    "object_id": 4,
+    "nome": "Bispo Francisco de Assis",
+    "cargo": "",
+    "tipo": 1,
+    "content_type": 1,
+    "operadores": [
+      40
+    ]
+  },
+  {
+    "id": 221,
+    "__str__": "Bloco Parlamentar",
+    "link_detail_backend": "/sistema/autor/221",
+    "metadata": {},
+    "autor_related": {
+      "value": 2,
+      "text": "Bloco Parlamentar"
+    },
+    "object_id": 2,
+    "nome": "Bloco Parlamentar",
+    "cargo": "",
+    "tipo": 12,
+    "content_type": 124,
+    "operadores": []
+  },
+  {
+    "id": 147,
+    "__str__": "Bloco Parlamentar Independente",
+    "link_detail_backend": "/sistema/autor/147",
+    "metadata": {},
+    "autor_related": {
+      "value": 1,
+      "text": "Bloco Parlamentar Independente"
+    },
+    "object_id": 1,
+    "nome": "Bloco Parlamentar Independente",
+    "cargo": "",
+    "tipo": 12,
+    "content_type": 124,
+    "operadores": []
+  },
+  {
+    "id": 137,
+    "__str__": "Brisa Bracchi",
+    "link_detail_backend": "/sistema/autor/137",
+    "metadata": {},
+    "autor_related": {
+      "value": 85,
+      "text": "Brisa Bracchi"
+    },
+    "object_id": 85,
+    "nome": "Brisa Bracchi",
+    "cargo": "",
+    "tipo": 1,
+    "content_type": 1,
+    "operadores": [
+      131
+    ]
+  },
+  {
+    "id": 136,
+    "__str__": "Camila Araújo",
+    "link_detail_backend": "/sistema/autor/136",
+    "metadata": {},
+    "autor_related": {
+      "value": 84,
+      "text": "Camila Araújo"
+    },
+    "object_id": 84,
+    "nome": "Camila Araújo",
+    "cargo": "",
+    "tipo": 1,
+    "content_type": 1,
+    "operadores": [
+      132
+    ]
+  },
+  {
+    "id": 182,
+    "__str__": "Camila do Juntas",
+    "link_detail_backend": "/sistema/autor/182",
+    "metadata": {},
+    "autor_related": {
+      "value": 92,
+      "text": "Camila do Juntas"
+    },
+    "object_id": 92,
+    "nome": "Camila do Juntas",
+    "cargo": "",
+    "tipo": 1,
+    "content_type": 1,
+    "operadores": [
+      199
+    ]
+  },
+  {
+    "id": 5,
+    "__str__": "Carla Dickson",
+    "link_detail_backend": "/sistema/autor/5",
+    "metadata": {},
+    "autor_related": {
+      "value": 5,
+      "text": "Carla Dickson"
+    },
+    "object_id": 5,
+    "nome": "Carla Dickson",
+    "cargo": "",
+    "tipo": 1,
+    "content_type": 1,
+    "operadores": [
+      42
+    ]
+  },
+  {
+    "id": 32,
+    "__str__": "CLJ - Comissão de Legislação, Justiça e Redação Final",
+    "link_detail_backend": "/sistema/autor/32",
+    "metadata": {},
+    "autor_related": {
+      "value": 1,
+      "text": "CLJ - Comissão de Legislação, Justiça e Redação Final"
+    },
+    "object_id": 1,
+    "nome": "CCJ - Comissão de Legislação Justiça e Redação Final",
+    "cargo": "",
+    "tipo": 3,
+    "content_type": 3,
+    "operadores": []
+  },
+  {
+    "id": 52,
+    "__str__": "CCT - Comissão de Ciência e Tecnologia  e inovação",
+    "link_detail_backend": "/sistema/autor/52",
+    "metadata": {},
+    "autor_related": {
+      "value": 15,
+      "text": "CCT - Comissão de Ciência e Tecnologia  e inovação"
+    },
+    "object_id": 15,
+    "nome": "CCT - Comissão de Ciência e Tecnologia",
+    "cargo": "",
+    "tipo": 3,
+    "content_type": 3,
+    "operadores": []
+  },
+  {
+    "id": 50,
+    "__str__": "CDC - Comissão de Defesa do Consumidor",
+    "link_detail_backend": "/sistema/autor/50",
+    "metadata": {},
+    "autor_related": {
+      "value": 13,
+      "text": "CDC - Comissão de Defesa do Consumidor"
+    },
+    "object_id": 13,
+    "nome": "CDC - Comissão de Defesa do Consumidor",
+    "cargo": "",
+    "tipo": 3,
+    "content_type": 3,
+    "operadores": []
+  },
+  {
+    "id": 122,
+    "__str__": "CDC - COMISSÃO DE DEFESA DO CONSUMIDOR",
+    "link_detail_backend": "/sistema/autor/122",
+    "metadata": {},
+    "autor_related": {
+      "value": 25,
+      "text": "CDC - COMISSÃO DE DEFESA DO CONSUMIDOR"
+    },
+    "object_id": 25,
+    "nome": "CDC - COMISSÃO DE DEFESA DO CONSUMIDOR",
+    "cargo": "",
+    "tipo": 3,
+    "content_type": 3,
+    "operadores": []
+  },
+  {
+    "id": 44,
+    "__str__": "CD - Comissão de Desporto",
+    "link_detail_backend": "/sistema/autor/44",
+    "metadata": {},
+    "autor_related": {
+      "value": 7,
+      "text": "CD - Comissão de Desporto"
+    },
+    "object_id": 7,
+    "nome": "CD - Comissão de Desporto",
+    "cargo": "",
+    "tipo": 3,
+    "content_type": 3,
+    "operadores": []
+  },
+  {
+    "id": 46,
+    "__str__": "CE - Comissão de Educação",
+    "link_detail_backend": "/sistema/autor/46",
+    "metadata": {},
+    "autor_related": {
+      "value": 9,
+      "text": "CE - Comissão de Educação"
+    },
+    "object_id": 9,
+    "nome": "CDE - Comissão de Educação",
+    "cargo": "",
+    "tipo": 3,
+    "content_type": 3,
+    "operadores": []
+  },
+  {
+    "id": 118,
+    "__str__": "CDH - COMISSÃO DE DEFESA DOS DIREITOS HUMANOS, PROTEÇÃO DAS MULHERES, DOS IDOSOS, TRABALHO E MINORIAS",
+    "link_detail_backend": "/sistema/autor/118",
+    "metadata": {},
+    "autor_related": {
+      "value": 21,
+      "text": "CDH - COMISSÃO DE DEFESA DOS DIREITOS HUMANOS, PROTEÇÃO DAS MULHERES, DOS IDOSOS, TRABALHO E MINORIAS"
+    },
+    "object_id": 21,
+    "nome": "CDH - Comissão de Defesa dos Direitos Humanos, Proteção das Mulheres, dos Idosos, Trabalho e Minorias",
+    "cargo": "",
+    "tipo": 3,
+    "content_type": 3,
+    "operadores": []
+  },
+  {
+    "id": 144,
+    "__str__": "CDHCTM - COMISSÃO DE DEFESA DOS DIREITOS HUMANOS, DA CIDADANIA, TRABALHO E DAS MINORIAS",
+    "link_detail_backend": "/sistema/autor/144",
+    "metadata": {},
+    "autor_related": {
+      "value": 32,
+      "text": "CDHCTM - COMISSÃO DE DEFESA DOS DIREITOS HUMANOS, DA CIDADANIA, TRABALHO E DAS MINORIAS"
+    },
+    "object_id": 32,
+    "nome": "CDHCTM - COMISSÃO DE DEFESA DOS DIREITOS HUMANOS, DA CIDADANIA, TRABALHO E DAS MINORIAS",
+    "cargo": "",
+    "tipo": 3,
+    "content_type": 3,
+    "operadores": []
+  },
+  {
+    "id": 43,
+    "__str__": "CDHTM - Comissão de Defesa dos Direitos Humanos, Trabalho e das Minorias",
+    "link_detail_backend": "/sistema/autor/43",
+    "metadata": {},
+    "autor_related": {
+      "value": 6,
+      "text": "CDHTM - Comissão de Defesa dos Direitos Humanos, Trabalho e das Minorias"
+    },
+    "object_id": 6,
+    "nome": "CDHT - Comissão de Defesa dos Direitos Humanos, Trabalho",
+    "cargo": "",
+    "tipo": 3,
+    "content_type": 3,
+    "operadores": []
+  },
+  {
+    "id": 42,
+    "__str__": "CDMOB - Comissão de Defesa dos Direitos das Pessoas com Deficiência e Mobilidade Reduzida",
+    "link_detail_backend": "/sistema/autor/42",
+    "metadata": {},
+    "autor_related": {
+      "value": 5,
+      "text": "CDMOB - Comissão de Defesa dos Direitos das Pessoas com Deficiência e Mobilidade Reduzida"
+    },
+    "object_id": 5,
+    "nome": "CDMOB - Comissão de Defesa dos Direitos das Pessoas com Mobilidade Reduzida",
+    "cargo": "",
+    "tipo": 3,
+    "content_type": 3,
+    "operadores": []
+  },
+  {
+    "id": 123,
+    "__str__": "CDPDMR - COMISSÃO DE DEFESA DOS DIREITOS DAS PESSOAS COM DEFICIÊNCIA E MOBILIDADE REDUZIDA",
+    "link_detail_backend": "/sistema/autor/123",
+    "metadata": {},
+    "autor_related": {
+      "value": 26,
+      "text": "CDPDMR - COMISSÃO DE DEFESA DOS DIREITOS DAS PESSOAS COM DEFICIÊNCIA E MOBILIDADE REDUZIDA"
+    },
+    "object_id": 26,
+    "nome": "CDPDMR - COMISSÃO DE DEFESA DOS DIREITOS DAS PESSOAS COM DEFICIÊNCIA E MOBILIDADE REDUZIDA",
+    "cargo": "",
+    "tipo": 3,
+    "content_type": 3,
+    "operadores": []
+  },
+  {
+    "id": 143,
+    "__str__": "CDQV - COMISSÃO DE DESPORTO E QUALIDADE DE VIDA",
+    "link_detail_backend": "/sistema/autor/143",
+    "metadata": {},
+    "autor_related": {
+      "value": 31,
+      "text": "CDQV - COMISSÃO DE DESPORTO E QUALIDADE DE VIDA"
+    },
+    "object_id": 31,
+    "nome": "CDQV - COMISSÃO DE DESPORTO E QUALIDADE DE VIDA",
+    "cargo": "",
+    "tipo": 3,
+    "content_type": 3,
+    "operadores": []
+  },
+  {
+    "id": 173,
+    "__str__": "CECCTI - Comissão de Educação, Cultura, Ciência, Tecnologia e Inovação",
+    "link_detail_backend": "/sistema/autor/173",
+    "metadata": {},
+    "autor_related": {
+      "value": 54,
+      "text": "CECCTI - Comissão de Educação, Cultura, Ciência, Tecnologia e Inovação"
+    },
+    "object_id": 54,
+    "nome": "CECCTI - Comissão de Educação, Cultura, Ciência, Tecnologia e Inovação",
+    "cargo": "",
+    "tipo": 3,
+    "content_type": 3,
+    "operadores": []
+  },
+  {
+    "id": 141,
+    "__str__": "CECCTI - COMISSÃO DE EDUCAÇÃO, CULTURA, CIÊNCIA, TECNOLOGIA E INOVAÇÃO",
+    "link_detail_backend": "/sistema/autor/141",
+    "metadata": {},
+    "autor_related": {
+      "value": 29,
+      "text": "CECCTI - COMISSÃO DE EDUCAÇÃO, CULTURA, CIÊNCIA, TECNOLOGIA E INOVAÇÃO"
+    },
+    "object_id": 29,
+    "nome": "CECCTI - COMISSÃO DE EDUCAÇÃO, CULTURA, CIÊNCIA, TECNOLOGIA E INOVAÇÃO",
+    "cargo": "",
+    "tipo": 3,
+    "content_type": 3,
+    "operadores": []
+  },
+  {
+    "id": 119,
+    "__str__": "CE - COMISSÃO DE EDUCAÇÃO, CULTURA, DESPORTO, CIÊNCIA, TECNOLOGIA E INOVAÇÃO",
+    "link_detail_backend": "/sistema/autor/119",
+    "metadata": {},
+    "autor_related": {
+      "value": 22,
+      "text": "CE - COMISSÃO DE EDUCAÇÃO, CULTURA, DESPORTO, CIÊNCIA, TECNOLOGIA E INOVAÇÃO"
+    },
+    "object_id": 22,
+    "nome": "CE - Comissão de Educação, Cultura, Desportos Ciência, Tecnologia e Inovação",
+    "cargo": "",
+    "tipo": 3,
+    "content_type": 3,
+    "operadores": []
+  },
+  {
+    "id": 48,
+    "__str__": "CEP - Comissão de Ética Parlamentar",
+    "link_detail_backend": "/sistema/autor/48",
+    "metadata": {},
+    "autor_related": {
+      "value": 11,
+      "text": "CEP - Comissão de Ética Parlamentar"
+    },
+    "object_id": 11,
+    "nome": "CEP - Comissão de Ética Parlamentar",
+    "cargo": "",
+    "tipo": 3,
+    "content_type": 3,
+    "operadores": []
+  },
+  {
+    "id": 124,
+    "__str__": "CEP - COMISSÃO DE ÉTICA PARLAMENTAR",
+    "link_detail_backend": "/sistema/autor/124",
+    "metadata": {},
+    "autor_related": {
+      "value": 27,
+      "text": "CEP - COMISSÃO DE ÉTICA PARLAMENTAR"
+    },
+    "object_id": 27,
+    "nome": "CEP - Comissão de Ética Parlamentar",
+    "cargo": "",
+    "tipo": 3,
+    "content_type": 3,
+    "operadores": []
+  },
+  {
+    "id": 146,
+    "__str__": "Cerimonial - CRM",
+    "link_detail_backend": "/sistema/autor/146",
+    "metadata": {},
+    "autor_related": {
+      "value": 15,
+      "text": "Cerimonial - CRM"
+    },
+    "object_id": 15,
+    "nome": "Cerimonial - CRM",
+    "cargo": "",
+    "tipo": 4,
+    "content_type": 4,
+    "operadores": []
+  },
+  {
+    "id": 126,
+    "__str__": "Cesar de Adão Eridan",
+    "link_detail_backend": "/sistema/autor/126",
+    "metadata": {},
+    "autor_related": {
+      "value": 74,
+      "text": "Cesar de Adão Eridan"
+    },
+    "object_id": 74,
+    "nome": "Cesar de Adão Eridan",
+    "cargo": "",
+    "tipo": 1,
+    "content_type": 1,
+    "operadores": [
+      123
+    ]
+  },
+  {
+    "id": 107,
+    "__str__": "CESP - Comissão Especial",
+    "link_detail_backend": "/sistema/autor/107",
+    "metadata": {},
+    "autor_related": {
+      "value": 17,
+      "text": "CESP - Comissão Especial"
+    },
+    "object_id": 17,
+    "nome": "CESP - Comissão Especial",
+    "cargo": "",
+    "tipo": 3,
+    "content_type": 3,
+    "operadores": []
+  },
+  {
+    "id": 121,
+    "__str__": "CFOCF - COMISSÃO DE FINANÇAS, ORÇAMENTO, CONTROLE E FISCALIZAÇÃO",
+    "link_detail_backend": "/sistema/autor/121",
+    "metadata": {},
+    "autor_related": {
+      "value": 24,
+      "text": "CFOCF - COMISSÃO DE FINANÇAS, ORÇAMENTO, CONTROLE E FISCALIZAÇÃO"
+    },
+    "object_id": 24,
+    "nome": "CFOCF - COMISSÃO DE FINANÇAS, ORÇAMENTO, CONTROLE E FISCALIZAÇÃO",
+    "cargo": "",
+    "tipo": 3,
+    "content_type": 3,
+    "operadores": [
+      91
+    ]
+  },
+  {
+    "id": 170,
+    "__str__": "CFOCF - Comissões de Finanças, Orçamento, Controle e Fiscalização",
+    "link_detail_backend": "/sistema/autor/170",
+    "metadata": {},
+    "autor_related": {
+      "value": 51,
+      "text": "CFOCF - Comissões de Finanças, Orçamento, Controle e Fiscalização"
+    },
+    "object_id": 51,
+    "nome": "CFOCF - Comissões de Finanças, Orçamento, Controle e Fiscalização",
+    "cargo": "",
+    "tipo": 3,
+    "content_type": 3,
+    "operadores": []
+  },
+  {
+    "id": 33,
+    "__str__": "CFOCF - Comissão de Finanças, Orçamento, Controle e Fiscalização",
+    "link_detail_backend": "/sistema/autor/33",
+    "metadata": {},
+    "autor_related": {
+      "value": 2,
+      "text": "CFOCF - Comissão de Finanças, Orçamento, Controle e Fiscalização"
+    },
+    "object_id": 2,
+    "nome": "CFOF - Comissão de Finanças, Orçamento e Fiscalização",
+    "cargo": "",
+    "tipo": 3,
+    "content_type": 3,
+    "operadores": []
+  },
+  {
+    "id": 6,
+    "__str__": "Chagas Catarino",
+    "link_detail_backend": "/sistema/autor/6",
+    "metadata": {},
+    "autor_related": {
+      "value": 6,
+      "text": "Chagas Catarino"
+    },
+    "object_id": 6,
+    "nome": "Chagas Catarino",
+    "cargo": "",
+    "tipo": 1,
+    "content_type": 1,
+    "operadores": [
+      43
+    ]
+  },
+  {
+    "id": 59,
+    "__str__": "Chefe do Executivo - Prefeito",
+    "link_detail_backend": "/sistema/autor/59",
+    "metadata": {},
+    "autor_related": null,
+    "object_id": null,
+    "nome": "Chefe do Executivo",
+    "cargo": "Prefeito",
+    "tipo": 7,
+    "content_type": null,
+    "operadores": [
+      126
+    ]
+  },
+  {
+    "id": 104,
+    "__str__": "Chefe do Executivo - Prefeito",
+    "link_detail_backend": "/sistema/autor/104",
+    "metadata": {},
+    "autor_related": null,
+    "object_id": null,
+    "nome": "Chefe do Executivo",
+    "cargo": "Prefeito",
+    "tipo": 11,
+    "content_type": null,
+    "operadores": [
+      114
+    ]
+  },
+  {
+    "id": 49,
+    "__str__": "CIALM - Comissão de Implementação e Acompanhamento de Leis Municipais",
+    "link_detail_backend": "/sistema/autor/49",
+    "metadata": {},
+    "autor_related": {
+      "value": 12,
+      "text": "CIALM - Comissão de Implementação e Acompanhamento de Leis Municipais"
+    },
+    "object_id": 12,
+    "nome": "CIA - Comissão de Implementação e Acompanhamento de Leis",
+    "cargo": "",
+    "tipo": 3,
+    "content_type": 3,
+    "operadores": []
+  },
+  {
+    "id": 7,
+    "__str__": "Cicero Martins",
+    "link_detail_backend": "/sistema/autor/7",
+    "metadata": {},
+    "autor_related": {
+      "value": 7,
+      "text": "Cicero Martins"
+    },
+    "object_id": 7,
+    "nome": "Cicero Martins",
+    "cargo": "",
+    "tipo": 1,
+    "content_type": 1,
+    "operadores": [
+      44
+    ]
+  },
+  {
+    "id": 117,
+    "__str__": "CITCE - COMISSÃO DE INDÚSTRIA, TURISMO, COMÉRCIO E EMPREENDEDORISMO",
+    "link_detail_backend": "/sistema/autor/117",
+    "metadata": {},
+    "autor_related": {
+      "value": 20,
+      "text": "CITCE - COMISSÃO DE INDÚSTRIA, TURISMO, COMÉRCIO E EMPREENDEDORISMO"
+    },
+    "object_id": 20,
+    "nome": "CITCE - COMISSÃO DE INDÚSTRIA, TURISMO, COMÉRCIO E EMPREENDEDORISMO",
+    "cargo": "",
+    "tipo": 3,
+    "content_type": 3,
+    "operadores": []
+  },
+  {
+    "id": 187,
+    "__str__": "Claudio Custódio",
+    "link_detail_backend": "/sistema/autor/187",
+    "metadata": {},
+    "autor_related": {
+      "value": 93,
+      "text": "Claudio Custódio"
+    },
+    "object_id": 93,
+    "nome": "Claudio Custódio",
+    "cargo": "",
+    "tipo": 1,
+    "content_type": 1,
+    "operadores": [
+      219
+    ]
+  },
+  {
+    "id": 199,
+    "__str__": "Cleiton da Policlínica",
+    "link_detail_backend": "/sistema/autor/199",
+    "metadata": {},
+    "autor_related": {
+      "value": 107,
+      "text": "Cleiton da Policlínica"
+    },
+    "object_id": 107,
+    "nome": "Cleiton da Policlínica",
+    "cargo": "",
+    "tipo": 1,
+    "content_type": 1,
+    "operadores": [
+      230
+    ]
+  },
+  {
+    "id": 120,
+    "__str__": "CLJR - COMISSÃO DE LEGISLAÇÃO, JUSTIÇA E REDAÇÃO FINAL",
+    "link_detail_backend": "/sistema/autor/120",
+    "metadata": {},
+    "autor_related": {
+      "value": 23,
+      "text": "CLJR - COMISSÃO DE LEGISLAÇÃO, JUSTIÇA E REDAÇÃO FINAL"
+    },
+    "object_id": 23,
+    "nome": "CLJR - Comissão de Legislação, Justiça e Redação Final",
+    "cargo": "",
+    "tipo": 3,
+    "content_type": 3,
+    "operadores": []
+  },
+  {
+    "id": 47,
+    "__str__": "CPAS - Comissão De Previdência e Assistência Social",
+    "link_detail_backend": "/sistema/autor/47",
+    "metadata": {},
+    "autor_related": {
+      "value": 10,
+      "text": "CPAS - Comissão De Previdência e Assistência Social"
+    },
+    "object_id": 10,
+    "nome": "CPAS - Comissão De Previdência e Assistência Social",
+    "cargo": "",
+    "tipo": 3,
+    "content_type": 3,
+    "operadores": []
+  },
+  {
+    "id": 41,
+    "__str__": "CPU - COMISSÃO DE PLANEJAMENTO URBANO, MEIO AMBIENTE, TRANSPORTES, HABITAÇÃO, LEGISLAÇÃO PARTICIPATIVA E A",
+    "link_detail_backend": "/sistema/autor/41",
+    "metadata": {},
+    "autor_related": {
+      "value": 4,
+      "text": "CPU - COMISSÃO DE PLANEJAMENTO URBANO, MEIO AMBIENTE, TRANSPORTES, HABITAÇÃO, LEGISLAÇÃO PARTICIPATIVA E A"
+    },
+    "object_id": 4,
+    "nome": "CPUB - Comissão de Planejamento Urbano, Meio Ambiente",
+    "cargo": "",
+    "tipo": 3,
+    "content_type": 3,
+    "operadores": []
+  },
+  {
+    "id": 115,
+    "__str__": "CPU - COMISSÃO DE PLANEJAMENTO URBANO, MEIO AMBIENTE, TRANSPORTES, HABITAÇÃO, LEGISLAÇÃO PARTICIPATIVA E A",
+    "link_detail_backend": "/sistema/autor/115",
+    "metadata": {},
+    "autor_related": {
+      "value": 18,
+      "text": "CPU - COMISSÃO DE PLANEJAMENTO URBANO, MEIO AMBIENTE, TRANSPORTES, HABITAÇÃO, LEGISLAÇÃO PARTICIPATIVA E A"
+    },
+    "object_id": 18,
+    "nome": "CPU - Comissão de Planejamento Urbano, Meio Ambiente, Transportes, Habitação, Legislação Participativa e A",
+    "cargo": "",
+    "tipo": 3,
+    "content_type": 3,
+    "operadores": []
+  },
+  {
+    "id": 140,
+    "__str__": "CPUMAH - COMISSÃO DE PLANEJAMENTO URBANO, MEIO AMBIENTE E HABITAÇÃO",
+    "link_detail_backend": "/sistema/autor/140",
+    "metadata": {},
+    "autor_related": {
+      "value": 28,
+      "text": "CPUMAH - COMISSÃO DE PLANEJAMENTO URBANO, MEIO AMBIENTE E HABITAÇÃO"
+    },
+    "object_id": 28,
+    "nome": "CPUMAH - COMISSÃO DE PLANEJAMENTO URBANO, MEIO AMBIENTE E HABITAÇÃO",
+    "cargo": "",
+    "tipo": 3,
+    "content_type": 3,
+    "operadores": []
+  },
+  {
+    "id": 152,
+    "__str__": "CSDAPAS - COMISSÃO DE SAÚDE, DIREITO DOS ANIMAIS, PREVIDENCIA E DE ASSISTENCIA SOCIAL",
+    "link_detail_backend": "/sistema/autor/152",
+    "metadata": {},
+    "autor_related": {
+      "value": 34,
+      "text": "CSDAPAS - COMISSÃO DE SAÚDE, DIREITO DOS ANIMAIS, PREVIDENCIA E DE ASSISTENCIA SOCIAL"
+    },
+    "object_id": 34,
+    "nome": "CSDAPAS - COMISSÃO DE SAÚDE, DIREITO DOS ANIMAIS, PREVIDENCIA E DE ASSISTENCIA SOCIAL",
+    "cargo": "",
+    "tipo": 3,
+    "content_type": 3,
+    "operadores": []
+  },
+  {
+    "id": 116,
+    "__str__": "CSPAS - COMISSÃO DE SAÚDE, PREVIDÊNCIA E ASSISTÊNCIA SOCIAL",
+    "link_detail_backend": "/sistema/autor/116",
+    "metadata": {},
+    "autor_related": {
+      "value": 19,
+      "text": "CSPAS - COMISSÃO DE SAÚDE, PREVIDÊNCIA E ASSISTÊNCIA SOCIAL"
+    },
+    "object_id": 19,
+    "nome": "CSPAS - COMISSÃO DE SAÚDE, PREVIDÊNCIA E ASSISTÊNCIA SOCIAL",
+    "cargo": "",
+    "tipo": 3,
+    "content_type": 3,
+    "operadores": []
+  },
+  {
+    "id": 201,
+    "__str__": "CSPDS - COMISSÃO DE SEGURANÇA PÚBLICA E DEFESA SOCIAL",
+    "link_detail_backend": "/sistema/autor/201",
+    "metadata": {},
+    "autor_related": {
+      "value": 61,
+      "text": "CSPDS - COMISSÃO DE SEGURANÇA PÚBLICA E DEFESA SOCIAL"
+    },
+    "object_id": 61,
+    "nome": "CSPDS - COMISSÃO DE SEGURANÇA PÚBLICA E DEFESA SOCIAL",
+    "cargo": "",
+    "tipo": 3,
+    "content_type": 3,
+    "operadores": []
+  },
+  {
+    "id": 40,
+    "__str__": "CC - Comissão de Cultura",
+    "link_detail_backend": "/sistema/autor/40",
+    "metadata": {},
+    "autor_related": {
+      "value": 3,
+      "text": "CC - Comissão de Cultura"
+    },
+    "object_id": 3,
+    "nome": "CT - COMISSÃO DE CULTURA",
+    "cargo": "",
+    "tipo": 3,
+    "content_type": 3,
+    "operadores": []
+  },
+  {
+    "id": 53,
+    "__str__": "CT - Comissão de Transporte",
+    "link_detail_backend": "/sistema/autor/53",
+    "metadata": {},
+    "autor_related": {
+      "value": 16,
+      "text": "CT - Comissão de Transporte"
+    },
+    "object_id": 16,
+    "nome": "CT - Comissão de Transporte",
+    "cargo": "",
+    "tipo": 3,
+    "content_type": 3,
+    "operadores": []
+  },
+  {
+    "id": 45,
+    "__str__": "CTUR - Comissão de Turismo",
+    "link_detail_backend": "/sistema/autor/45",
+    "metadata": {},
+    "autor_related": {
+      "value": 8,
+      "text": "CTUR - Comissão de Turismo"
+    },
+    "object_id": 8,
+    "nome": "CT - Comissão de Turismo",
+    "cargo": "",
+    "tipo": 3,
+    "content_type": 3,
+    "operadores": []
+  },
+  {
+    "id": 178,
+    "__str__": "CTLPAM - Comissão de Transportes, Legislação Participativa e Assuntos Metropolitanos",
+    "link_detail_backend": "/sistema/autor/178",
+    "metadata": {},
+    "autor_related": {
+      "value": 59,
+      "text": "CTLPAM - Comissão de Transportes, Legislação Participativa e Assuntos Metropolitanos"
+    },
+    "object_id": 59,
+    "nome": "CTLPAM - Comissão de Transportes, Legislação Participativa e Assuntos Metropolitanos",
+    "cargo": "",
+    "tipo": 3,
+    "content_type": 3,
+    "operadores": []
+  },
+  {
+    "id": 142,
+    "__str__": "CTLPAM - COMISSÃO DE TRANSPORTES, LEGISLAÇÃO PARTICIPATIVA E ASSUNTOS METROPOLITANOS",
+    "link_detail_backend": "/sistema/autor/142",
+    "metadata": {},
+    "autor_related": {
+      "value": 30,
+      "text": "CTLPAM - COMISSÃO DE TRANSPORTES, LEGISLAÇÃO PARTICIPATIVA E ASSUNTOS METROPOLITANOS"
+    },
+    "object_id": 30,
+    "nome": "CTLPAM - COMISSÃO DE TRANSPORTES, LEGISLAÇÃO PARTICIPATIVA E ASSUNTOS METROPOLITANOS",
+    "cargo": "",
+    "tipo": 3,
+    "content_type": 3,
+    "operadores": []
+  },
+  {
+    "id": 105,
+    "__str__": "Dagô do Forró",
+    "link_detail_backend": "/sistema/autor/105",
+    "metadata": {},
+    "autor_related": {
+      "value": 16,
+      "text": "Dagô do Forró"
+    },
+    "object_id": 16,
+    "nome": "Dagô do Forró",
+    "cargo": "",
+    "tipo": 1,
+    "content_type": 1,
+    "operadores": [
+      47
+    ]
+  },
+  {
+    "id": 189,
+    "__str__": "Daniell Rendall",
+    "link_detail_backend": "/sistema/autor/189",
+    "metadata": {},
+    "autor_related": {
+      "value": 95,
+      "text": "Daniell Rendall"
+    },
+    "object_id": 95,
+    "nome": "Daniell Rendall",
+    "cargo": "",
+    "tipo": 1,
+    "content_type": 1,
+    "operadores": [
+      221
+    ]
+  },
+  {
+    "id": 188,
+    "__str__": "Daniel Santiago",
+    "link_detail_backend": "/sistema/autor/188",
+    "metadata": {},
+    "autor_related": {
+      "value": 94,
+      "text": "Daniel Santiago"
+    },
+    "object_id": 94,
+    "nome": "Daniel Santiago",
+    "cargo": "",
+    "tipo": 1,
+    "content_type": 1,
+    "operadores": [
+      220
+    ]
+  },
+  {
+    "id": 157,
+    "__str__": "Daniel Valença",
+    "link_detail_backend": "/sistema/autor/157",
+    "metadata": {},
+    "autor_related": {
+      "value": 90,
+      "text": "Daniel Valença"
+    },
+    "object_id": 90,
+    "nome": "Daniel Valença",
+    "cargo": "",
+    "tipo": 1,
+    "content_type": 1,
+    "operadores": [
+      186
+    ]
+  },
+  {
+    "id": 220,
+    "__str__": "Diário Oficial do Município - DOM",
+    "link_detail_backend": "/sistema/autor/220",
+    "metadata": {},
+    "autor_related": {
+      "value": 19,
+      "text": "Diário Oficial do Município - DOM"
+    },
+    "object_id": 19,
+    "nome": "Diário Oficial do Município - DOM",
+    "cargo": "",
+    "tipo": 4,
+    "content_type": 4,
+    "operadores": []
+  },
+  {
+    "id": 8,
+    "__str__": "Dickson Nasser Júnior",
+    "link_detail_backend": "/sistema/autor/8",
+    "metadata": {},
+    "autor_related": {
+      "value": 8,
+      "text": "Dickson Nasser Júnior"
+    },
+    "object_id": 8,
+    "nome": "Dickson Nasser Júnior",
+    "cargo": "",
+    "tipo": 1,
+    "content_type": 1,
+    "operadores": [
+      45
+    ]
+  },
+  {
+    "id": 70,
+    "__str__": "Dickson Nasser Júnior",
+    "link_detail_backend": "/sistema/autor/70",
+    "metadata": {},
+    "autor_related": {
+      "value": 41,
+      "text": "Dickson Nasser Júnior"
+    },
+    "object_id": 41,
+    "nome": "Dickson Nasser Júnior",
+    "cargo": "",
+    "tipo": 1,
+    "content_type": 1,
+    "operadores": []
+  },
+  {
+    "id": 10,
+    "__str__": "Dinarte Torres",
+    "link_detail_backend": "/sistema/autor/10",
+    "metadata": {},
+    "autor_related": {
+      "value": 10,
+      "text": "Dinarte Torres"
+    },
+    "object_id": 10,
+    "nome": "Dinarte Torres",
+    "cargo": "",
+    "tipo": 1,
+    "content_type": 1,
+    "operadores": [
+      66
+    ]
+  },
+  {
+    "id": 113,
+    "__str__": "Divaneide Basílio",
+    "link_detail_backend": "/sistema/autor/113",
+    "metadata": {},
+    "autor_related": {
+      "value": 71,
+      "text": "Divaneide Basílio"
+    },
+    "object_id": 71,
+    "nome": "Divaneide Basílio",
+    "cargo": "",
+    "tipo": 1,
+    "content_type": 1,
+    "operadores": [
+      79
+    ]
+  },
+  {
+    "id": 11,
+    "__str__": "Eleika Bezerra",
+    "link_detail_backend": "/sistema/autor/11",
+    "metadata": {},
+    "autor_related": {
+      "value": 11,
+      "text": "Eleika Bezerra"
+    },
+    "object_id": 11,
+    "nome": "Eleika Bezerra",
+    "cargo": "",
+    "tipo": 1,
+    "content_type": 1,
+    "operadores": [
+      46
+    ]
+  },
+  {
+    "id": 135,
+    "__str__": "Eribaldo Medeiros",
+    "link_detail_backend": "/sistema/autor/135",
+    "metadata": {},
+    "autor_related": {
+      "value": 83,
+      "text": "Eribaldo Medeiros"
+    },
+    "object_id": 83,
+    "nome": "Eribaldo Medeiros",
+    "cargo": "",
+    "tipo": 1,
+    "content_type": 1,
+    "operadores": [
+      133
+    ]
+  },
+  {
+    "id": 12,
+    "__str__": "Eriko Jacome",
+    "link_detail_backend": "/sistema/autor/12",
+    "metadata": {},
+    "autor_related": {
+      "value": 12,
+      "text": "Eriko Jacome"
+    },
+    "object_id": 12,
+    "nome": "Eriko Jacome",
+    "cargo": "",
+    "tipo": 1,
+    "content_type": 1,
+    "operadores": [
+      48
+    ]
+  },
+  {
+    "id": 99,
+    "__str__": "Eudiane Macedo",
+    "link_detail_backend": "/sistema/autor/99",
+    "metadata": {},
+    "autor_related": {
+      "value": 13,
+      "text": "Eudiane Macedo"
+    },
+    "object_id": 13,
+    "nome": "Eudiane Macedo",
+    "cargo": "",
+    "tipo": 1,
+    "content_type": 1,
+    "operadores": []
+  },
+  {
+    "id": 82,
+    "__str__": "Eudiane Macedo",
+    "link_detail_backend": "/sistema/autor/82",
+    "metadata": {},
+    "autor_related": {
+      "value": 53,
+      "text": "Eudiane Macedo"
+    },
+    "object_id": 53,
+    "nome": "Eudiane Macedo",
+    "cargo": "",
+    "tipo": 1,
+    "content_type": 1,
+    "operadores": []
+  },
+  {
+    "id": 192,
+    "__str__": "Faustino",
+    "link_detail_backend": "/sistema/autor/192",
+    "metadata": {},
+    "autor_related": {
+      "value": 101,
+      "text": "Faustino"
+    },
+    "object_id": 101,
+    "nome": "Faustino",
+    "cargo": "",
+    "tipo": 1,
+    "content_type": 1,
+    "operadores": [
+      217
+    ]
+  },
+  {
+    "id": 14,
+    "__str__": "Felipe Alves",
+    "link_detail_backend": "/sistema/autor/14",
+    "metadata": {},
+    "autor_related": {
+      "value": 14,
+      "text": "Felipe Alves"
+    },
+    "object_id": 14,
+    "nome": "Felipe Alves",
+    "cargo": "",
+    "tipo": 1,
+    "content_type": 1,
+    "operadores": [
+      50
+    ]
+  },
+  {
+    "id": 84,
+    "__str__": "Fernando Lucena",
+    "link_detail_backend": "/sistema/autor/84",
+    "metadata": {},
+    "autor_related": {
+      "value": 55,
+      "text": "Fernando Lucena"
+    },
+    "object_id": 55,
+    "nome": "Fernando Lucena",
+    "cargo": "",
+    "tipo": 1,
+    "content_type": 1,
+    "operadores": [
+      51
+    ]
+  },
+  {
+    "id": 101,
+    "__str__": "Fernando Lula Lucena",
+    "link_detail_backend": "/sistema/autor/101",
+    "metadata": {},
+    "autor_related": {
+      "value": 15,
+      "text": "Fernando Lula Lucena"
+    },
+    "object_id": 15,
+    "nome": "Fernando Lucena",
+    "cargo": "",
+    "tipo": 1,
+    "content_type": 1,
+    "operadores": []
+  },
+  {
+    "id": 86,
+    "__str__": "Flaviano Dagoberto Ferreira de Andrade",
+    "link_detail_backend": "/sistema/autor/86",
+    "metadata": {},
+    "autor_related": {
+      "value": 57,
+      "text": "Flaviano Dagoberto Ferreira de Andrade"
+    },
+    "object_id": 57,
+    "nome": "Flaviano Dagoberto Ferreira de Andrade",
+    "cargo": "",
+    "tipo": 1,
+    "content_type": 1,
+    "operadores": []
+  },
+  {
+    "id": 98,
+    "__str__": "Franklin Capistrano",
+    "link_detail_backend": "/sistema/autor/98",
+    "metadata": {},
+    "autor_related": {
+      "value": 17,
+      "text": "Franklin Capistrano"
+    },
+    "object_id": 17,
+    "nome": "Franklin Capistrano",
+    "cargo": "",
+    "tipo": 1,
+    "content_type": 1,
+    "operadores": [
+      34
+    ]
+  },
+  {
+    "id": 219,
+    "__str__": "Frente Parlamentar contra a Corrupção",
+    "link_detail_backend": "/sistema/autor/219",
+    "metadata": {},
+    "autor_related": {
+      "value": 17,
+      "text": "Frente Parlamentar contra a Corrupção"
+    },
+    "object_id": 17,
+    "nome": "Frente Parlamentar contra a Corrupção",
+    "cargo": "",
+    "tipo": 2,
+    "content_type": 2,
+    "operadores": []
+  },
+  {
+    "id": 214,
+    "__str__": "Frente Parlamentar da Frente das Mudanças Climáticas",
+    "link_detail_backend": "/sistema/autor/214",
+    "metadata": {},
+    "autor_related": {
+      "value": 14,
+      "text": "Frente Parlamentar da Frente das Mudanças Climáticas"
+    },
+    "object_id": 14,
+    "nome": "Frente Parlamentar da Frente das Mudanças Climáticas",
+    "cargo": "",
+    "tipo": 2,
+    "content_type": 2,
+    "operadores": []
+  },
+  {
+    "id": 202,
+    "__str__": "Frente Parlamentar da Juventude",
+    "link_detail_backend": "/sistema/autor/202",
+    "metadata": {},
+    "autor_related": {
+      "value": 2,
+      "text": "Frente Parlamentar da Juventude"
+    },
+    "object_id": 2,
+    "nome": "Frente Parlamentar da Juventude",
+    "cargo": "",
+    "tipo": 2,
+    "content_type": 2,
+    "operadores": []
+  },
+  {
+    "id": 212,
+    "__str__": "Frente Parlamentar da Mulher",
+    "link_detail_backend": "/sistema/autor/212",
+    "metadata": {},
+    "autor_related": {
+      "value": 12,
+      "text": "Frente Parlamentar da Mulher"
+    },
+    "object_id": 12,
+    "nome": "Frente Parlamentar da Mulher",
+    "cargo": "",
+    "tipo": 2,
+    "content_type": 2,
+    "operadores": []
+  },
+  {
+    "id": 209,
+    "__str__": "Frente Parlamentar da Pessoa Idosa",
+    "link_detail_backend": "/sistema/autor/209",
+    "metadata": {},
+    "autor_related": {
+      "value": 9,
+      "text": "Frente Parlamentar da Pessoa Idosa"
+    },
+    "object_id": 9,
+    "nome": "Frente Parlamentar da Pessoa Idosa",
+    "cargo": "",
+    "tipo": 2,
+    "content_type": 2,
+    "operadores": []
+  },
+  {
+    "id": 215,
+    "__str__": "FRENTE PARLAMENTAR DE ENFRENTAMENTO AO CANCER E APOIO AOS PACIENTES ONCOLÓGICOS",
+    "link_detail_backend": "/sistema/autor/215",
+    "metadata": {},
+    "autor_related": {
+      "value": 15,
+      "text": "FRENTE PARLAMENTAR DE ENFRENTAMENTO AO CANCER E APOIO AOS PACIENTES ONCOLÓGICOS"
+    },
+    "object_id": 15,
+    "nome": "FRENTE PARLAMENTAR DE ENFRENTAMENTO AO CANCER E APOIO AOS PACIENTES ONCOLÓGICOS",
+    "cargo": "",
+    "tipo": 2,
+    "content_type": 2,
+    "operadores": []
+  },
+  {
+    "id": 211,
+    "__str__": "FRENTE PARLAMENTAR DE PROTEÇÃO À CRIANÇA, AO ADOLESCENTE E AO SISTEMA DE GARANTI",
+    "link_detail_backend": "/sistema/autor/211",
+    "metadata": {},
+    "autor_related": {
+      "value": 11,
+      "text": "FRENTE PARLAMENTAR DE PROTEÇÃO À CRIANÇA, AO ADOLESCENTE E AO SISTEMA DE GARANTI"
+    },
+    "object_id": 11,
+    "nome": "FRENTE PARLAMENTAR DE PROTEÇÃO À CRIANÇA, AO ADOLESCENTE E AO SISTEMA DE GARANTI",
+    "cargo": "",
+    "tipo": 2,
+    "content_type": 2,
+    "operadores": []
+  },
+  {
+    "id": 213,
+    "__str__": "Frente Parlamentar do Mercado Imobiliário",
+    "link_detail_backend": "/sistema/autor/213",
+    "metadata": {},
+    "autor_related": {
+      "value": 13,
+      "text": "Frente Parlamentar do Mercado Imobiliário"
+    },
+    "object_id": 13,
+    "nome": "Frente Parlamentar do Mercado Imobiliário",
+    "cargo": "",
+    "tipo": 2,
+    "content_type": 2,
+    "operadores": []
+  },
+  {
+    "id": 210,
+    "__str__": "Frente Parlamentar em Defesa da Saúde Mental",
+    "link_detail_backend": "/sistema/autor/210",
+    "metadata": {},
+    "autor_related": {
+      "value": 10,
+      "text": "Frente Parlamentar em Defesa da Saúde Mental"
+    },
+    "object_id": 10,
+    "nome": "Frente Parlamentar em Defesa da Saúde Mental",
+    "cargo": "",
+    "tipo": 2,
+    "content_type": 2,
+    "operadores": []
+  },
+  {
+    "id": 208,
+    "__str__": "Frente Parlamentar em defesa das crianças com espectro autista",
+    "link_detail_backend": "/sistema/autor/208",
+    "metadata": {},
+    "autor_related": {
+      "value": 8,
+      "text": "Frente Parlamentar em defesa das crianças com espectro autista"
+    },
+    "object_id": 8,
+    "nome": "Frente Parlamentar em defesa das crianças com espectro autista",
+    "cargo": "",
+    "tipo": 2,
+    "content_type": 2,
+    "operadores": []
+  },
+  {
+    "id": 207,
+    "__str__": "Frente Parlamentar em Defesa das Servidoras e dos Servidores Públicos",
+    "link_detail_backend": "/sistema/autor/207",
+    "metadata": {},
+    "autor_related": {
+      "value": 7,
+      "text": "Frente Parlamentar em Defesa das Servidoras e dos Servidores Públicos"
+    },
+    "object_id": 7,
+    "nome": "Frente Parlamentar em Defesa das Servidoras e dos Servidores Públicos",
+    "cargo": "",
+    "tipo": 2,
+    "content_type": 2,
+    "operadores": []
+  },
+  {
+    "id": 204,
+    "__str__": "Frente Parlamentar em Defesa dos Direitos da Criança e do Adolescente",
+    "link_detail_backend": "/sistema/autor/204",
+    "metadata": {},
+    "autor_related": {
+      "value": 4,
+      "text": "Frente Parlamentar em Defesa dos Direitos da Criança e do Adolescente"
+    },
+    "object_id": 4,
+    "nome": "Frente Parlamentar em Defesa dos Direitos da Criança e do Adolescente",
+    "cargo": "",
+    "tipo": 2,
+    "content_type": 2,
+    "operadores": []
+  },
+  {
+    "id": 203,
+    "__str__": "FRENTE PARLAMENTAR EM DEFESA DOS DIREITOS DOS ANIMAIS",
+    "link_detail_backend": "/sistema/autor/203",
+    "metadata": {},
+    "autor_related": {
+      "value": 3,
+      "text": "FRENTE PARLAMENTAR EM DEFESA DOS DIREITOS DOS ANIMAIS"
+    },
+    "object_id": 3,
+    "nome": "FRENTE PARLAMENTAR EM DEFESA DOS DIREITOS DOS ANIMAIS",
+    "cargo": "",
+    "tipo": 2,
+    "content_type": 2,
+    "operadores": []
+  },
+  {
+    "id": 218,
+    "__str__": "FRENTE PARLAMENTAR EM DEFESA DOS TRABALHADORES E TRABALHADORAS POR APLICATIVO",
+    "link_detail_backend": "/sistema/autor/218",
+    "metadata": {},
+    "autor_related": {
+      "value": 16,
+      "text": "FRENTE PARLAMENTAR EM DEFESA DOS TRABALHADORES E TRABALHADORAS POR APLICATIVO"
+    },
+    "object_id": 16,
+    "nome": "FRENTE PARLAMENTAR EM DEFESA DOS TRABALHADORES E TRABALHADORAS POR APLICATIVO",
+    "cargo": "",
+    "tipo": 2,
+    "content_type": 2,
+    "operadores": []
+  },
+  {
+    "id": 205,
+    "__str__": "FRENTE PARLAMENTAR EVANGÉLICA",
+    "link_detail_backend": "/sistema/autor/205",
+    "metadata": {},
+    "autor_related": {
+      "value": 5,
+      "text": "FRENTE PARLAMENTAR EVANGÉLICA"
+    },
+    "object_id": 5,
+    "nome": "FRENTE PARLAMENTAR EVANGÉLICA",
+    "cargo": "",
+    "tipo": 2,
+    "content_type": 2,
+    "operadores": []
+  },
+  {
+    "id": 206,
+    "__str__": "Frente Parlamentar para o fortalecimento e Apoio ao Cooperativismo",
+    "link_detail_backend": "/sistema/autor/206",
+    "metadata": {},
+    "autor_related": {
+      "value": 6,
+      "text": "Frente Parlamentar para o fortalecimento e Apoio ao Cooperativismo"
+    },
+    "object_id": 6,
+    "nome": "Frente Parlamentar para o fortalecimento e Apoio ao Cooperativismo",
+    "cargo": "",
+    "tipo": 2,
+    "content_type": 2,
+    "operadores": []
+  },
+  {
+    "id": 103,
+    "__str__": "Fúlvio Saulo",
+    "link_detail_backend": "/sistema/autor/103",
+    "metadata": {},
+    "autor_related": {
+      "value": 69,
+      "text": "Fúlvio Saulo"
+    },
+    "object_id": 69,
+    "nome": "FÚLVIO SAULO",
+    "cargo": "",
+    "tipo": 1,
+    "content_type": 1,
+    "operadores": [
+      78
+    ]
+  },
+  {
+    "id": 35,
+    "__str__": "Gabinete da Presidência - GABPRES",
+    "link_detail_backend": "/sistema/autor/35",
+    "metadata": {},
+    "autor_related": {
+      "value": 2,
+      "text": "Gabinete da Presidência - GABPRES"
+    },
+    "object_id": 2,
+    "nome": "Gabinete da Presidência - GABPRES",
+    "cargo": "",
+    "tipo": 4,
+    "content_type": 4,
+    "operadores": []
+  },
+  {
+    "id": 87,
+    "__str__": "George  Câmara",
+    "link_detail_backend": "/sistema/autor/87",
+    "metadata": {},
+    "autor_related": {
+      "value": 58,
+      "text": "George  Câmara"
+    },
+    "object_id": 58,
+    "nome": "George  Câmara",
+    "cargo": "",
+    "tipo": 1,
+    "content_type": 1,
+    "operadores": []
+  },
+  {
+    "id": 148,
+    "__str__": "Governista",
+    "link_detail_backend": "/sistema/autor/148",
+    "metadata": {},
+    "autor_related": {
+      "value": 1,
+      "text": "Governista"
+    },
+    "object_id": 1,
+    "nome": "Governista",
+    "cargo": "",
+    "tipo": 5,
+    "content_type": 5,
+    "operadores": []
+  },
+  {
+    "id": 216,
+    "__str__": "Governista",
+    "link_detail_backend": "/sistema/autor/216",
+    "metadata": {},
+    "autor_related": {
+      "value": 4,
+      "text": "Governista"
+    },
+    "object_id": 4,
+    "nome": "Governista",
+    "cargo": "",
+    "tipo": 5,
+    "content_type": 5,
+    "operadores": []
+  },
+  {
+    "id": 133,
+    "__str__": "Herberth Sena",
+    "link_detail_backend": "/sistema/autor/133",
+    "metadata": {},
+    "autor_related": {
+      "value": 81,
+      "text": "Herberth Sena"
+    },
+    "object_id": 81,
+    "nome": "Herberth Sena",
+    "cargo": "",
+    "tipo": 1,
+    "content_type": 1,
+    "operadores": [
+      135
+    ]
+  },
+  {
+    "id": 132,
+    "__str__": "Hermes Câmara",
+    "link_detail_backend": "/sistema/autor/132",
+    "metadata": {},
+    "autor_related": {
+      "value": 80,
+      "text": "Hermes Câmara"
+    },
+    "object_id": 80,
+    "nome": "Hermes Câmara",
+    "cargo": "",
+    "tipo": 1,
+    "content_type": 1,
+    "operadores": [
+      136
+    ]
+  },
+  {
+    "id": 88,
+    "__str__": "Hugo Manso",
+    "link_detail_backend": "/sistema/autor/88",
+    "metadata": {},
+    "autor_related": {
+      "value": 59,
+      "text": "Hugo Manso"
+    },
+    "object_id": 59,
+    "nome": "Hugo Manso",
+    "cargo": "",
+    "tipo": 1,
+    "content_type": 1,
+    "operadores": []
+  },
+  {
+    "id": 150,
+    "__str__": "Independentes",
+    "link_detail_backend": "/sistema/autor/150",
+    "metadata": {},
+    "autor_related": {
+      "value": 3,
+      "text": "Independentes"
+    },
+    "object_id": 3,
+    "nome": "Independentes",
+    "cargo": "",
+    "tipo": 5,
+    "content_type": 5,
+    "operadores": []
+  },
+  {
+    "id": 190,
+    "__str__": "Irapoã Nóbrega",
+    "link_detail_backend": "/sistema/autor/190",
+    "metadata": {},
+    "autor_related": {
+      "value": 98,
+      "text": "Irapoã Nóbrega"
+    },
+    "object_id": 98,
+    "nome": "Irapoã Nóbrega",
+    "cargo": "",
+    "tipo": 1,
+    "content_type": 1,
+    "operadores": [
+      222
+    ]
+  },
+  {
+    "id": 106,
+    "__str__": "Joanilson de Paulo Rêgo",
+    "link_detail_backend": "/sistema/autor/106",
+    "metadata": {},
+    "autor_related": {
+      "value": 70,
+      "text": "Joanilson de Paulo Rêgo"
+    },
+    "object_id": 70,
+    "nome": "Joanilson de Paulo Rêgo",
+    "cargo": "",
+    "tipo": 1,
+    "content_type": 1,
+    "operadores": []
+  },
+  {
+    "id": 185,
+    "__str__": "João Batista Torres",
+    "link_detail_backend": "/sistema/autor/185",
+    "metadata": {},
+    "autor_related": {
+      "value": 99,
+      "text": "João Batista Torres"
+    },
+    "object_id": 99,
+    "nome": "João Batista Torres",
+    "cargo": "",
+    "tipo": 1,
+    "content_type": 1,
+    "operadores": [
+      216
+    ]
+  },
+  {
+    "id": 89,
+    "__str__": "JocóJácome",
+    "link_detail_backend": "/sistema/autor/89",
+    "metadata": {},
+    "autor_related": {
+      "value": 60,
+      "text": "JocóJácome"
+    },
+    "object_id": 60,
+    "nome": "JocóJácome",
+    "cargo": "",
+    "tipo": 1,
+    "content_type": 1,
+    "operadores": []
+  },
+  {
+    "id": 18,
+    "__str__": "Julia Arruda",
+    "link_detail_backend": "/sistema/autor/18",
+    "metadata": {},
+    "autor_related": {
+      "value": 18,
+      "text": "Julia Arruda"
+    },
+    "object_id": 18,
+    "nome": "Julia Arruda",
+    "cargo": "",
+    "tipo": 1,
+    "content_type": 1,
+    "operadores": [
+      52
+    ]
+  },
+  {
+    "id": 64,
+    "__str__": "Júlio Protásio",
+    "link_detail_backend": "/sistema/autor/64",
+    "metadata": {},
+    "autor_related": {
+      "value": 35,
+      "text": "Júlio Protásio"
+    },
+    "object_id": 35,
+    "nome": "Júlio Protásio",
+    "cargo": "",
+    "tipo": 1,
+    "content_type": 1,
+    "operadores": []
+  },
+  {
+    "id": 97,
+    "__str__": "Júnior Grafith",
+    "link_detail_backend": "/sistema/autor/97",
+    "metadata": {},
+    "autor_related": {
+      "value": 68,
+      "text": "Júnior Grafith"
+    },
+    "object_id": 68,
+    "nome": "Júnior Grafith",
+    "cargo": "",
+    "tipo": 1,
+    "content_type": 1,
+    "operadores": []
+  },
+  {
+    "id": 96,
+    "__str__": "Justina Iva",
+    "link_detail_backend": "/sistema/autor/96",
+    "metadata": {},
+    "autor_related": {
+      "value": 67,
+      "text": "Justina Iva"
+    },
+    "object_id": 67,
+    "nome": "Justina Iva",
+    "cargo": "",
+    "tipo": 1,
+    "content_type": 1,
+    "operadores": []
+  },
+  {
+    "id": 19,
+    "__str__": "Klaus Araújo",
+    "link_detail_backend": "/sistema/autor/19",
+    "metadata": {},
+    "autor_related": {
+      "value": 19,
+      "text": "Klaus Araújo"
+    },
+    "object_id": 19,
+    "nome": "Klaus Araújo",
+    "cargo": "",
+    "tipo": 1,
+    "content_type": 1,
+    "operadores": [
+      73
+    ]
+  },
+  {
+    "id": 20,
+    "__str__": "Kleber Fernandes",
+    "link_detail_backend": "/sistema/autor/20",
+    "metadata": {},
+    "autor_related": {
+      "value": 20,
+      "text": "Kleber Fernandes"
+    },
+    "object_id": 20,
+    "nome": "Kleber Fernandes",
+    "cargo": "",
+    "tipo": 1,
+    "content_type": 1,
+    "operadores": [
+      70
+    ]
+  },
+  {
+    "id": 191,
+    "__str__": "Leo Souza",
+    "link_detail_backend": "/sistema/autor/191",
+    "metadata": {},
+    "autor_related": {
+      "value": 100,
+      "text": "Leo Souza"
+    },
+    "object_id": 100,
+    "nome": "Leo Souza",
+    "cargo": "",
+    "tipo": 1,
+    "content_type": 1,
+    "operadores": [
+      223
+    ]
+  },
+  {
+    "id": 131,
+    "__str__": "Luciano Nascimento",
+    "link_detail_backend": "/sistema/autor/131",
+    "metadata": {},
+    "autor_related": {
+      "value": 79,
+      "text": "Luciano Nascimento"
+    },
+    "object_id": 79,
+    "nome": "Luciano Nascimento",
+    "cargo": "",
+    "tipo": 1,
+    "content_type": 1,
+    "operadores": [
+      137
+    ]
+  },
+  {
+    "id": 100,
+    "__str__": "Luiz Almir",
+    "link_detail_backend": "/sistema/autor/100",
+    "metadata": {},
+    "autor_related": {
+      "value": 21,
+      "text": "Luiz Almir"
+    },
+    "object_id": 21,
+    "nome": "Luiz Almir",
+    "cargo": "",
+    "tipo": 1,
+    "content_type": 1,
+    "operadores": [
+      54
+    ]
+  },
+  {
+    "id": 91,
+    "__str__": "Luiz Almir",
+    "link_detail_backend": "/sistema/autor/91",
+    "metadata": {},
+    "autor_related": {
+      "value": 62,
+      "text": "Luiz Almir"
+    },
+    "object_id": 62,
+    "nome": "Luiz Almir",
+    "cargo": "",
+    "tipo": 1,
+    "content_type": 1,
+    "operadores": []
+  },
+  {
+    "id": 92,
+    "__str__": "Marcos Antonio",
+    "link_detail_backend": "/sistema/autor/92",
+    "metadata": {},
+    "autor_related": {
+      "value": 63,
+      "text": "Marcos Antonio"
+    },
+    "object_id": 63,
+    "nome": "Marcos Antonio",
+    "cargo": "",
+    "tipo": 1,
+    "content_type": 1,
+    "operadores": []
+  },
+  {
+    "id": 130,
+    "__str__": "Margarete Régia",
+    "link_detail_backend": "/sistema/autor/130",
+    "metadata": {},
+    "autor_related": {
+      "value": 78,
+      "text": "Margarete Régia"
+    },
+    "object_id": 78,
+    "nome": "Margarete Régia",
+    "cargo": "",
+    "tipo": 1,
+    "content_type": 1,
+    "operadores": [
+      138
+    ]
+  },
+  {
+    "id": 65,
+    "__str__": "Mauricio Gurgel",
+    "link_detail_backend": "/sistema/autor/65",
+    "metadata": {},
+    "autor_related": {
+      "value": 36,
+      "text": "Mauricio Gurgel"
+    },
+    "object_id": 36,
+    "nome": "Mauricio Gurgel",
+    "cargo": "",
+    "tipo": 1,
+    "content_type": 1,
+    "operadores": []
+  },
+  {
+    "id": 114,
+    "__str__": "Maurício Gurgel",
+    "link_detail_backend": "/sistema/autor/114",
+    "metadata": {},
+    "autor_related": {
+      "value": 72,
+      "text": "Maurício Gurgel"
+    },
+    "object_id": 72,
+    "nome": "Maurício Gurgel",
+    "cargo": "",
+    "tipo": 1,
+    "content_type": 1,
+    "operadores": [
+      76
+    ]
+  },
+  {
+    "id": 61,
+    "__str__": "Mesa Diretora",
+    "link_detail_backend": "/sistema/autor/61",
+    "metadata": {},
+    "autor_related": null,
+    "object_id": null,
+    "nome": "Mesa Diretora",
+    "cargo": "",
+    "tipo": 10,
+    "content_type": null,
+    "operadores": []
+  },
+  {
+    "id": 111,
+    "__str__": "Mesa Diretora",
+    "link_detail_backend": "/sistema/autor/111",
+    "metadata": {},
+    "autor_related": null,
+    "object_id": null,
+    "nome": "Mesa Diretora",
+    "cargo": "",
+    "tipo": 10,
+    "content_type": null,
+    "operadores": [
+      72
+    ]
+  },
+  {
+    "id": 60,
+    "__str__": "Mesa Diretora - MD",
+    "link_detail_backend": "/sistema/autor/60",
+    "metadata": {},
+    "autor_related": {
+      "value": 11,
+      "text": "Mesa Diretora - MD"
+    },
+    "object_id": 11,
+    "nome": "Mesa Diretora - MD",
+    "cargo": "",
+    "tipo": 4,
+    "content_type": 4,
+    "operadores": []
+  },
+  {
+    "id": 129,
+    "__str__": "Milklei Leite",
+    "link_detail_backend": "/sistema/autor/129",
+    "metadata": {},
+    "autor_related": {
+      "value": 77,
+      "text": "Milklei Leite"
+    },
+    "object_id": 77,
+    "nome": "Milklei Leite",
+    "cargo": "",
+    "tipo": 1,
+    "content_type": 1,
+    "operadores": [
+      139
+    ]
+  },
+  {
+    "id": 22,
+    "__str__": "Natália Bonavides",
+    "link_detail_backend": "/sistema/autor/22",
+    "metadata": {},
+    "autor_related": {
+      "value": 22,
+      "text": "Natália Bonavides"
+    },
+    "object_id": 22,
+    "nome": "Natália Bonavides",
+    "cargo": "",
+    "tipo": 1,
+    "content_type": 1,
+    "operadores": []
+  },
+  {
+    "id": 23,
+    "__str__": "Ney Lopes Jr",
+    "link_detail_backend": "/sistema/autor/23",
+    "metadata": {},
+    "autor_related": {
+      "value": 23,
+      "text": "Ney Lopes Jr"
+    },
+    "object_id": 23,
+    "nome": "Ney Lopes Jr",
+    "cargo": "",
+    "tipo": 1,
+    "content_type": 1,
+    "operadores": [
+      56
+    ]
+  },
+  {
+    "id": 24,
+    "__str__": "Nina Souza",
+    "link_detail_backend": "/sistema/autor/24",
+    "metadata": {},
+    "autor_related": {
+      "value": 24,
+      "text": "Nina Souza"
+    },
+    "object_id": 24,
+    "nome": "Nina Souza",
+    "cargo": "",
+    "tipo": 1,
+    "content_type": 1,
+    "operadores": [
+      57
+    ]
+  },
+  {
+    "id": 139,
+    "__str__": "Nivaldo Bacurau",
+    "link_detail_backend": "/sistema/autor/139",
+    "metadata": {},
+    "autor_related": {
+      "value": 87,
+      "text": "Nivaldo Bacurau"
+    },
+    "object_id": 87,
+    "nome": "Nivaldo Bacurau",
+    "cargo": "",
+    "tipo": 1,
+    "content_type": 1,
+    "operadores": [
+      142
+    ]
+  },
+  {
+    "id": 149,
+    "__str__": "Oposição",
+    "link_detail_backend": "/sistema/autor/149",
+    "metadata": {},
+    "autor_related": {
+      "value": 2,
+      "text": "Oposição"
+    },
+    "object_id": 2,
+    "nome": "Oposição",
+    "cargo": "",
+    "tipo": 5,
+    "content_type": 5,
+    "operadores": []
+  },
+  {
+    "id": 25,
+    "__str__": "Paulinho Freire",
+    "link_detail_backend": "/sistema/autor/25",
+    "metadata": {},
+    "autor_related": {
+      "value": 25,
+      "text": "Paulinho Freire"
+    },
+    "object_id": 25,
+    "nome": "Paulinho Freire",
+    "cargo": "",
+    "tipo": 1,
+    "content_type": 1,
+    "operadores": [
+      71
+    ]
+  },
+  {
+    "id": 145,
+    "__str__": "Pedro Gorki",
+    "link_detail_backend": "/sistema/autor/145",
+    "metadata": {},
+    "autor_related": {
+      "value": 88,
+      "text": "Pedro Gorki"
+    },
+    "object_id": 88,
+    "nome": "Pedro Gorki",
+    "cargo": "",
+    "tipo": 1,
+    "content_type": 1,
+    "operadores": [
+      158
+    ]
+  },
+  {
+    "id": 193,
+    "__str__": "Pedro Henrique",
+    "link_detail_backend": "/sistema/autor/193",
+    "metadata": {},
+    "autor_related": {
+      "value": 102,
+      "text": "Pedro Henrique"
+    },
+    "object_id": 102,
+    "nome": "Pedro Henrique",
+    "cargo": "",
+    "tipo": 1,
+    "content_type": 1,
+    "operadores": [
+      224
+    ]
+  },
+  {
+    "id": 134,
+    "__str__": "Peixoto",
+    "link_detail_backend": "/sistema/autor/134",
+    "metadata": {},
+    "autor_related": {
+      "value": 82,
+      "text": "Peixoto"
+    },
+    "object_id": 82,
+    "nome": "Peixoto",
+    "cargo": "",
+    "tipo": 1,
+    "content_type": 1,
+    "operadores": [
+      134
+    ]
+  },
+  {
+    "id": 38,
+    "__str__": "Plenário - PLEN",
+    "link_detail_backend": "/sistema/autor/38",
+    "metadata": {},
+    "autor_related": {
+      "value": 5,
+      "text": "Plenário - PLEN"
+    },
+    "object_id": 5,
+    "nome": "Plenário - PLEN",
+    "cargo": "",
+    "tipo": 4,
+    "content_type": 4,
+    "operadores": []
+  },
+  {
+    "id": 200,
+    "__str__": "Prefeitura Municipal - PMN",
+    "link_detail_backend": "/sistema/autor/200",
+    "metadata": {},
+    "autor_related": {
+      "value": 18,
+      "text": "Prefeitura Municipal - PMN"
+    },
+    "object_id": 18,
+    "nome": "Prefeitura Municipal - PMN",
+    "cargo": "",
+    "tipo": 4,
+    "content_type": 4,
+    "operadores": []
+  },
+  {
+    "id": 26,
+    "__str__": "Preto Aquino",
+    "link_detail_backend": "/sistema/autor/26",
+    "metadata": {},
+    "autor_related": {
+      "value": 26,
+      "text": "Preto Aquino"
+    },
+    "object_id": 26,
+    "nome": "Preto Aquino",
+    "cargo": "",
+    "tipo": 1,
+    "content_type": 1,
+    "operadores": [
+      35
+    ]
+  },
+  {
+    "id": 58,
+    "__str__": "Procuradoria Jurídica - PJC",
+    "link_detail_backend": "/sistema/autor/58",
+    "metadata": {},
+    "autor_related": {
+      "value": 10,
+      "text": "Procuradoria Jurídica - PJC"
+    },
+    "object_id": 10,
+    "nome": "Procuradoria Jurídica - PJC",
+    "cargo": "",
+    "tipo": 4,
+    "content_type": 4,
+    "operadores": []
+  },
+  {
+    "id": 184,
+    "__str__": "Procuradoria Legislativa - PLEG",
+    "link_detail_backend": "/sistema/autor/184",
+    "metadata": {},
+    "autor_related": {
+      "value": 17,
+      "text": "Procuradoria Legislativa - PLEG"
+    },
+    "object_id": 17,
+    "nome": "Procuradoria Legislativa - PLEG",
+    "cargo": "",
+    "tipo": 4,
+    "content_type": 4,
+    "operadores": []
+  },
+  {
+    "id": 128,
+    "__str__": "Professor Robério Paulino",
+    "link_detail_backend": "/sistema/autor/128",
+    "metadata": {},
+    "autor_related": {
+      "value": 76,
+      "text": "Professor Robério Paulino"
+    },
+    "object_id": 76,
+    "nome": "Professor Robério Paulino",
+    "cargo": "",
+    "tipo": 1,
+    "content_type": 1,
+    "operadores": [
+      140
+    ]
+  },
+  {
+    "id": 34,
+    "__str__": "Protocolo - PROT",
+    "link_detail_backend": "/sistema/autor/34",
+    "metadata": {},
+    "autor_related": {
+      "value": 1,
+      "text": "Protocolo - PROT"
+    },
+    "object_id": 1,
+    "nome": "Protocolo - PROT",
+    "cargo": "",
+    "tipo": 4,
+    "content_type": 4,
+    "operadores": []
+  },
+  {
+    "id": 94,
+    "__str__": "Rafael Motta",
+    "link_detail_backend": "/sistema/autor/94",
+    "metadata": {},
+    "autor_related": {
+      "value": 65,
+      "text": "Rafael Motta"
+    },
+    "object_id": 65,
+    "nome": "Rafael Motta",
+    "cargo": "",
+    "tipo": 1,
+    "content_type": 1,
+    "operadores": []
+  },
+  {
+    "id": 125,
+    "__str__": "Raimundo Jorge",
+    "link_detail_backend": "/sistema/autor/125",
+    "metadata": {},
+    "autor_related": {
+      "value": 73,
+      "text": "Raimundo Jorge"
+    },
+    "object_id": 73,
+    "nome": "Raimundo Jorge",
+    "cargo": "",
+    "tipo": 1,
+    "content_type": 1,
+    "operadores": [
+      113
+    ]
+  },
+  {
+    "id": 27,
+    "__str__": "Raniere Barbosa",
+    "link_detail_backend": "/sistema/autor/27",
+    "metadata": {},
+    "autor_related": {
+      "value": 27,
+      "text": "Raniere Barbosa"
+    },
+    "object_id": 27,
+    "nome": "Raniere Barbosa",
+    "cargo": "",
+    "tipo": 1,
+    "content_type": 1,
+    "operadores": [
+      59
+    ]
+  },
+  {
+    "id": 110,
+    "__str__": "Redação de Ofícios - REDOF",
+    "link_detail_backend": "/sistema/autor/110",
+    "metadata": {},
+    "autor_related": {
+      "value": 14,
+      "text": "Redação de Ofícios - REDOF"
+    },
+    "object_id": 14,
+    "nome": "Redação de Ofícios - REDOF",
+    "cargo": "",
+    "tipo": 4,
+    "content_type": 4,
+    "operadores": []
+  },
+  {
+    "id": 56,
+    "__str__": "Redação Final - RDF",
+    "link_detail_backend": "/sistema/autor/56",
+    "metadata": {},
+    "autor_related": {
+      "value": 8,
+      "text": "Redação Final - RDF"
+    },
+    "object_id": 8,
+    "nome": "Redação Final - RDF",
+    "cargo": "",
+    "tipo": 4,
+    "content_type": 4,
+    "operadores": []
+  },
+  {
+    "id": 28,
+    "__str__": "Robson Carvalho",
+    "link_detail_backend": "/sistema/autor/28",
+    "metadata": {},
+    "autor_related": {
+      "value": 28,
+      "text": "Robson Carvalho"
+    },
+    "object_id": 28,
+    "nome": "Robson Carvalho",
+    "cargo": "",
+    "tipo": 1,
+    "content_type": 1,
+    "operadores": [
+      60
+    ]
+  },
+  {
+    "id": 194,
+    "__str__": "Samanda",
+    "link_detail_backend": "/sistema/autor/194",
+    "metadata": {},
+    "autor_related": {
+      "value": 103,
+      "text": "Samanda"
+    },
+    "object_id": 103,
+    "nome": "Samanda",
+    "cargo": "",
+    "tipo": 1,
+    "content_type": 1,
+    "operadores": [
+      225
+    ]
+  },
+  {
+    "id": 29,
+    "__str__": "Sandro Pimentel",
+    "link_detail_backend": "/sistema/autor/29",
+    "metadata": {},
+    "autor_related": {
+      "value": 29,
+      "text": "Sandro Pimentel"
+    },
+    "object_id": 29,
+    "nome": "Sandro Pimentel",
+    "cargo": "",
+    "tipo": 1,
+    "content_type": 1,
+    "operadores": []
+  },
+  {
+    "id": 51,
+    "__str__": "CS - Comissão de Saúde",
+    "link_detail_backend": "/sistema/autor/51",
+    "metadata": {},
+    "autor_related": {
+      "value": 14,
+      "text": "CS - Comissão de Saúde"
+    },
+    "object_id": 14,
+    "nome": "SD - Comissão de Saúde",
+    "cargo": "",
+    "tipo": 3,
+    "content_type": 3,
+    "operadores": []
+  },
+  {
+    "id": 37,
+    "__str__": "Secretaria Comissões - SECCOM",
+    "link_detail_backend": "/sistema/autor/37",
+    "metadata": {},
+    "autor_related": {
+      "value": 4,
+      "text": "Secretaria Comissões - SECCOM"
+    },
+    "object_id": 4,
+    "nome": "Secretaria Comissões - SECCOM",
+    "cargo": "",
+    "tipo": 4,
+    "content_type": 4,
+    "operadores": []
+  },
+  {
+    "id": 36,
+    "__str__": "Secretaria Legislativa - SECRLEG",
+    "link_detail_backend": "/sistema/autor/36",
+    "metadata": {},
+    "autor_related": {
+      "value": 3,
+      "text": "Secretaria Legislativa - SECRLEG"
+    },
+    "object_id": 3,
+    "nome": "Secretaria Legislativa - SECRLEG",
+    "cargo": "",
+    "tipo": 4,
+    "content_type": 4,
+    "operadores": []
+  },
+  {
+    "id": 54,
+    "__str__": "Sérgio Pinheiro",
+    "link_detail_backend": "/sistema/autor/54",
+    "metadata": {},
+    "autor_related": {
+      "value": 32,
+      "text": "Sérgio Pinheiro"
+    },
+    "object_id": 32,
+    "nome": "Sergio Bezerra Pinheiro",
+    "cargo": "",
+    "tipo": 1,
+    "content_type": 1,
+    "operadores": []
+  },
+  {
+    "id": 109,
+    "__str__": "Setor de Transporte - ST",
+    "link_detail_backend": "/sistema/autor/109",
+    "metadata": {},
+    "autor_related": {
+      "value": 13,
+      "text": "Setor de Transporte - ST"
+    },
+    "object_id": 13,
+    "nome": "Setor de Transporte - ST",
+    "cargo": "",
+    "tipo": 4,
+    "content_type": 4,
+    "operadores": []
+  },
+  {
+    "id": 195,
+    "__str__": "Subtenente Eliabe",
+    "link_detail_backend": "/sistema/autor/195",
+    "metadata": {},
+    "autor_related": {
+      "value": 96,
+      "text": "Subtenente Eliabe"
+    },
+    "object_id": 96,
+    "nome": "Subtenente Eliabe",
+    "cargo": "",
+    "tipo": 1,
+    "content_type": 1,
+    "operadores": [
+      226
+    ]
+  },
+  {
+    "id": 30,
+    "__str__": "Sueldo Medeiros",
+    "link_detail_backend": "/sistema/autor/30",
+    "metadata": {},
+    "autor_related": {
+      "value": 30,
+      "text": "Sueldo Medeiros"
+    },
+    "object_id": 30,
+    "nome": "Sueldo Medeiros",
+    "cargo": "",
+    "tipo": 1,
+    "content_type": 1,
+    "operadores": [
+      62
+    ]
+  },
+  {
+    "id": 196,
+    "__str__": "Tárcio de Eudiane",
+    "link_detail_backend": "/sistema/autor/196",
+    "metadata": {},
+    "autor_related": {
+      "value": 104,
+      "text": "Tárcio de Eudiane"
+    },
+    "object_id": 104,
+    "nome": "Tárcio de Eudiane",
+    "cargo": "",
+    "tipo": 1,
+    "content_type": 1,
+    "operadores": [
+      227
+    ]
+  },
+  {
+    "id": 127,
+    "__str__": "Tércio Tinôco",
+    "link_detail_backend": "/sistema/autor/127",
+    "metadata": {},
+    "autor_related": {
+      "value": 75,
+      "text": "Tércio Tinôco"
+    },
+    "object_id": 75,
+    "nome": "Tércio Tinôco",
+    "cargo": "",
+    "tipo": 1,
+    "content_type": 1,
+    "operadores": [
+      141
+    ]
+  },
+  {
+    "id": 197,
+    "__str__": "Thabatta Pimenta",
+    "link_detail_backend": "/sistema/autor/197",
+    "metadata": {},
+    "autor_related": {
+      "value": 105,
+      "text": "Thabatta Pimenta"
+    },
+    "object_id": 105,
+    "nome": "Thabatta Pimenta",
+    "cargo": "",
+    "tipo": 1,
+    "content_type": 1,
+    "operadores": [
+      228
+    ]
+  },
+  {
+    "id": 198,
+    "__str__": "Tony Henrique",
+    "link_detail_backend": "/sistema/autor/198",
+    "metadata": {},
+    "autor_related": {
+      "value": 97,
+      "text": "Tony Henrique"
+    },
+    "object_id": 97,
+    "nome": "Tony Henrique",
+    "cargo": "",
+    "tipo": 1,
+    "content_type": 1,
+    "operadores": [
+      229
+    ]
+  },
+  {
+    "id": 181,
+    "__str__": "Tribunal de Contas do Rio Grande do Norte - TCE/RN",
+    "link_detail_backend": "/sistema/autor/181",
+    "metadata": {},
+    "autor_related": {
+      "value": 16,
+      "text": "Tribunal de Contas do Rio Grande do Norte - TCE/RN"
+    },
+    "object_id": 16,
+    "nome": "Tribunal de Contas do Rio Grande do Norte - TCE/RN",
+    "cargo": "",
+    "tipo": 4,
+    "content_type": 4,
+    "operadores": []
+  },
+  {
+    "id": 31,
+    "__str__": "Ubaldo Fernandes",
+    "link_detail_backend": "/sistema/autor/31",
+    "metadata": {},
+    "autor_related": {
+      "value": 31,
+      "text": "Ubaldo Fernandes"
+    },
+    "object_id": 31,
+    "nome": "Ubaldo Fernandes",
+    "cargo": "",
+    "tipo": 1,
+    "content_type": 1,
+    "operadores": []
+  },
+  {
+    "id": 57,
+    "__str__": "Vereador(a) - VER",
+    "link_detail_backend": "/sistema/autor/57",
+    "metadata": {},
+    "autor_related": {
+      "value": 9,
+      "text": "Vereador(a) - VER"
+    },
+    "object_id": 9,
+    "nome": "Vereador(a) - VER",
+    "cargo": "",
+    "tipo": 4,
+    "content_type": 4,
+    "operadores": []
+  },
+  {
+    "id": 180,
+    "__str__": "Zé Humberto",
+    "link_detail_backend": "/sistema/autor/180",
+    "metadata": {},
+    "autor_related": {
+      "value": 91,
+      "text": "Zé Humberto"
+    },
+    "object_id": 91,
+    "nome": "Zé Humberto",
+    "cargo": "",
+    "tipo": 1,
+    "content_type": 1,
+    "operadores": [
+      172
+    ]
+  }
+]

@@ -1,0 +1,25 @@
+services:
+  radar-natal:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    restart: unless-stopped
+    expose:
+      - "3000"
+    environment:
+      - NODE_ENV=production
+      - PORT=3000
+      - TZ=America/Fortaleza
+    volumes:
+      - radar_public_data:/app/public/data
+      - radar_raw_data:/app/data
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://127.0.0.1:3000/health"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+
+volumes:
+  radar_public_data:
+  radar_raw_data:

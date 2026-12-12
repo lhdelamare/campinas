@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "__str__": "Aprovada por unanimidade",
+    "link_detail_backend": "/sistema/sessao-plenaria/tipo-resultado-votacao/1",
+    "metadata": {},
+    "nome": "Aprovada por unanimidade",
+    "natureza": "A"
+  },
+  {
+    "id": 2,
+    "__str__": "Aprovada por maioria simples",
+    "link_detail_backend": "/sistema/sessao-plenaria/tipo-resultado-votacao/2",
+    "metadata": {},
+    "nome": "Aprovada por maioria simples",
+    "natureza": "A"
+  },
+  {
+    "id": 3,
+    "__str__": "Aprovada por maioria absoluta",
+    "link_detail_backend": "/sistema/sessao-plenaria/tipo-resultado-votacao/3",
+    "metadata": {},
+    "nome": "Aprovada por maioria absoluta",
+    "natureza": "A"
+  },
+  {
+    "id": 4,
+    "__str__": "Aprovada por quórum qualificado",
+    "link_detail_backend": "/sistema/sessao-plenaria/tipo-resultado-votacao/4",
+    "metadata": {},
+    "nome": "Aprovada por quórum qualificado",
+    "natureza": "A"
+  },
+  {
+    "id": 5,
+    "__str__": "Rejeitada",
+    "link_detail_backend": "/sistema/sessao-plenaria/tipo-resultado-votacao/5",
+    "metadata": {},
+    "nome": "Rejeitada",
+    "natureza": "R"
+  },
+  {
+    "id": 6,
+    "__str__": "Adiada",
+    "link_detail_backend": "/sistema/sessao-plenaria/tipo-resultado-votacao/6",
+    "metadata": {},
+    "nome": "Adiada",
+    "natureza": ""
+  },
+  {
+    "id": 7,
+    "__str__": "Retirada de pauta",
+    "link_detail_backend": "/sistema/sessao-plenaria/tipo-resultado-votacao/7",
+    "metadata": {},
+    "nome": "Retirada de pauta",
+    "natureza": ""
+  },
+  {
+    "id": 8,
+    "__str__": "Não alcançado o quórum mínimo",
+    "link_detail_backend": "/sistema/sessao-plenaria/tipo-resultado-votacao/8",
+    "metadata": {},
+    "nome": "Não alcançado o quórum mínimo",
+    "natureza": ""
+  },
+  {
+    "id": 9,
+    "__str__": "Lido no expediente",
+    "link_detail_backend": "/sistema/sessao-plenaria/tipo-resultado-votacao/9",
+    "metadata": {},
+    "nome": "Lido no expediente",
+    "natureza": ""
+  },
+  {
+    "id": 10,
+    "__str__": "adiada a votação em razão do encerramento da sessão",
+    "link_detail_backend": "/sistema/sessao-plenaria/tipo-resultado-votacao/10",
+    "metadata": {},
+    "nome": "adiada a votação em razão do encerramento da sessão",
+    "natureza": ""
+  },
+  {
+    "id": 11,
+    "__str__": "Veto Derrubado",
+    "link_detail_backend": "/sistema/sessao-plenaria/tipo-resultado-votacao/11",
+    "metadata": {},
+    "nome": "Veto Derrubado",
+    "natureza": "A"
+  },
+  {
+    "id": 12,
+    "__str__": "Veto mantido",
+    "link_detail_backend": "/sistema/sessao-plenaria/tipo-resultado-votacao/12",
+    "metadata": {},
+    "nome": "Veto mantido",
+    "natureza": "R"
+  }
+]

@@ -1,0 +1,57 @@
+[
+  {
+    "id": 5,
+    "__str__": "20ª (2025 - 2028) (Atual)",
+    "link_detail_backend": "/sistema/parlamentar/legislatura/5",
+    "metadata": {},
+    "numero": 20,
+    "data_inicio": "2025-01-01",
+    "data_fim": "2028-12-31",
+    "data_eleicao": "2024-10-06",
+    "observacao": ""
+  },
+  {
+    "id": 4,
+    "__str__": "19ª (2021 - 2024) ",
+    "link_detail_backend": "/sistema/parlamentar/legislatura/4",
+    "metadata": {},
+    "numero": 19,
+    "data_inicio": "2021-01-01",
+    "data_fim": "2024-12-31",
+    "data_eleicao": "2020-11-15",
+    "observacao": ""
+  },
+  {
+    "id": 1,
+    "__str__": "18ª (2017 - 2020) ",
+    "link_detail_backend": "/sistema/parlamentar/legislatura/1",
+    "metadata": {},
+    "numero": 18,
+    "data_inicio": "2017-01-01",
+    "data_fim": "2020-12-31",
+    "data_eleicao": "2016-10-02",
+    "observacao": ""
+  },
+  {
+    "id": 2,
+    "__str__": "17ª (2013 - 2016) ",
+    "link_detail_backend": "/sistema/parlamentar/legislatura/2",
+    "metadata": {},
+    "numero": 17,
+    "data_inicio": "2013-01-01",
+    "data_fim": "2016-12-31",
+    "data_eleicao": "2012-10-07",
+    "observacao": ""
+  },
+  {
+    "id": 3,
+    "__str__": "16ª (2009 - 2012) ",
+    "link_detail_backend": "/sistema/parlamentar/legislatura/3",
+    "metadata": {},
+    "numero": 16,
+    "data_inicio": "2009-01-01",
+    "data_fim": "2012-12-31",
+    "data_eleicao": "2008-10-26",
+    "observacao": ""
+  }
+]
