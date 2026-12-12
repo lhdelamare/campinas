@@ -143,6 +143,15 @@ export function HomePage() {
     <div className="max-w-7xl mx-auto px-4 lg:px-gutter-lg py-7 lg:py-12 flex flex-col gap-12 lg:gap-16">
       {/* 1. HERO MODERNO */}
       <section aria-labelledby="hero-title" className="flex flex-col gap-6">
+        {/* Banner principal com o logo */}
+        <div className="w-full rounded-[28px] bg-gradient-to-r from-white via-slate-50/70 to-emerald-50/40 border border-slate-200/80 px-5 py-5 sm:px-10 sm:py-7 shadow-[0_2px_16px_rgba(15,23,42,0.04)] flex items-center justify-center">
+          <img
+            src="/logo.png"
+            alt="Radar Político Natal"
+            className="h-24 sm:h-32 md:h-36 w-auto max-w-full object-contain select-none"
+          />
+        </div>
+
         <div className="flex flex-col gap-3">
           <div className="flex flex-wrap items-center gap-2.5">
             <a

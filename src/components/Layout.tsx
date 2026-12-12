@@ -6,7 +6,6 @@ import {
   FileText,
   Home,
   MapPin,
-  Radar,
   Scale,
   Search,
   Users,
@@ -85,12 +84,14 @@ export function Layout({ children, updatedAt }: LayoutProps) {
             to="/"
             className="flex items-center gap-2.5 shrink-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-slate-900 rounded-xl"
           >
-            <div className="w-10 h-10 rounded-2xl bg-slate-950 text-white flex items-center justify-center shrink-0 shadow-xs">
-              <Radar className="w-5 h-5" />
-            </div>
+            <img
+              src="/logo-solo.png"
+              alt="Logo Radar Político Natal"
+              className="w-10 h-10 object-contain shrink-0"
+            />
             <div className="flex flex-col">
               <span className="font-headline text-title-md font-bold text-slate-950 leading-none tracking-tight">
-                Radar Natal
+                Radar Político Natal
               </span>
               <span className="font-label text-[11px] text-slate-500 mt-0.5">
                 Dados oficiais da Câmara de Natal
@@ -240,7 +241,7 @@ export function Layout({ children, updatedAt }: LayoutProps) {
           <div className="flex flex-col gap-1.5">
             <p className="font-headline text-label-lg font-bold text-slate-900 flex items-center gap-2">
               <Database className="w-4 h-4 text-slate-700" />
-              Radar Natal · Somente dados oficiais da Câmara Municipal de Natal
+              Radar Político Natal · Somente dados oficiais da Câmara Municipal de Natal
             </p>
             <p className="font-mono text-mono-sm text-slate-500 tabular-nums">
               Sem notas, rankings subjetivos ou opiniões · Toque em qualquer número para abrir a fonte no SAPL
