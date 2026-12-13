@@ -16,11 +16,13 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 RAW_DIR = ROOT / "data" / "sapl"
+TRANSP_DIR = ROOT / "data" / "transparencia"
 PUBLIC_DATA_DIR = ROOT / "public" / "data"
 GESTAO_ID = "leg-19"
 LEGISLATURA_ID = 19
 LEGISLATURA_NUM = 19
 SAPL_BASE = "https://sapl.campinas.sp.leg.br"
+TRANSP_BASE = "https://transparencia.campinas.sp.leg.br"
 PORTAL_CAMARA = "https://www.campinas.sp.leg.br/"
 
 OUT_DIR = PUBLIC_DATA_DIR / "gestoes" / GESTAO_ID
@@ -538,6 +540,23 @@ def clean_bio(bio: str) -> str:
     return re.sub(r"\s+", " ", text).strip()
 
 
+def clean_rich_text(raw: str) -> str:
+    if not raw:
+        return ""
+    text = re.sub(r"(?i)<\s*br\s*/?\s*>", "\n", raw)
+    text = re.sub(r"(?i)</\s*(p|div|li|tr|h[1-6])\s*>", "\n", text)
+    text = re.sub(r"<[^>]+>", " ", text)
+    text = html.unescape(text)
+    lines = [re.sub(r"[ \t\r]+", " ", ln).strip() for ln in text.split("\n")]
+    out = []
+    for ln in lines:
+        if ln:
+            out.append(ln)
+        elif out and out[-1] != "":
+            out.append("")
+    return "\n".join(out).strip()
+
+
 def is_sessao_leg_atual(s: dict) -> bool:
     if s.get("legislatura_numero") == LEGISLATURA_NUM:
         return True
@@ -568,6 +587,580 @@ def get_sessao_titulo(s: dict, tipo_nome: str) -> str:
     return f"{num}ª Reunião {tipo_nome} ({leg})"
 
 
+def load_transp(name: str):
+    path = TRANSP_DIR / name
+    if not path.exists():
+        return []
+    with open(path, encoding="utf-8") as f:
+        return json.load(f)
+
+
+def to_float(val) -> float:
+    if val is None or val == "":
+        return 0.0
+    try:
+        return round(float(str(val).replace(",", ".")), 2)
+    except Exception:
+        return 0.0
+
+
+def empty_gasto_totals():
+    return {
+        "total_geral": 0.0,
+        "total_gabinete": 0.0,
+        "funcionarios": 0.0,
+        "subsidio_bruto": 0.0,
+        "subsidio_liquido": 0.0,
+        "combustivel": 0.0,
+        "combustivel_litros": 0.0,
+        "material": 0.0,
+        "honrarias": 0.0,
+        "viagens": 0.0,
+        "reprografia_qtd": 0,
+        "correspondencia_qtd": 0,
+    }
+
+
+def finalize_totals(t: dict) -> dict:
+    for k in ("funcionarios", "subsidio_bruto", "subsidio_liquido", "combustivel", "combustivel_litros", "material", "honrarias", "viagens"):
+        t[k] = round(t[k], 2)
+    t["total_gabinete"] = round(t["funcionarios"] + t["combustivel"] + t["material"] + t["honrarias"] + t["viagens"], 2)
+    t["total_geral"] = round(t["total_gabinete"] + t["subsidio_bruto"], 2)
+    return t
+
+
+def process_transparencia(vereadores_out: list, parlamentares_raw: dict, now_iso: str):
+    if not TRANSP_DIR.exists():
+        return None, None, None, {}
+
+    ver_by_id = {v["id"]: v for v in vereadores_out}
+    by_mat = {}
+    by_name = {}
+    for v in vereadores_out:
+        pid = v["id"]
+        raw = parlamentares_raw.get(pid, {})
+        mat = re.sub(r"^CM", "", (raw.get("matricula") or "").strip(), flags=re.I)
+        if mat:
+            by_mat[mat] = pid
+        by_name[norm(v["nome_completo"])] = pid
+        by_name[norm(v["nome"])] = pid
+
+    TIPO_COMBUSTIVEL_MAP = {
+        "1": "Gasolina",
+        "2": "Etanol",
+        "3": "Diesel",
+        "4": "GNV",
+    }
+    TIPO_CORRESP_MAP = {
+        "S": "Carta Simples",
+        "R": "Carta Registrada",
+        "A": "AR (Aviso de Recebimento)",
+        "D": "SEDEX",
+    }
+
+    slug_by_pid = {}
+    per_parl = {}
+    for v in vereadores_out:
+        pid = v["id"]
+        per_parl[pid] = {
+            "totais": empty_gasto_totals(),
+            "por_ano": {"2025": empty_gasto_totals(), "2026": empty_gasto_totals()},
+            "mensal": defaultdict(lambda: {
+                "funcionarios": 0.0,
+                "subsidio_bruto": 0.0,
+                "subsidio_liquido": 0.0,
+                "combustivel": 0.0,
+                "material": 0.0,
+                "honrarias": 0.0,
+                "viagens": 0.0,
+                "reprografia_qtd": 0,
+                "correspondencia_qtd": 0,
+                "vagas": 0,
+            }),
+            "cargos_mensal": [],
+            "salarios": [],
+            "combustivel_itens": [],
+            "material_itens": [],
+            "reprografia_mensal": [],
+            "correspondencia_mensal": [],
+            "honrarias_itens": [],
+            "viagens_itens": [],
+        }
+
+    def _add_amount(pid: int, ano: int, mes: int, field: str, val: float, extra_litros: float = 0.0):
+        if pid not in per_parl:
+            return
+        ano_s = str(ano)
+        ym = f"{ano:04d}-{mes:02d}"
+        st = per_parl[pid]
+        st["totais"][field] += val
+        if ano_s in st["por_ano"]:
+            st["por_ano"][ano_s][field] += val
+        if extra_litros:
+            st["totais"]["combustivel_litros"] += extra_litros
+            if ano_s in st["por_ano"]:
+                st["por_ano"][ano_s]["combustivel_litros"] += extra_litros
+        if mes <= 12:
+            st["mensal"][ym][field] += val
+
+    # 1. Funcionários por gabinete (2025 + 2026)
+    for ano in (2025, 2026):
+        for r in load_transp(f"funcionarios_gabinete_{ano}.json"):
+            vinfo = r.get("vereador") or {}
+            pid = vinfo.get("idSAPL")
+            if pid not in per_parl:
+                continue
+            if vinfo.get("slug"):
+                slug_by_pid[pid] = vinfo["slug"]
+            dref = (r.get("data_referencia") or f"{ano}-01-01")
+            m_ano = int(dref[:4])
+            m_mes = int(dref[5:7])
+            ym = f"{m_ano:04d}-{m_mes:02d}"
+            val = to_float(r.get("total_mes"))
+            vagas = int(r.get("vagas_ocupadas") or 0)
+            cargo_nome = (r.get("cargo") or {}).get("nome") or "Cargo de gabinete"
+            _add_amount(pid, m_ano, m_mes, "funcionarios", val)
+            per_parl[pid]["mensal"][ym]["vagas"] += vagas
+            per_parl[pid]["cargos_mensal"].append({
+                "ym": ym,
+                "ano": m_ano,
+                "mes": m_mes,
+                "cargo": cargo_nome,
+                "vagas": vagas,
+                "total": val,
+            })
+
+    # 2. Remuneração mensal dos vereadores (2025 + 2026, inclui mês 13 = 13º)
+    for ano in (2025, 2026):
+        for r in load_transp(f"remuneracao_vereadores_{ano}.json"):
+            mat = str(r.get("matricula") or "").strip()
+            nm = norm(r.get("nome_servidor") or "")
+            pid = by_mat.get(mat) or by_name.get(nm)
+            if pid not in per_parl:
+                continue
+            m_ano = int(r.get("ano") or ano)
+            m_mes = int(r.get("mes") or 1)
+            bruto = to_float(r.get("bruto"))
+            eventuais = to_float(r.get("eventuais"))
+            auxilios = to_float(r.get("auxilios"))
+            ferias = to_float(r.get("ferias"))
+            ant13 = to_float(r.get("antecipacao_13"))
+            descontos = to_float(r.get("descontos_legais"))
+            liquido = to_float(r.get("remuneracao_liquida"))
+            recebida = to_float(r.get("remuneracao_recebida"))
+            bruto_total = round(bruto + eventuais + auxilios + ferias + ant13, 2)
+
+            st = per_parl[pid]
+            st["totais"]["subsidio_bruto"] += bruto_total
+            st["totais"]["subsidio_liquido"] += liquido
+            ano_s = str(m_ano)
+            if ano_s in st["por_ano"]:
+                st["por_ano"][ano_s]["subsidio_bruto"] += bruto_total
+                st["por_ano"][ano_s]["subsidio_liquido"] += liquido
+            if m_mes <= 12:
+                ym = f"{m_ano:04d}-{m_mes:02d}"
+                st["mensal"][ym]["subsidio_bruto"] += bruto_total
+                st["mensal"][ym]["subsidio_liquido"] += liquido
+            st["salarios"].append({
+                "ano": m_ano,
+                "mes": m_mes,
+                "bruto": bruto,
+                "eventuais": eventuais,
+                "auxilios": auxilios,
+                "ferias": ferias,
+                "antecipacao_13": ant13,
+                "descontos_legais": descontos,
+                "liquido": liquido,
+                "recebida": recebida,
+            })
+
+    # 3. Combustível (2025 + 2026)
+    for ano in (2025, 2026):
+        for r in load_transp(f"combustivel_{ano}.json"):
+            vinfo = r.get("vereador") or {}
+            pid = vinfo.get("idSAPL")
+            if pid not in per_parl:
+                continue
+            if vinfo.get("slug"):
+                slug_by_pid[pid] = vinfo["slug"]
+            m_ano = int(r.get("ano") or ano)
+            m_mes = int(r.get("mes") or 1)
+            custo = to_float(r.get("custo_total"))
+            litros = to_float(r.get("litros"))
+            preco = to_float(r.get("preco_por_litro"))
+            tipo_c = TIPO_COMBUSTIVEL_MAP.get(str(r.get("tipo_combustivel") or ""), "Combustível")
+            _add_amount(pid, m_ano, m_mes, "combustivel", custo, extra_litros=litros)
+            per_parl[pid]["combustivel_itens"].append({
+                "data": r.get("data"),
+                "ano": m_ano,
+                "mes": m_mes,
+                "litros": litros,
+                "preco_litro": preco,
+                "custo_total": custo,
+                "tipo": tipo_c,
+            })
+
+    # 4. Material de escritório (2025 + 2026)
+    for ano in (2025, 2026):
+        for r in load_transp(f"material_escritorio_{ano}.json"):
+            vinfo = r.get("vereador") or {}
+            pid = vinfo.get("idSAPL")
+            if pid not in per_parl:
+                continue
+            if vinfo.get("slug"):
+                slug_by_pid[pid] = vinfo["slug"]
+            m_ano = int(r.get("ano") or ano)
+            m_mes = int(r.get("mes") or 1)
+            custo = to_float(r.get("custo_total"))
+            _add_amount(pid, m_ano, m_mes, "material", custo)
+            per_parl[pid]["material_itens"].append({
+                "data": r.get("data"),
+                "ano": m_ano,
+                "mes": m_mes,
+                "descricao": (r.get("descricao") or "").strip(),
+                "quantidade": int(r.get("quantidade") or 0),
+                "unidade": (r.get("unidade") or "").strip(),
+                "custo_total": custo,
+            })
+
+    # 5. Reprografia / impressões (2025 + 2026)
+    for ano in (2025, 2026):
+        for r in load_transp(f"reprografia_{ano}.json"):
+            vinfo = r.get("vereador") or {}
+            pid = vinfo.get("idSAPL")
+            if pid not in per_parl:
+                continue
+            m_ano = int(r.get("ano") or ano)
+            m_mes = int(r.get("mes") or 1)
+            qtd = int(r.get("quantidade") or 0)
+            st = per_parl[pid]
+            st["totais"]["reprografia_qtd"] += qtd
+            ano_s = str(m_ano)
+            if ano_s in st["por_ano"]:
+                st["por_ano"][ano_s]["reprografia_qtd"] += qtd
+            if m_mes <= 12:
+                st["mensal"][f"{m_ano:04d}-{m_mes:02d}"]["reprografia_qtd"] += qtd
+            st["reprografia_mensal"].append({
+                "ano": m_ano,
+                "mes": m_mes,
+                "tipo": (r.get("tipo_impressao") or "").strip(),
+                "quantidade": qtd,
+            })
+
+    # 6. Correspondências (2025 + 2026)
+    for ano in (2025, 2026):
+        for r in load_transp(f"correspondencia_{ano}.json"):
+            vinfo = r.get("vereador") or {}
+            pid = vinfo.get("idSAPL")
+            if pid not in per_parl:
+                continue
+            m_ano = int(r.get("ano") or ano)
+            m_mes = int(r.get("mes") or 1)
+            qtd = int(r.get("quantidade") or 0)
+            st = per_parl[pid]
+            st["totais"]["correspondencia_qtd"] += qtd
+            ano_s = str(m_ano)
+            if ano_s in st["por_ano"]:
+                st["por_ano"][ano_s]["correspondencia_qtd"] += qtd
+            if m_mes <= 12:
+                st["mensal"][f"{m_ano:04d}-{m_mes:02d}"]["correspondencia_qtd"] += qtd
+            st["correspondencia_mensal"].append({
+                "ano": m_ano,
+                "mes": m_mes,
+                "tipo": TIPO_CORRESP_MAP.get(str(r.get("tipo_correspondencia") or ""), str(r.get("tipo_correspondencia") or "Correspondência")),
+                "quantidade": qtd,
+            })
+
+    # 7. Honrarias (2025 + 2026)
+    for ano in (2025, 2026):
+        for r in load_transp(f"honrarias_{ano}.json"):
+            vinfo = r.get("vereador") or {}
+            pid = vinfo.get("idSAPL")
+            if pid not in per_parl:
+                continue
+            m_ano = int(r.get("ano") or ano)
+            m_mes = int(r.get("mes") or 1)
+            val = to_float(r.get("valor_total"))
+            _add_amount(pid, m_ano, m_mes, "honrarias", val)
+            per_parl[pid]["honrarias_itens"].append({
+                "data": r.get("data"),
+                "ano": m_ano,
+                "mes": m_mes,
+                "nome": (r.get("honraria") or {}).get("nome") or "Honraria",
+                "quantidade": int(r.get("quantidade") or 0),
+                "valor_total": val,
+            })
+
+    # 8. Hospedagens e viagens parlamentares (2025 + 2026)
+    for ano in (2025, 2026):
+        for r in load_transp(f"viagens_{ano}.json"):
+            vinfo = r.get("vereador") or {}
+            pid = vinfo.get("idSAPL")
+            if pid not in per_parl:
+                continue
+            m_ano = int(r.get("ano") or ano)
+            m_mes = int(r.get("mes") or 1)
+            hosp = to_float(r.get("valor_hospedagem"))
+            passag = to_float(r.get("valor_passagens"))
+            val = round(hosp + passag, 2)
+            ev = r.get("evento") or {}
+            local = ", ".join(x for x in (ev.get("cidade"), ev.get("estado")) if x) or (ev.get("local_evento") or "")
+            _add_amount(pid, m_ano, m_mes, "viagens", val)
+            per_parl[pid]["viagens_itens"].append({
+                "data_inicio": r.get("data_inicio"),
+                "data_fim": r.get("data_fim"),
+                "ano": m_ano,
+                "mes": m_mes,
+                "evento": ev.get("nome") or "Viagem oficial",
+                "local": local,
+                "valor_hospedagem": hosp,
+                "valor_passagens": passag,
+                "valor_total": val,
+            })
+
+    # Referência oficial mais recente de cada cargo de gabinete
+    ref_raw = load_transp("referencia_gabinete.json")
+    ref_latest = {}
+    for r in ref_raw:
+        cnome = (r.get("cargo") or {}).get("nome")
+        if not cnome:
+            continue
+        dref = r.get("data_referencia") or ""
+        if cnome not in ref_latest or dref > ref_latest[cnome]["data_referencia"]:
+            ref_latest[cnome] = {
+                "cargo": cnome,
+                "referencia": to_float(r.get("referencia")),
+                "vagas_existentes": int(r.get("vagas_existentes") or 0),
+                "data_referencia": dref,
+            }
+    referencia_cargos = sorted(ref_latest.values(), key=lambda x: -x["referencia"])
+
+    # Folha nominal mais recente de comissionados de gabinete
+    com_raw = load_transp("remuneracao_comissionados_ultimo_2026.json") or load_transp("remuneracao_comissionados_ultimo_2025.json")
+    com_out = None
+    if isinstance(com_raw, dict) and com_raw.get("registros"):
+        regs = []
+        tot_b = 0.0
+        tot_l = 0.0
+        for r in com_raw["registros"]:
+            b = to_float(r.get("bruto"))
+            ev = to_float(r.get("eventuais"))
+            aux = to_float(r.get("auxilios"))
+            desc = to_float(r.get("descontos_legais"))
+            liq = to_float(r.get("remuneracao_liquida"))
+            tot_b += b + ev + aux
+            tot_l += liq
+            cargo_clean = (r.get("nome_cargo") or "").split(" / ")[0].strip()
+            regs.append({
+                "nome": (r.get("nome_servidor") or "").strip(),
+                "cargo": cargo_clean,
+                "bruto": b,
+                "eventuais": ev,
+                "auxilios": aux,
+                "descontos": desc,
+                "liquido": liq,
+                "data_admissao": r.get("data_admissao"),
+            })
+        regs.sort(key=lambda x: (-x["bruto"], x["nome"]))
+        com_out = {
+            "ano": com_raw.get("ano"),
+            "mes": com_raw.get("mes"),
+            "total_servidores": len(regs),
+            "total_bruto": round(tot_b, 2),
+            "total_liquido": round(tot_l, 2),
+            "registros": regs,
+        }
+
+    # Finaliza totais, ranking e detalhes por vereador
+    totais_camara = empty_gasto_totals()
+    totais_camara_ano = {"2025": empty_gasto_totals(), "2026": empty_gasto_totals()}
+    ranking = []
+    detalhe_out = {}
+
+    for v in vereadores_out:
+        pid = v["id"]
+        st = per_parl[pid]
+        tot = finalize_totals(st["totais"])
+        pa25 = finalize_totals(st["por_ano"]["2025"])
+        pa26 = finalize_totals(st["por_ano"]["2026"])
+
+        for k in ("funcionarios", "subsidio_bruto", "subsidio_liquido", "combustivel", "combustivel_litros", "material", "honrarias", "viagens", "reprografia_qtd", "correspondencia_qtd"):
+            totais_camara[k] += tot[k]
+            totais_camara_ano["2025"][k] += pa25[k]
+            totais_camara_ano["2026"][k] += pa26[k]
+
+        mensal_list = []
+        for ym in sorted(st["mensal"].keys(), reverse=True):
+            m = st["mensal"][ym]
+            m_gab = round(m["funcionarios"] + m["combustivel"] + m["material"] + m["honrarias"] + m["viagens"], 2)
+            m_tot = round(m_gab + m["subsidio_bruto"], 2)
+            mensal_list.append({
+                "ym": ym,
+                "ano": int(ym[:4]),
+                "mes": int(ym[5:7]),
+                "funcionarios": round(m["funcionarios"], 2),
+                "subsidio_bruto": round(m["subsidio_bruto"], 2),
+                "subsidio_liquido": round(m["subsidio_liquido"], 2),
+                "combustivel": round(m["combustivel"], 2),
+                "material": round(m["material"], 2),
+                "honrarias": round(m["honrarias"], 2),
+                "viagens": round(m["viagens"], 2),
+                "reprografia_qtd": m["reprografia_qtd"],
+                "correspondencia_qtd": m["correspondencia_qtd"],
+                "vagas": m["vagas"],
+                "total_gabinete": m_gab,
+                "total_geral": m_tot,
+            })
+
+        salarios_ord = sorted(st["salarios"], key=lambda x: (x["ano"], x["mes"]), reverse=True)
+        sal_regulares = [s for s in salarios_ord if s["mes"] <= 12]
+        ult_sal = sal_regulares[0] if sal_regulares else (salarios_ord[0] if salarios_ord else None)
+        vagas_atual = next((m["vagas"] for m in mensal_list if m["vagas"] > 0), 0)
+
+        # Consolida cargos de gabinete por cargo (total 2025+2026 e por ano)
+        cargos_agg = defaultdict(lambda: {"total": 0.0, "total_2025": 0.0, "total_2026": 0.0, "meses": 0, "vagas_ultimo": 0, "ultimo_ym": ""})
+        for cm in st["cargos_mensal"]:
+            ca = cargos_agg[cm["cargo"]]
+            ca["total"] += cm["total"]
+            if cm["ano"] == 2025:
+                ca["total_2025"] += cm["total"]
+            elif cm["ano"] == 2026:
+                ca["total_2026"] += cm["total"]
+            ca["meses"] += 1
+            if cm["ym"] >= ca["ultimo_ym"]:
+                ca["ultimo_ym"] = cm["ym"]
+                ca["vagas_ultimo"] = cm["vagas"]
+        cargos_resumo = [
+            {
+                "cargo": cname,
+                "total": round(info["total"], 2),
+                "total_2025": round(info["total_2025"], 2),
+                "total_2026": round(info["total_2026"], 2),
+                "meses": info["meses"],
+                "vagas_ultimo": info["vagas_ultimo"],
+                "referencia_oficial": ref_latest.get(cname, {}).get("referencia"),
+            }
+            for cname, info in cargos_agg.items()
+        ]
+        cargos_resumo.sort(key=lambda x: -x["total"])
+
+        st["cargos_mensal"].sort(key=lambda x: (x["ym"], -x["total"]), reverse=True)
+        st["combustivel_itens"].sort(key=lambda x: (x.get("data") or "", x["custo_total"]), reverse=True)
+        st["material_itens"].sort(key=lambda x: (x.get("data") or "", x["custo_total"]), reverse=True)
+        st["reprografia_mensal"].sort(key=lambda x: (x["ano"], x["mes"]), reverse=True)
+        st["correspondencia_mensal"].sort(key=lambda x: (x["ano"], x["mes"]), reverse=True)
+        st["honrarias_itens"].sort(key=lambda x: (x.get("data") or ""), reverse=True)
+        st["viagens_itens"].sort(key=lambda x: (x.get("data_inicio") or ""), reverse=True)
+
+        ranking.append({
+            "id": pid,
+            "nome": v["nome"],
+            "partido": v["partido"],
+            "foto": v["foto"],
+            "ativo": v["ativo"],
+            "slug_transparencia": slug_by_pid.get(pid),
+            "totais": tot,
+            "por_ano": {"2025": pa25, "2026": pa26},
+            "ultimo_salario_bruto": ult_sal["bruto"] if ult_sal else 0.0,
+            "ultimo_salario_liquido": ult_sal["liquido"] if ult_sal else 0.0,
+            "vagas_atual": vagas_atual,
+            "meses_com_dados": len(mensal_list),
+        })
+
+        detalhe_out[str(pid)] = {
+            "id": pid,
+            "slug_transparencia": slug_by_pid.get(pid),
+            "url_transparencia": f"{TRANSP_BASE}/informacoes-institucionais/vereadores/{slug_by_pid[pid]}" if pid in slug_by_pid else f"{TRANSP_BASE}/",
+            "totais": tot,
+            "por_ano": {"2025": pa25, "2026": pa26},
+            "ultimo_salario_bruto": ult_sal["bruto"] if ult_sal else 0.0,
+            "ultimo_salario_liquido": ult_sal["liquido"] if ult_sal else 0.0,
+            "vagas_atual": vagas_atual,
+            "mensal": mensal_list,
+            "cargos_resumo": cargos_resumo,
+            "cargos_mensal": st["cargos_mensal"],
+            "salarios": salarios_ord,
+            "combustivel_itens": st["combustivel_itens"],
+            "material_itens": st["material_itens"],
+            "reprografia_mensal": st["reprografia_mensal"],
+            "correspondencia_mensal": st["correspondencia_mensal"],
+            "honrarias_itens": st["honrarias_itens"],
+            "viagens_itens": st["viagens_itens"],
+        }
+
+    finalize_totals(totais_camara)
+    finalize_totals(totais_camara_ano["2025"])
+    finalize_totals(totais_camara_ano["2026"])
+
+    ranking.sort(key=lambda x: (-x["totais"]["total_geral"], x["nome"]))
+    # Atribui posição no ranking entre vereadores ativos (e geral)
+    pos_ativo = 0
+    gastos_by_parl_summary = {}
+    for idx, r in enumerate(ranking, start=1):
+        r["posicao_geral"] = idx
+        if r["ativo"]:
+            pos_ativo += 1
+            r["posicao_ativos"] = pos_ativo
+        else:
+            r["posicao_ativos"] = None
+        detalhe_out[str(r["id"])]["posicao_geral"] = idx
+        detalhe_out[str(r["id"])]["posicao_ativos"] = r["posicao_ativos"]
+        gastos_by_parl_summary[r["id"]] = {
+            "total_geral": r["totais"]["total_geral"],
+            "total_gabinete": r["totais"]["total_gabinete"],
+            "funcionarios": r["totais"]["funcionarios"],
+            "subsidio_bruto": r["totais"]["subsidio_bruto"],
+            "combustivel": r["totais"]["combustivel"],
+            "material": r["totais"]["material"],
+            "posicao_ativos": r["posicao_ativos"],
+            "vagas_atual": r["vagas_atual"],
+        }
+
+    gastos_out = {
+        "periodo": "2025–2026",
+        "atualizado_em": now_iso,
+        "fonte_oficial": f"{TRANSP_BASE}/",
+        "totais_gerais": totais_camara,
+        "totais_por_ano": totais_camara_ano,
+        "referencia_cargos": referencia_cargos,
+        "ranking": ranking,
+        "comissionados_ultimo_mes": com_out,
+    }
+
+    ranking_ativos = [r for r in ranking if r["ativo"]]
+    gastos_resumo_home = {
+        "fonte_oficial": f"{TRANSP_BASE}/",
+        "totais_gerais": totais_camara,
+        "totais_por_ano": totais_camara_ano,
+        "top_gastadores": [
+            {
+                "id": r["id"],
+                "nome": r["nome"],
+                "partido": r["partido"],
+                "foto": r["foto"],
+                "total_geral": r["totais"]["total_geral"],
+                "total_gabinete": r["totais"]["total_gabinete"],
+                "funcionarios": r["totais"]["funcionarios"],
+                "combustivel": r["totais"]["combustivel"],
+                "material": r["totais"]["material"],
+            }
+            for r in ranking_ativos[:5]
+        ],
+        "menor_gasto_ativo": (
+            {
+                "id": ranking_ativos[-1]["id"],
+                "nome": ranking_ativos[-1]["nome"],
+                "partido": ranking_ativos[-1]["partido"],
+                "total_geral": ranking_ativos[-1]["totais"]["total_geral"],
+            }
+            if ranking_ativos
+            else None
+        ),
+    }
+
+    return gastos_out, detalhe_out, gastos_resumo_home, gastos_by_parl_summary
+
+
 def main():
     now_iso = datetime.now(timezone.utc).astimezone().isoformat(timespec="seconds")
     print("=== Processando dados oficiais da 19ª Legislatura (Campinas-SP) ===", flush=True)
@@ -581,16 +1174,21 @@ def main():
     autores_raw = {x["id"]: x for x in load_raw("autores.json")}
     tipos_materia = {x["id"]: x for x in load_raw("tipos_materia.json")}
     tipos_sessao = {x["id"]: x for x in load_raw("tipos_sessao.json")}
+    tipos_expediente = {x["id"]: x for x in load_raw("tipos_expediente.json", optional=True)}
     tipos_res_vot = {x["id"]: x for x in load_raw("tipos_resultado_votacao.json")}
     tipos_just = {x["id"]: x for x in load_raw("tipos_justificativa.json", optional=True)}
     comissoes_raw = {x["id"]: x for x in load_raw("comissoes.json")}
     composicoes_com = load_raw("composicoes_comissao.json")
     participacoes_com = load_raw("participacoes_comissao.json")
     sessoes_all = load_raw("sessoes_plenarias.json")
+    sessoes_detalhes_list = load_raw("sessoes_leg19_detalhes.json", optional=True) or load_raw("sessoes_solenes_detalhes.json", optional=True)
+    sessoes_detalhes = {x["id"]: x for x in sessoes_detalhes_list}
     justificativas_all = load_raw("justificativas_ausencia.json", optional=True)
     pres_sessao_raw = load_raw("presencas_sessao_leg19.json")
     pres_od_raw = load_raw("presencas_ordem_dia_leg19.json")
     ordem_dia_raw = load_raw("ordem_dia_2025_2026.json")
+    exp_mat_raw = load_raw("expediente_materias_2025_2026.json", optional=True)
+    exp_sess_raw = load_raw("expedientes_sessao_leg19.json", optional=True)
     reg_vot_raw = load_raw("registros_votacao_2025_2026.json")
     votos_nominais_raw = load_raw("votos_parlamentares_2025_2026.json", optional=True)
     mat_2025 = load_raw("materias_2025.json")
@@ -702,6 +1300,102 @@ def main():
             just_by_sess[sid].append(item)
             just_by_parl[pid].append(item)
 
+    # Matérias (2025 + 2026) + extras de anos anteriores presentes na pauta/votações
+    todas_mat = mat_2025 + mat_2026
+    mat_by_id = {m["id"]: m for m in mat_extras}
+    for m in todas_mat:
+        mat_by_id[m["id"]] = m
+
+    # Indexa registros de votação por item da Ordem do Dia
+    rv_by_ordem = {}
+    for rv in reg_vot_raw:
+        oid = rv.get("ordem")
+        if oid is not None:
+            rv_by_ordem[oid] = rv
+
+    # Indexa pautas da Ordem do Dia, Matérias do Expediente e Textos de Expediente por sessão
+    def _build_pauta_item(raw_item: dict, is_ordem_dia: bool) -> dict:
+        mid = raw_item.get("materia")
+        mat = mat_by_id.get(mid)
+        if mat:
+            t_info = tipos_materia.get(mat["tipo"], {})
+            m_sigla = t_info.get("sigla", "")
+            m_titulo = mat["__str__"]
+            m_ementa = re.sub(r"\s+", " ", (mat.get("ementa") or "").strip())
+            m_autores_ids = [autor_to_parl[a] for a in (mat.get("autores") or []) if a in autor_to_parl]
+            m_autores_nomes = [autores_raw[a]["nome"] for a in (mat.get("autores") or []) if a in autores_raw]
+            m_pdf = https_url(mat.get("texto_original"))
+        else:
+            s_str = raw_item.get("__str__") or ""
+            m_match = re.search(r"^\d+\s*-\s*(.+)$", s_str)
+            m_titulo = m_match.group(1).strip() if m_match else (s_str or f"Matéria #{mid}")
+            m_sigla = "PLO" if "Projeto de Lei" in m_titulo else ("PLC" if "Complementar" in m_titulo else "MAT")
+            m_ementa = (raw_item.get("observacao") or "").strip()
+            m_autores_ids = []
+            m_autores_nomes = []
+            m_pdf = None
+
+        rv = rv_by_ordem.get(raw_item["id"]) if is_ordem_dia else None
+        res_nome = None
+        if rv:
+            res_nome = tipos_res_vot.get(rv.get("tipo_resultado_votacao"), {}).get("nome", "Registrada")
+        elif (raw_item.get("resultado") or "").strip():
+            res_nome = (raw_item.get("resultado") or "").strip()
+
+        return {
+            "id": raw_item["id"],
+            "numero_ordem": raw_item.get("numero_ordem") or 0,
+            "sub_numero_ordem": raw_item.get("sub_numero_ordem") or 0,
+            "materia_id": mid,
+            "titulo": m_titulo,
+            "sigla": m_sigla,
+            "ementa": m_ementa,
+            "autores_nomes": m_autores_nomes,
+            "autores_parl_ids": m_autores_ids,
+            "turno": raw_item.get("turno"),
+            "tipo_votacao": "Nominal" if raw_item.get("tipo_votacao") == 2 else "Simbólica",
+            "observacao": (raw_item.get("observacao") or "").strip(),
+            "votado": rv is not None,
+            "resultado": res_nome,
+            "pdf": m_pdf,
+            "url_sapl": f"{SAPL_BASE}/materia/{mid}",
+        }
+
+    pauta_od_by_sess = defaultdict(list)
+    for o in ordem_dia_raw:
+        sid = o.get("sessao_plenaria")
+        if sid in sessao_map:
+            pauta_od_by_sess[sid].append(_build_pauta_item(o, True))
+    for sid in pauta_od_by_sess:
+        pauta_od_by_sess[sid].sort(key=lambda x: (x["numero_ordem"], x["sub_numero_ordem"], x["id"]))
+
+    pauta_exp_by_sess = defaultdict(list)
+    for em in exp_mat_raw:
+        sid = em.get("sessao_plenaria")
+        if sid in sessao_map:
+            pauta_exp_by_sess[sid].append(_build_pauta_item(em, False))
+    for sid in pauta_exp_by_sess:
+        pauta_exp_by_sess[sid].sort(key=lambda x: (x["numero_ordem"], x["sub_numero_ordem"], x["id"]))
+
+    exp_textos_by_sess = defaultdict(list)
+    for es in exp_sess_raw:
+        sid = es.get("sessao_plenaria")
+        if sid not in sessao_map:
+            continue
+        conteudo = clean_rich_text(es.get("conteudo") or "")
+        if not conteudo:
+            continue
+        t_info = tipos_expediente.get(es.get("tipo"), {})
+        exp_textos_by_sess[sid].append({
+            "ordenacao": t_info.get("ordenacao") or 99,
+            "tipo": t_info.get("nome") or "Expediente",
+            "conteudo": conteudo,
+        })
+    for sid in exp_textos_by_sess:
+        exp_textos_by_sess[sid].sort(key=lambda x: x["ordenacao"])
+        exp_textos_by_sess[sid] = [{"tipo": x["tipo"], "conteudo": x["conteudo"]} for x in exp_textos_by_sess[sid]]
+
+    today_iso = datetime.now(timezone.utc).astimezone().strftime("%Y-%m-%d")
     sessoes_out = []
     ord_sids_validas = []
     for s in sessoes_leg:
@@ -710,30 +1404,65 @@ def main():
         pod_list = sorted(pod_by_sess.get(sid, set()))
         tipo_id = get_sessao_tipo_id(s)
         tipo_nome = get_sessao_tipo_nome(s, tipos_sessao)
-        titulo = get_sessao_titulo(s, tipo_nome)
+        det = sessoes_detalhes.get(sid, {})
+        titulo = det.get("__str__") or get_sessao_titulo(s, tipo_nome)
         tem_presenca = len(ps_list) > 0 or len(pod_list) > 0
         if tipo_id == 1 and tem_presenca:
             ord_sids_validas.append(sid)
+        tema_solene = re.sub(r"\s+", " ", (det.get("tema_solene") or "").strip())
+        data_inicio = det.get("data_inicio") or s.get("data_inicio")
+        data_fim = det.get("data_fim")
+        hora_inicio = (det.get("hora_inicio") or s.get("hora_inicio") or "").strip()
+        hora_fim = (det.get("hora_fim") or "").strip()
+        iniciada = det.get("iniciada")
+        finalizada = det.get("finalizada")
+        publicar_pauta = bool(det.get("publicar_pauta") if "publicar_pauta" in det else s.get("publicar_pauta"))
+        ata_pdf = https_url(det.get("upload_ata") or s.get("upload_ata"))
+        pauta_pdf = https_url(det.get("upload_pauta") or s.get("upload_pauta"))
+        anexo_pdf = https_url(det.get("upload_anexo"))
+        url_video = (det.get("url_video") or "").strip()
+        url_audio = (det.get("url_audio") or "").strip()
+
+        pauta_od_list = pauta_od_by_sess.get(sid, [])
+        tem_votacao = any(x.get("votado") for x in pauta_od_list)
+
+        if iniciada is False and finalizada is False and not tem_presenca and not tem_votacao and not ata_pdf:
+            if data_inicio and data_inicio >= today_iso:
+                status = "agendada"
+            else:
+                status = "nao_iniciada"
+        elif iniciada is True and finalizada is False:
+            status = "em_andamento"
+        else:
+            status = "realizada"
+
         sessoes_out.append({
             "id": sid,
             "numero": s["numero"],
             "tipo": tipo_nome,
             "titulo": titulo,
-            "data": s.get("data_inicio"),
-            "hora_inicio": s.get("hora_inicio") or "",
+            "data": data_inicio,
+            "data_fim": data_fim,
+            "hora_inicio": hora_inicio,
+            "hora_fim": hora_fim,
+            "iniciada": iniciada,
+            "finalizada": finalizada,
+            "publicar_pauta": publicar_pauta,
+            "status": status,
+            "tema_solene": tema_solene or None,
             "presentes_sessao": ps_list,
             "presentes_ordem_dia": pod_list,
             "justificativas": just_by_sess.get(sid, []),
-            "ata_pdf": https_url(s.get("upload_ata")),
-            "pauta_pdf": https_url(s.get("upload_pauta")),
+            "pauta_ordem_dia": pauta_od_list,
+            "pauta_expediente": pauta_exp_by_sess.get(sid, []),
+            "expediente_textos": exp_textos_by_sess.get(sid, []),
+            "ata_pdf": ata_pdf,
+            "pauta_pdf": pauta_pdf,
+            "anexo_pdf": anexo_pdf,
+            "url_video": url_video or None,
+            "url_audio": url_audio or None,
             "url_sapl": f"{SAPL_BASE}/sessao/{sid}",
         })
-
-    # Matérias (2025 + 2026) + extras de anos anteriores votadas em 2025-2026
-    todas_mat = mat_2025 + mat_2026
-    mat_by_id = {m["id"]: m for m in mat_extras}
-    for m in todas_mat:
-        mat_by_id[m["id"]] = m
 
     # Indexa votos nominais por votação (Campinas registra painel individual)
     votos_nominais_by_vot = defaultdict(list)
@@ -1133,6 +1862,13 @@ def main():
 
     vereadores_out.sort(key=lambda v: (not v["ativo"], v["nome"]))
 
+    gastos_out, gastos_detalhe_out, gastos_resumo_home, gastos_by_parl_summary = process_transparencia(
+        vereadores_out, parlamentares_raw, now_iso
+    )
+    for v in vereadores_out:
+        if v["id"] in gastos_by_parl_summary:
+            v["gastos"] = gastos_by_parl_summary[v["id"]]
+
     bairros_resumo = []
     for bairro, cnt in bairro_counts.most_common(60):
         bairros_resumo.append({
@@ -1145,10 +1881,10 @@ def main():
                     "partido": get_partido(pid)["sigla"],
                     "count": c,
                 }
-                for pid, c in bairro_parl[bairro].most_common(5)
+                for pid, c in bairro_parl[bairro].most_common()
                 if pid in parlamentares_raw
             ],
-            "top_temas": [{"slug": sl, "count": c} for sl, c in bairro_temas[bairro].most_common(5)],
+            "top_temas": [{"slug": sl, "count": c} for sl, c in bairro_temas[bairro].most_common()],
         })
 
     ruas_recorrentes = []
@@ -1281,6 +2017,7 @@ def main():
         )[:10],
         "votacoes_destaque": [v for v in votacoes_out if v["divergente"]][:12],
         "partidos_ativos": sorted(Counter(v["partido"] for v in vereadores_ativos).items(), key=lambda x: (-x[1], x[0])),
+        "gastos_resumo": gastos_resumo_home,
     }
 
     meta_path = OUT_DIR / "metadata.json"
@@ -1328,6 +2065,10 @@ def main():
     write_out(OUT_DIR / "sessoes.json", sessoes_out)
     write_out(OUT_DIR / "votacoes.json", votacoes_out)
     write_out(OUT_DIR / "pedidos_repetidos.json", pedidos_repetidos_out)
+    if gastos_out is not None:
+        write_out(OUT_DIR / "gastos.json", gastos_out)
+    if gastos_detalhe_out is not None:
+        write_out(OUT_DIR / "gastos_detalhe.json", gastos_detalhe_out)
     for g in GRUPOS_DEFINICAO:
         slug = g["slug"]
         write_out(GRUPOS_DIR / f"{slug}.json", grupos_items[slug])

@@ -1,9 +1,8 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { Calendar, ChevronDown, ChevronUp, ExternalLink, FileText, MapPin } from 'lucide-react';
+import { ArrowRight, Calendar, ChevronDown, ChevronUp, FileText, MapPin } from 'lucide-react';
 import type { PedidoRepetidoGrupo } from '../types/dados';
 import { formatDate } from '../lib/format';
-import { SAPL_TIPO, saplLinks } from '../lib/saplLinks';
 import { Badge } from './Badge';
 import { SourceNumber } from './SourceNumber';
 
@@ -14,7 +13,7 @@ interface PedidoRepetidoCardProps {
 
 export function PedidoRepetidoCard({ grupo, defaultOpen = false }: PedidoRepetidoCardProps) {
   const [open, setOpen] = useState(defaultOpen);
-  const ruaSourceUrl = saplLinks.materiasPorEmenta(grupo.rua, SAPL_TIPO.IND);
+  const ruaInternalUrl = `/bairros?q=${encodeURIComponent(grupo.rua)}`;
 
   return (
     <article className="bg-white border border-slate-200/90 rounded-3xl p-5 sm:p-6 flex flex-col gap-4 shadow-[0_2px_12px_rgba(15,23,42,0.04)] hover:shadow-[0_8px_24px_rgba(15,23,42,0.07)] hover:border-slate-300/90 transition-all duration-200">
@@ -23,8 +22,8 @@ export function PedidoRepetidoCard({ grupo, defaultOpen = false }: PedidoRepetid
         <div className="flex flex-col gap-1.5 min-w-0">
           <div className="flex flex-wrap items-center gap-2">
             <SourceNumber
-              href={ruaSourceUrl}
-              title={`Conferir pedidos para ${grupo.rua} no SAPL oficial`}
+              to={ruaInternalUrl}
+              title={`Ver todos os pedidos para ${grupo.rua}`}
               className="font-headline text-headline-md font-bold text-blue-700 leading-none"
             >
               {grupo.contagem} vezes
@@ -34,7 +33,9 @@ export function PedidoRepetidoCard({ grupo, defaultOpen = false }: PedidoRepetid
             </Badge>
           </div>
           <h3 className="font-headline text-title-lg font-bold text-slate-900 leading-snug">
-            {grupo.rua}
+            <Link to={ruaInternalUrl} className="hover:text-blue-700 hover:underline">
+              {grupo.rua}
+            </Link>
           </h3>
           <p className="font-body text-body-sm text-slate-600 flex flex-wrap items-center gap-x-2 gap-y-0.5">
             <span className="inline-flex items-center gap-1">
@@ -43,7 +44,7 @@ export function PedidoRepetidoCard({ grupo, defaultOpen = false }: PedidoRepetid
             </span>
             <span className="text-slate-300">·</span>
             <span>
-              <SourceNumber href={ruaSourceUrl} className="font-semibold text-slate-900" iconClassName="w-3 h-3">
+              <SourceNumber to={ruaInternalUrl} className="font-semibold text-slate-900" iconClassName="w-3 h-3">
                 {grupo.vereadores_distintos} {grupo.vereadores_distintos === 1 ? 'vereador' : 'vereadores'}
               </SourceNumber>
             </span>
@@ -59,31 +60,27 @@ export function PedidoRepetidoCard({ grupo, defaultOpen = false }: PedidoRepetid
         </span>
         <div className="flex flex-wrap gap-1.5">
           {grupo.pedidos.map((p) => (
-            <a
+            <Link
               key={p.id}
-              href={p.url_sapl}
-              target="_blank"
-              rel="noreferrer"
-              title={`${formatDate(p.data)} — ${p.autor_nome} (${p.titulo}) — abrir no SAPL`}
+              to={`/propostas/${p.id}?grupo=melhorias_bairros`}
+              title={`${formatDate(p.data)} — ${p.autor_nome} (${p.titulo}) — ver detalhes`}
               className="px-2.5 py-1 rounded-full bg-slate-50 border border-slate-200/80 hover:border-blue-300 hover:bg-blue-50/70 hover:text-blue-700 font-mono text-[11px] text-slate-700 tabular-nums transition-colors"
             >
-              {formatDate(p.data)} ↗
-            </a>
+              {formatDate(p.data)}
+            </Link>
           ))}
         </div>
       </div>
 
       {/* Botão expandir para ler cada pedido individual */}
       <div className="pt-3 border-t border-slate-100 flex flex-wrap items-center justify-between gap-2">
-        <a
-          href={ruaSourceUrl}
-          target="_blank"
-          rel="noreferrer"
+        <Link
+          to={ruaInternalUrl}
           className="inline-flex items-center gap-1 font-label text-label-sm text-slate-500 hover:text-blue-700 hover:underline"
         >
-          <ExternalLink className="w-3.5 h-3.5" />
-          Buscar rua no SAPL
-        </a>
+          <span>Ver todos os pedidos desta rua</span>
+          <ArrowRight className="w-3.5 h-3.5" />
+        </Link>
 
         <button
           type="button"
@@ -120,15 +117,13 @@ export function PedidoRepetidoCard({ grupo, defaultOpen = false }: PedidoRepetid
                   </span>
                 </div>
                 <div className="flex items-center gap-2.5">
-                  <a
-                    href={p.url_sapl}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="inline-flex items-center gap-1 font-label text-label-sm text-blue-700 hover:underline"
+                  <Link
+                    to={`/propostas/${p.id}?grupo=melhorias_bairros`}
+                    className="inline-flex items-center gap-1 font-label text-label-sm font-semibold text-blue-700 hover:underline"
                   >
-                    <ExternalLink className="w-3 h-3" />
-                    {p.titulo}
-                  </a>
+                    <span>{p.titulo}</span>
+                    <ArrowRight className="w-3 h-3" />
+                  </Link>
                   {p.pdf && (
                     <a
                       href={p.pdf}

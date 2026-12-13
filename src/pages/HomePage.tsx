@@ -2,17 +2,30 @@ import { useEffect, useMemo, useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import {
   ArrowRight,
+  ArrowUpDown,
   Calendar,
+  ChevronDown,
+  ChevronUp,
   ExternalLink,
   MapPin,
   Repeat2,
   Scale,
   Search,
   Users,
+  Wallet,
 } from 'lucide-react';
 import { loadIndex, loadResumo, loadVereadores } from '../lib/dataLoader';
-import { formatDate, formatDateTime, formatNumber, formatPercent, normalizeText, temaLabel } from '../lib/format';
-import { SAPL_TIPO, saplLinks } from '../lib/saplLinks';
+import {
+  formatCurrency,
+  formatCurrencyCompact,
+  formatDate,
+  formatDateTime,
+  formatNumber,
+  formatPercent,
+  normalizeText,
+  temaLabel,
+} from '../lib/format';
+import { saplLinks } from '../lib/saplLinks';
 import type { IndexData, ResumoData, Vereador } from '../types/dados';
 import { AvisoPedidoRepetido } from '../components/AvisoPedidoRepetido';
 import { HomenagemOuTrabalho } from '../components/HomenagemOuTrabalho';
@@ -33,6 +46,10 @@ export function HomePage() {
   const [partidoFiltro, setPartidoFiltro] = useState<string>('todos');
   const [bairroSelecionado, setBairroSelecionado] = useState<string>('todos');
   const [bairroBusca, setBairroBusca] = useState('');
+  const [verTodosVereadoresBairro, setVerTodosVereadoresBairro] = useState(false);
+  const [ordemVereadoresBairro, setOrdemVereadoresBairro] = useState<'desc' | 'asc'>('desc');
+  const [verTodosTemasBairro, setVerTodosTemasBairro] = useState(false);
+  const [ordemTemasBairro, setOrdemTemasBairro] = useState<'desc' | 'asc'>('desc');
 
   useEffect(() => {
     Promise.all([loadResumo(), loadVereadores(), loadIndex()])
@@ -58,25 +75,27 @@ export function HomePage() {
   const painelBairro = useMemo(() => {
     if (!resumo) return null;
     if (bairroSelecionado === 'todos') {
+      const todosVereadores = [...vereadoresAtivos]
+        .map((v) => ({
+          id: v.id,
+          autor_id: v.autor_id ?? null,
+          nome: v.nome,
+          partido: v.partido,
+          count: v.producao.grupos?.melhorias_bairros ?? v.producao.requerimentos ?? 0,
+        }))
+        .sort((a, b) => b.count - a.count || a.nome.localeCompare(b.nome));
+
+      const todosTemas = [...resumo.temas]
+        .filter((t) => t.total_materias > 0)
+        .sort((a, b) => b.total_materias - a.total_materias)
+        .map((t) => ({ slug: t.slug, count: t.total_materias }));
+
       return {
         titulo: 'Campinas inteira',
         totalPedidos: resumo.kpis.total_requerimentos,
-        sourceUrl: saplLinks.materiasPorTipo(SAPL_TIPO.IND),
-        topVereadores: resumo.top_propositores.slice(0, 5).map((p) => {
-          const full = vereadoresMap.get(p.id);
-          return {
-            id: p.id,
-            autor_id: full?.autor_id ?? null,
-            nome: p.nome,
-            partido: p.partido,
-            count: p.requerimentos,
-          };
-        }),
-        topTemas: resumo.temas
-          .filter((t) => t.slug !== 'outros')
-          .sort((a, b) => b.total_materias - a.total_materias)
-          .slice(0, 5)
-          .map((t) => ({ slug: t.slug, count: t.total_materias })),
+        sourceUrl: '/bairros',
+        topVereadores: todosVereadores,
+        topTemas: todosTemas,
       };
     }
     const found = resumo.bairros.find((b) => b.bairro === bairroSelecionado);
@@ -84,14 +103,16 @@ export function HomePage() {
     return {
       titulo: found.bairro,
       totalPedidos: found.total_pedidos,
-      sourceUrl: saplLinks.materiasPorEmenta(found.bairro, SAPL_TIPO.IND),
-      topVereadores: found.top_vereadores.map((tv) => ({
-        ...tv,
-        autor_id: vereadoresMap.get(tv.id)?.autor_id ?? null,
-      })),
-      topTemas: found.top_temas,
+      sourceUrl: `/bairros?q=${encodeURIComponent(found.bairro)}`,
+      topVereadores: [...found.top_vereadores]
+        .map((tv) => ({
+          ...tv,
+          autor_id: vereadoresMap.get(tv.id)?.autor_id ?? null,
+        }))
+        .sort((a, b) => b.count - a.count || a.nome.localeCompare(b.nome)),
+      topTemas: [...found.top_temas].sort((a, b) => b.count - a.count),
     };
-  }, [resumo, bairroSelecionado, vereadoresMap]);
+  }, [resumo, bairroSelecionado, vereadoresAtivos, vereadoresMap]);
 
   const vereadoresFiltrados = useMemo(() => {
     const q = normalizeText(buscaVereador);
@@ -181,7 +202,7 @@ export function HomePage() {
           <p className="font-body text-[16px] sm:text-[17px] leading-relaxed text-slate-600 text-pretty max-w-3xl">
             Presença nas reuniões, propostas organizadas em linguagem simples, pedidos nos bairros e votos registrados no mandato atual (2025–2028).{' '}
             <strong className="font-semibold text-slate-900">
-              Toque em qualquer número para abrir a fonte oficial no SAPL.
+              Toque em qualquer número para explorar os detalhes completos aqui no site.
             </strong>
           </p>
         </div>
@@ -194,8 +215,8 @@ export function HomePage() {
               {formatDate(resumo.gestao.ultima_sessao)}
             </span>
             <SourceNumber
-              href={saplLinks.materiasTodas}
-              title="Conferir todas as propostas no SAPL oficial"
+              to="/projetos"
+              title="Ver todas as propostas apresentadas"
               className="font-headline text-[34px] sm:text-[42px] leading-none font-bold text-white w-fit"
               iconClassName="w-5 h-5 text-emerald-300"
             >
@@ -204,7 +225,7 @@ export function HomePage() {
             <p className="font-body text-[14.5px] text-slate-300 max-w-xl leading-relaxed mt-1">
               Registradas pelos{' '}
               <SourceNumber
-                href={saplLinks.parlamentares}
+                to="/vereadores"
                 className="text-emerald-300 font-semibold"
                 iconClassName="w-3.5 h-3.5"
               >
@@ -212,7 +233,7 @@ export function HomePage() {
               </SourceNumber>{' '}
               durante{' '}
               <SourceNumber
-                href={saplLinks.sessoesGestao}
+                to="/sessoes"
                 className="text-emerald-300 font-semibold"
                 iconClassName="w-3.5 h-3.5"
               >
@@ -228,15 +249,15 @@ export function HomePage() {
                 Presença média
               </span>
               <SourceNumber
-                href={saplLinks.presencaRelatorio}
-                title="Abrir relatório oficial de presenças no SAPL"
+                to="/sessoes?aba=presenca"
+                title="Ver relatório completo de presença dos vereadores"
                 className="font-headline text-[26px] font-bold text-emerald-300"
                 iconClassName="w-4 h-4"
               >
                 {formatPercent(kpis.media_presenca_pct)}
               </SourceNumber>
               <SourceNumber
-                href={saplLinks.sessoesGestao}
+                to="/sessoes?tipo=Ordin%C3%A1ria"
                 className="font-mono text-[11.5px] text-slate-300"
                 iconClassName="w-3 h-3"
               >
@@ -249,15 +270,15 @@ export function HomePage() {
                 Votações
               </span>
               <SourceNumber
-                href={saplLinks.sessoesGestao}
-                title="Abrir sessões e votações no SAPL"
+                to="/votacoes"
+                title="Ver todas as votações em plenário"
                 className="font-headline text-[26px] font-bold text-white"
                 iconClassName="w-4 h-4"
               >
                 {formatNumber(kpis.total_votacoes)}
               </SourceNumber>
               <SourceNumber
-                href={saplLinks.sessoesGestao}
+                to="/votacoes?divergentes=1"
                 className="font-mono text-[11.5px] text-emerald-300"
                 iconClassName="w-3 h-3"
               >
@@ -270,6 +291,142 @@ export function HomePage() {
 
       {/* 2. SEÇÃO "HOMENAGEM OU TRABALHO?" (ESTILO IMAGEM 2) */}
       <HomenagemOuTrabalho grupos={resumo.grupos} totalMaterias={kpis.total_materias} />
+
+      {/* 2.5 RESUMO DE GASTOS DOS GABINETES (TRANSPARÊNCIA OFICIAL) */}
+      {resumo.gastos_resumo && (
+        <section
+          id="gastos"
+          aria-labelledby="gastos-resumo-heading"
+          className="flex flex-col gap-5 pt-8 border-t border-slate-200/80"
+        >
+          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-3">
+            <div className="flex flex-col gap-1">
+              <span className="font-label text-[11px] font-bold uppercase tracking-[0.12em] text-slate-500">
+                Portal da Transparência · 2025–2026
+              </span>
+              <h2
+                id="gastos-resumo-heading"
+                className="font-headline text-[26px] sm:text-[32px] leading-tight font-bold text-slate-950 flex items-center gap-2.5"
+              >
+                <Wallet className="w-6 h-6 text-[#1D63DC] shrink-0" />
+                <span>Quanto custam os gabinetes dos vereadores</span>
+              </h2>
+              <p className="font-body text-[15px] text-slate-600 max-w-2xl">
+                Resumo oficial de gastos com assessores, subsídios, combustível, material de escritório, viagens e
+                honrarias.
+              </p>
+            </div>
+            <Link
+              to="/gastos"
+              className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-slate-900 hover:bg-slate-800 text-white font-label text-[13.5px] font-semibold transition-colors shrink-0 w-fit"
+            >
+              <span>Ver ranking completo de gastos</span>
+              <ArrowRight className="w-4 h-4" />
+            </Link>
+          </div>
+
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-4 items-stretch">
+            <div className="lg:col-span-7 grid grid-cols-2 gap-3">
+              <Link
+                to="/gastos"
+                className="col-span-2 bg-slate-950 text-white rounded-3xl p-5 sm:p-6 flex flex-col justify-between gap-1 hover:bg-slate-900 transition-colors"
+              >
+                <span className="font-label text-[11px] uppercase tracking-wider text-emerald-300">
+                  Total acumulado (2025–2026)
+                </span>
+                <span className="font-headline text-[30px] sm:text-[36px] font-bold tabular-nums leading-tight">
+                  {formatCurrency(resumo.gastos_resumo.totais_gerais.total_geral)}
+                </span>
+                <span className="font-body text-[13px] text-slate-300">
+                  Assessores + subsídios + combustível + material de escritório + viagens e honrarias
+                </span>
+              </Link>
+
+              <div className="bg-blue-50/70 border border-blue-200/80 rounded-2xl p-4 flex flex-col gap-0.5">
+                <span className="font-label text-[11px] uppercase tracking-wider text-blue-800">Assessores</span>
+                <span className="font-headline text-[21px] font-bold text-blue-950 tabular-nums">
+                  {formatCurrencyCompact(resumo.gastos_resumo.totais_gerais.funcionarios)}
+                </span>
+                <span className="font-body text-[11.5px] text-blue-900/75">Folha nos gabinetes</span>
+              </div>
+
+              <div className="bg-emerald-50/70 border border-emerald-200/80 rounded-2xl p-4 flex flex-col gap-0.5">
+                <span className="font-label text-[11px] uppercase tracking-wider text-emerald-800">Subsídios</span>
+                <span className="font-headline text-[21px] font-bold text-emerald-950 tabular-nums">
+                  {formatCurrencyCompact(resumo.gastos_resumo.totais_gerais.subsidio_bruto)}
+                </span>
+                <span className="font-body text-[11.5px] text-emerald-900/75">Salário bruto vereadores</span>
+              </div>
+
+              <div className="bg-amber-50/70 border border-amber-200/80 rounded-2xl p-4 flex flex-col gap-0.5">
+                <span className="font-label text-[11px] uppercase tracking-wider text-amber-900">Combustível</span>
+                <span className="font-headline text-[21px] font-bold text-amber-950 tabular-nums">
+                  {formatCurrencyCompact(resumo.gastos_resumo.totais_gerais.combustivel)}
+                </span>
+                <span className="font-body text-[11.5px] text-amber-900/75">
+                  {formatNumber(Math.round(resumo.gastos_resumo.totais_gerais.combustivel_litros))} litros
+                </span>
+              </div>
+
+              <div className="bg-slate-50 border border-slate-200/80 rounded-2xl p-4 flex flex-col gap-0.5">
+                <span className="font-label text-[11px] uppercase tracking-wider text-slate-600">
+                  Material e outros
+                </span>
+                <span className="font-headline text-[21px] font-bold text-slate-900 tabular-nums">
+                  {formatCurrencyCompact(
+                    resumo.gastos_resumo.totais_gerais.material +
+                      resumo.gastos_resumo.totais_gerais.viagens +
+                      resumo.gastos_resumo.totais_gerais.honrarias,
+                  )}
+                </span>
+                <span className="font-body text-[11.5px] text-slate-500">
+                  {formatNumber(resumo.gastos_resumo.totais_gerais.reprografia_qtd)} cópias
+                </span>
+              </div>
+            </div>
+
+            <article className="lg:col-span-5 bg-white border border-slate-200/90 rounded-3xl p-5 sm:p-6 shadow-sm flex flex-col justify-between gap-4">
+              <div className="flex flex-col gap-3">
+                <div className="flex items-baseline justify-between gap-2">
+                  <h3 className="font-headline text-[17px] font-bold text-slate-900">
+                    Maiores gastos acumulados
+                  </h3>
+                  <span className="font-mono text-[11.5px] text-slate-500">Top 5 (2025–2026)</span>
+                </div>
+
+                <div className="flex flex-col divide-y divide-slate-100">
+                  {resumo.gastos_resumo.top_gastadores.map((item, idx) => (
+                    <Link
+                      key={item.id}
+                      to={`/vereadores/${item.id}#gastos`}
+                      className="py-2.5 flex items-center justify-between gap-2 hover:bg-slate-50 -mx-2 px-2 rounded-xl transition-colors"
+                    >
+                      <span className="flex items-center gap-2 min-w-0">
+                        <span className="font-mono text-[11.5px] font-bold text-slate-400 w-5">{idx + 1}º</span>
+                        <span className="font-body text-[14px] font-semibold text-slate-900 truncate">
+                          {item.nome}
+                        </span>
+                        <span className="font-mono text-[11px] text-slate-500">({item.partido})</span>
+                      </span>
+                      <span className="font-mono text-[13px] font-bold text-slate-900 tabular-nums shrink-0">
+                        {formatCurrency(item.total_geral)}
+                      </span>
+                    </Link>
+                  ))}
+                </div>
+              </div>
+
+              <Link
+                to="/gastos"
+                className="inline-flex items-center justify-between gap-2 px-4 py-2.5 rounded-full bg-blue-50 hover:bg-blue-100/80 font-label text-[13.5px] font-semibold text-[#1D63DC] transition-colors"
+              >
+                <span>Ver ranking dos 33 vereadores e assessores</span>
+                <ArrowRight className="w-4 h-4" />
+              </Link>
+            </article>
+          </div>
+        </section>
+      )}
 
       {/* 3. OS 29 VEREADORES EM ESTILO CRACHÁ (ESTILO IMAGEM 1) */}
       <section
@@ -287,7 +444,7 @@ export function HomePage() {
               <span>Os {kpis.vereadores_ativos} vereadores, um por um</span>
             </h2>
             <p className="font-body text-[15px] text-slate-600 max-w-2xl">
-              Em ordem alfabética. Toque em qualquer linha do crachá para ler as propostas daquele grupo, ou em qualquer número para abrir a fonte oficial no SAPL.
+              Em ordem alfabética. Toque em qualquer linha do crachá ou número para ver os detalhes completos no perfil do vereador.
             </p>
           </div>
           <Link
@@ -431,7 +588,11 @@ export function HomePage() {
               type="button"
               role="tab"
               aria-selected={bairroSelecionado === 'todos'}
-              onClick={() => setBairroSelecionado('todos')}
+              onClick={() => {
+                setBairroSelecionado('todos');
+                setVerTodosVereadoresBairro(false);
+                setVerTodosTemasBairro(false);
+              }}
               className={`shrink-0 px-3.5 py-1.5 rounded-full border font-label text-[13px] font-semibold min-h-[38px] transition-all ${
                 bairroSelecionado === 'todos'
                   ? 'border-[#1D63DC] bg-[#EEF4FF] text-[#1D63DC]'
@@ -446,7 +607,11 @@ export function HomePage() {
                 type="button"
                 role="tab"
                 aria-selected={bairroSelecionado === b.bairro}
-                onClick={() => setBairroSelecionado(b.bairro)}
+                onClick={() => {
+                  setBairroSelecionado(b.bairro);
+                  setVerTodosVereadoresBairro(false);
+                  setVerTodosTemasBairro(false);
+                }}
                 className={`shrink-0 px-3.5 py-1.5 rounded-full border font-label text-[13px] font-semibold min-h-[38px] transition-all ${
                   bairroSelecionado === b.bairro
                     ? 'border-[#1D63DC] bg-[#EEF4FF] text-[#1D63DC]'
@@ -460,16 +625,33 @@ export function HomePage() {
           </div>
         </div>
 
-        {painelBairro && (
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+        {painelBairro && (() => {
+          const vereadoresOrdenados =
+            ordemVereadoresBairro === 'asc'
+              ? [...painelBairro.topVereadores].reverse()
+              : painelBairro.topVereadores;
+          const vereadoresExibidos = verTodosVereadoresBairro
+            ? vereadoresOrdenados
+            : vereadoresOrdenados.slice(0, 5);
+
+          const temasOrdenados =
+            ordemTemasBairro === 'asc'
+              ? [...painelBairro.topTemas].reverse()
+              : painelBairro.topTemas;
+          const temasExibidos = verTodosTemasBairro
+            ? temasOrdenados
+            : temasOrdenados.slice(0, 5);
+
+          return (
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4 items-start">
             <article className="bg-white border border-slate-200/90 rounded-3xl p-5 sm:p-6 shadow-sm flex flex-col gap-4">
-              <div className="flex items-baseline justify-between gap-2">
+              <div className="flex flex-wrap items-baseline justify-between gap-2">
                 <h3 className="font-headline text-[17px] font-bold text-slate-900">
                   Quem mais apresentou pedidos · <span className="text-[#1D63DC]">{painelBairro.titulo}</span>
                 </h3>
                 <SourceNumber
-                  href={painelBairro.sourceUrl}
-                  title="Conferir pedidos deste bairro no SAPL"
+                  to={painelBairro.sourceUrl}
+                  title="Ver todos os pedidos deste local"
                   className="font-mono text-[13px] text-slate-500 shrink-0"
                   iconClassName="w-3 h-3"
                 >
@@ -477,20 +659,27 @@ export function HomePage() {
                 </SourceNumber>
               </div>
               <div className="flex flex-col gap-3">
-                {painelBairro.topVereadores.map((item) => (
+                {vereadoresExibidos.map((item) => {
+                  const pos = painelBairro.topVereadores.findIndex((x) => x.id === item.id) + 1;
+                  return (
                   <div key={item.id} className="flex flex-col gap-1.5">
                     <div className="flex items-center justify-between gap-2">
                       <Link
                         to={`/vereadores/${item.id}?grupo=melhorias_bairros#propostas`}
-                        className="font-body text-[14px] font-medium text-slate-800 hover:text-[#1D63DC] hover:underline"
+                        className="font-body text-[14px] font-medium text-slate-800 hover:text-[#1D63DC] hover:underline flex items-baseline gap-1.5 min-w-0"
                       >
-                        {item.nome}{' '}
-                        <span className="font-mono text-[11.5px] text-slate-500">({item.partido})</span>
+                        <span className="font-mono text-[11.5px] text-slate-400 tabular-nums shrink-0">{pos}º</span>
+                        <span className="truncate">{item.nome}</span>{' '}
+                        <span className="font-mono text-[11.5px] text-slate-500 shrink-0">({item.partido})</span>
                       </Link>
                       <SourceNumber
-                        href={saplLinks.parlamentarPorTipo(item.autor_id, item.id, SAPL_TIPO.IND)}
-                        title={`Ver pedidos de ${item.nome} no SAPL`}
-                        className="font-mono text-[13px] text-[#1D63DC] font-bold"
+                        to={
+                          bairroSelecionado === 'todos'
+                            ? `/vereadores/${item.id}?grupo=melhorias_bairros#propostas`
+                            : `/bairros?q=${encodeURIComponent(bairroSelecionado)}&autor=${item.id}`
+                        }
+                        title={`Ver pedidos de ${item.nome}`}
+                        className="font-mono text-[13px] text-[#1D63DC] font-bold shrink-0"
                         iconClassName="w-3 h-3"
                       >
                         {formatNumber(item.count)}
@@ -499,12 +688,45 @@ export function HomePage() {
                     <div className="w-full h-2 bg-slate-100 rounded-full overflow-hidden">
                       <div
                         className="h-full bg-[#1D63DC] rounded-full"
-                        style={{ width: `${Math.max((item.count / maxVereadorBairro) * 100, 6)}%` }}
+                        style={{ width: `${Math.max((item.count / maxVereadorBairro) * 100, item.count > 0 ? 4 : 0)}%` }}
                       />
                     </div>
                   </div>
-                ))}
+                  );
+                })}
               </div>
+
+              {painelBairro.topVereadores.length > 5 && (
+                <div className="pt-2 border-t border-slate-100 flex flex-wrap items-center justify-between gap-2">
+                  <button
+                    type="button"
+                    onClick={() => setVerTodosVereadoresBairro((v) => !v)}
+                    className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-blue-50 hover:bg-blue-100/80 font-label text-[13px] font-semibold text-[#1D63DC] transition-colors"
+                  >
+                    <span>
+                      {verTodosVereadoresBairro
+                        ? 'Mostrar apenas top 5'
+                        : `Ver todos (${painelBairro.topVereadores.length} vereadores)`}
+                    </span>
+                    {verTodosVereadoresBairro ? (
+                      <ChevronUp className="w-4 h-4" />
+                    ) : (
+                      <ChevronDown className="w-4 h-4" />
+                    )}
+                  </button>
+
+                  {verTodosVereadoresBairro && (
+                    <button
+                      type="button"
+                      onClick={() => setOrdemVereadoresBairro((o) => (o === 'desc' ? 'asc' : 'desc'))}
+                      className="inline-flex items-center gap-1 px-3 py-1.5 rounded-full border border-slate-200 bg-white hover:border-slate-400 font-label text-[12px] text-slate-600 transition-colors"
+                    >
+                      <ArrowUpDown className="w-3.5 h-3.5" />
+                      <span>{ordemVereadoresBairro === 'desc' ? 'Maior → menor' : 'Menor → maior'}</span>
+                    </button>
+                  )}
+                </div>
+              )}
             </article>
 
             <article className="bg-white border border-slate-200/90 rounded-3xl p-5 sm:p-6 shadow-sm flex flex-col gap-4">
@@ -512,7 +734,9 @@ export function HomePage() {
                 Assuntos mais pedidos · <span className="text-[#D95D0D]">{painelBairro.titulo}</span>
               </h3>
               <div className="flex flex-col gap-3">
-                {painelBairro.topTemas.map((t) => (
+                {temasExibidos.map((t) => {
+                  const pos = painelBairro.topTemas.findIndex((x) => x.slug === t.slug) + 1;
+                  return (
                   <div key={t.slug} className="flex flex-col gap-1.5">
                     <div className="flex items-center justify-between gap-2">
                       <Link
@@ -521,14 +745,19 @@ export function HomePage() {
                             ? `/projetos?grupo=melhorias_bairros&tema=${t.slug}`
                             : `/projetos?grupo=melhorias_bairros&bairro=${encodeURIComponent(bairroSelecionado)}&tema=${t.slug}`
                         }
-                        className="font-body text-[14px] text-slate-800 hover:text-[#D95D0D] hover:underline"
+                        className="font-body text-[14px] text-slate-800 hover:text-[#D95D0D] hover:underline flex items-baseline gap-1.5 min-w-0"
                       >
-                        {temaLabel(t.slug)}
+                        <span className="font-mono text-[11.5px] text-slate-400 tabular-nums shrink-0">{pos}º</span>
+                        <span className="truncate">{temaLabel(t.slug)}</span>
                       </Link>
                       <SourceNumber
-                        href={painelBairro.sourceUrl}
-                        title="Conferir no SAPL oficial"
-                        className="font-mono text-[13px] font-bold text-slate-900"
+                        to={
+                          bairroSelecionado === 'todos'
+                            ? `/projetos?grupo=melhorias_bairros&tema=${t.slug}`
+                            : `/projetos?grupo=melhorias_bairros&bairro=${encodeURIComponent(bairroSelecionado)}&tema=${t.slug}`
+                        }
+                        title="Ver propostas deste assunto"
+                        className="font-mono text-[13px] font-bold text-slate-900 shrink-0"
                         iconClassName="w-3 h-3"
                       >
                         {formatNumber(t.count)}
@@ -537,15 +766,49 @@ export function HomePage() {
                     <div className="w-full h-2 bg-slate-100 rounded-full overflow-hidden">
                       <div
                         className="h-full bg-[#D95D0D] rounded-full"
-                        style={{ width: `${Math.max((t.count / maxTemaBairro) * 100, 6)}%` }}
+                        style={{ width: `${Math.max((t.count / maxTemaBairro) * 100, t.count > 0 ? 4 : 0)}%` }}
                       />
                     </div>
                   </div>
-                ))}
+                  );
+                })}
               </div>
+
+              {painelBairro.topTemas.length > 5 && (
+                <div className="pt-2 border-t border-slate-100 flex flex-wrap items-center justify-between gap-2">
+                  <button
+                    type="button"
+                    onClick={() => setVerTodosTemasBairro((v) => !v)}
+                    className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-orange-50 hover:bg-orange-100/80 font-label text-[13px] font-semibold text-[#D95D0D] transition-colors"
+                  >
+                    <span>
+                      {verTodosTemasBairro
+                        ? 'Mostrar apenas top 5'
+                        : `Ver todos (${painelBairro.topTemas.length} assuntos)`}
+                    </span>
+                    {verTodosTemasBairro ? (
+                      <ChevronUp className="w-4 h-4" />
+                    ) : (
+                      <ChevronDown className="w-4 h-4" />
+                    )}
+                  </button>
+
+                  {verTodosTemasBairro && (
+                    <button
+                      type="button"
+                      onClick={() => setOrdemTemasBairro((o) => (o === 'desc' ? 'asc' : 'desc'))}
+                      className="inline-flex items-center gap-1 px-3 py-1.5 rounded-full border border-slate-200 bg-white hover:border-slate-400 font-label text-[12px] text-slate-600 transition-colors"
+                    >
+                      <ArrowUpDown className="w-3.5 h-3.5" />
+                      <span>{ordemTemasBairro === 'desc' ? 'Maior → menor' : 'Menor → maior'}</span>
+                    </button>
+                  )}
+                </div>
+              )}
             </article>
           </div>
-        )}
+          );
+        })()}
       </section>
 
       {/* 5. MESMO TIPO DE PEDIDO REPETIDO PARA A MESMA RUA */}
@@ -628,7 +891,7 @@ export function HomePage() {
           <div className="flex flex-col gap-1">
             <h3 className="font-title text-[16px] font-bold text-slate-900">De onde vêm estes números</h3>
             <p className="font-body text-[13.5px] text-slate-600 max-w-3xl leading-relaxed">
-              Todos os dados desta página vêm da API pública do SAPL da Câmara Municipal de Campinas. Este site não dá notas, não faz ranking subjetivo e não publica opiniões: apenas organiza os registros oficiais em linguagem simples, com link direto para a fonte em cada número.
+              Todos os dados desta página vêm da API pública do SAPL da Câmara Municipal de Campinas. Este site não dá notas, não faz ranking subjetivo e não publica opiniões: apenas organiza os registros oficiais em linguagem simples, com link discreto para a fonte oficial do SAPL em cada página.
             </p>
           </div>
         </div>

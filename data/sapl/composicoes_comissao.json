@@ -1,1060 +1,1095 @@
 [
   {
-    "id": 293,
-    "__str__": "CEDIC: 01/01/2025 - 31/12/2026",
+    "id": 1,
+    "__str__": "CONSTILEG: 02/02/2005 - 31/12/2006",
+    "metadata": {},
+    "comissao": 5,
+    "periodo": 2
+  },
+  {
+    "id": 2,
+    "__str__": "CFO: 02/02/2005 - 31/12/2006",
+    "metadata": {},
+    "comissao": 6,
+    "periodo": 2
+  },
+  {
+    "id": 3,
+    "__str__": "COMPUMA: 02/02/2005 - 31/12/2006",
+    "metadata": {},
+    "comissao": 7,
+    "periodo": 2
+  },
+  {
+    "id": 4,
+    "__str__": "COMPS: 02/02/2005 - 31/12/2006",
+    "metadata": {},
+    "comissao": 8,
+    "periodo": 2
+  },
+  {
+    "id": 5,
+    "__str__": "CEDIC: 02/02/2005 - 31/12/2006",
     "metadata": {},
     "comissao": 9,
-    "periodo": 17
+    "periodo": 2
   },
   {
-    "id": 335,
-    "__str__": "CEPME: 01/01/2025 - 31/12/2026",
+    "id": 6,
+    "__str__": "CECESP: 02/02/2005 - 31/12/2006",
     "metadata": {},
-    "comissao": 155,
-    "periodo": 17
+    "comissao": 10,
+    "periodo": 2
   },
   {
-    "id": 291,
-    "__str__": "CPU: 01/01/2025 - 31/12/2026",
+    "id": 7,
+    "__str__": "CADM: 02/02/2005 - 31/12/2006",
     "metadata": {},
-    "comissao": 35,
-    "periodo": 17
+    "comissao": 11,
+    "periodo": 2
   },
   {
-    "id": 304,
-    "__str__": "CPDA: 01/01/2025 - 31/12/2026",
-    "metadata": {},
-    "comissao": 34,
-    "periodo": 17
-  },
-  {
-    "id": 334,
-    "__str__": "CEDISTIND: 01/01/2025 - 31/12/2026",
-    "metadata": {},
-    "comissao": 154,
-    "periodo": 17
-  },
-  {
-    "id": 332,
-    "__str__": "CP 394/26: 01/01/2025 - 31/12/2026",
-    "metadata": {},
-    "comissao": 152,
-    "periodo": 17
-  },
-  {
-    "id": 289,
-    "__str__": "CONSTILEG: 01/01/2025 - 31/12/2026",
-    "metadata": {},
-    "comissao": 46,
-    "periodo": 17
-  },
-  {
-    "id": 311,
-    "__str__": "CEE6X1: 01/01/2025 - 31/12/2026",
-    "metadata": {},
-    "comissao": 131,
-    "periodo": 17
-  },
-  {
-    "id": 303,
-    "__str__": "COMDECAJ: 01/01/2025 - 31/12/2026",
-    "metadata": {},
-    "comissao": 71,
-    "periodo": 17
-  },
-  {
-    "id": 329,
-    "__str__": "CEFAZACOLH: 01/01/2025 - 31/12/2026",
-    "metadata": {},
-    "comissao": 149,
-    "periodo": 17
-  },
-  {
-    "id": 294,
-    "__str__": "CEESP: 01/01/2025 - 31/12/2026",
-    "metadata": {},
-    "comissao": 68,
-    "periodo": 17
-  },
-  {
-    "id": 315,
-    "__str__": "CEEESCOLAS: 01/01/2025 - 31/12/2026",
-    "metadata": {},
-    "comissao": 135,
-    "periodo": 17
-  },
-  {
-    "id": 319,
-    "__str__": "CEEDIABET: 01/01/2025 - 31/12/2026",
-    "metadata": {},
-    "comissao": 139,
-    "periodo": 17
-  },
-  {
-    "id": 300,
-    "__str__": "CCTEC: 01/01/2025 - 31/12/2026",
-    "metadata": {},
-    "comissao": 14,
-    "periodo": 17
-  },
-  {
-    "id": 297,
-    "__str__": "COMASP: 01/01/2025 - 31/12/2026",
-    "metadata": {},
-    "comissao": 13,
-    "periodo": 17
-  },
-  {
-    "id": 296,
-    "__str__": "CDDH: 01/01/2025 - 31/12/2026",
+    "id": 8,
+    "__str__": "CDDH: 02/02/2005 - 31/12/2006",
     "metadata": {},
     "comissao": 12,
-    "periodo": 17
+    "periodo": 2
   },
   {
-    "id": 325,
-    "__str__": "CESAUDMENT: 01/01/2025 - 31/12/2026",
+    "id": 9,
+    "__str__": "COMASP: 02/02/2005 - 31/12/2006",
     "metadata": {},
-    "comissao": 145,
-    "periodo": 17
+    "comissao": 13,
+    "periodo": 2
   },
   {
-    "id": 313,
-    "__str__": "CEECOMBDEN: 01/01/2025 - 31/12/2026",
+    "id": 10,
+    "__str__": "CCTEC: 02/02/2005 - 31/12/2006",
     "metadata": {},
-    "comissao": 133,
-    "periodo": 17
+    "comissao": 14,
+    "periodo": 2
   },
   {
-    "id": 307,
-    "__str__": "CMUPV: 01/01/2025 - 31/12/2026",
+    "id": 11,
+    "__str__": "CEHO: 02/02/2005 - 31/12/2006",
     "metadata": {},
-    "comissao": 48,
-    "periodo": 17
+    "comissao": 17,
+    "periodo": 2
   },
   {
-    "id": 322,
-    "__str__": "CCTECI: 01/01/2025 - 31/12/2026",
+    "id": 12,
+    "__str__": "CDDA: 02/02/2005 - 31/12/2006",
     "metadata": {},
-    "comissao": 142,
-    "periodo": 17
+    "comissao": 22,
+    "periodo": 2
   },
   {
-    "id": 321,
-    "__str__": "CECOMEXT: 01/01/2025 - 31/12/2026",
-    "metadata": {},
-    "comissao": 141,
-    "periodo": 17
-  },
-  {
-    "id": 328,
-    "__str__": "CEENERVEIC: 01/01/2025 - 31/12/2026",
-    "metadata": {},
-    "comissao": 148,
-    "periodo": 17
-  },
-  {
-    "id": 288,
-    "__str__": "CMU: 01/01/2025 - 31/12/2026",
-    "metadata": {},
-    "comissao": 32,
-    "periodo": 17
-  },
-  {
-    "id": 333,
-    "__str__": "CECOMEXTE: 01/01/2025 - 31/12/2026",
-    "metadata": {},
-    "comissao": 153,
-    "periodo": 17
-  },
-  {
-    "id": 301,
-    "__str__": "COMARC: 01/01/2025 - 31/12/2026",
+    "id": 13,
+    "__str__": "COMARC: 02/02/2005 - 31/12/2006",
     "metadata": {},
     "comissao": 15,
-    "periodo": 17
+    "periodo": 2
   },
   {
-    "id": 298,
-    "__str__": "COMLEPAR: 01/01/2025 - 31/12/2026",
+    "id": 14,
+    "__str__": "COMLEPAR: 02/02/2005 - 31/12/2006",
     "metadata": {},
     "comissao": 16,
-    "periodo": 17
+    "periodo": 2
   },
   {
-    "id": 306,
-    "__str__": "CIAP: 01/01/2025 - 31/12/2026",
+    "id": 15,
+    "__str__": "COMDECA: 02/02/2005 - 31/12/2006",
     "metadata": {},
-    "comissao": 37,
-    "periodo": 17
+    "comissao": 19,
+    "periodo": 2
   },
   {
-    "id": 326,
-    "__str__": "CERESIDUOS: 01/01/2025 - 31/12/2026",
-    "metadata": {},
-    "comissao": 146,
-    "periodo": 17
-  },
-  {
-    "id": 290,
-    "__str__": "CFO: 01/01/2025 - 31/12/2026",
-    "metadata": {},
-    "comissao": 6,
-    "periodo": 17
-  },
-  {
-    "id": 316,
-    "__str__": "CEEENCHENT: 01/01/2025 - 31/12/2026",
-    "metadata": {},
-    "comissao": 136,
-    "periodo": 17
-  },
-  {
-    "id": 302,
-    "__str__": "CCULT: 01/01/2025 - 31/12/2026",
-    "metadata": {},
-    "comissao": 69,
-    "periodo": 17
-  },
-  {
-    "id": 308,
-    "__str__": "CRIN: 01/01/2025 - 31/12/2026",
-    "metadata": {},
-    "comissao": 70,
-    "periodo": 17
-  },
-  {
-    "id": 292,
-    "__str__": "COPSS: 01/01/2025 - 31/12/2026",
-    "metadata": {},
-    "comissao": 47,
-    "periodo": 17
-  },
-  {
-    "id": 295,
-    "__str__": "CADM: 01/01/2025 - 31/12/2026",
-    "metadata": {},
-    "comissao": 11,
-    "periodo": 17
-  },
-  {
-    "id": 305,
-    "__str__": "CMA: 01/01/2025 - 31/12/2026",
-    "metadata": {},
-    "comissao": 36,
-    "periodo": 17
-  },
-  {
-    "id": 331,
-    "__str__": "CELICTRANS: 01/01/2025 - 31/12/2026",
-    "metadata": {},
-    "comissao": 151,
-    "periodo": 17
-  },
-  {
-    "id": 323,
-    "__str__": "CDDHIRC: 01/01/2025 - 31/12/2026",
-    "metadata": {},
-    "comissao": 143,
-    "periodo": 17
-  },
-  {
-    "id": 312,
-    "__str__": "CEECENTRO: 01/01/2025 - 31/12/2026",
-    "metadata": {},
-    "comissao": 132,
-    "periodo": 17
-  },
-  {
-    "id": 330,
-    "__str__": "SUBSEGHID: 01/01/2025 - 31/12/2026",
-    "metadata": {},
-    "comissao": 150,
-    "periodo": 17
-  },
-  {
-    "id": 309,
-    "__str__": "CPDMR: 01/01/2025 - 31/12/2026",
-    "metadata": {},
-    "comissao": 72,
-    "periodo": 17
-  },
-  {
-    "id": 314,
-    "__str__": "CEEPEMOG: 01/01/2025 - 31/12/2026",
-    "metadata": {},
-    "comissao": 134,
-    "periodo": 17
-  },
-  {
-    "id": 310,
-    "__str__": "CPPD: 01/01/2025 - 31/12/2026",
-    "metadata": {},
-    "comissao": 66,
-    "periodo": 17
-  },
-  {
-    "id": 317,
-    "__str__": "CEEREFTRIB: 01/01/2025 - 31/12/2026",
-    "metadata": {},
-    "comissao": 137,
-    "periodo": 17
-  },
-  {
-    "id": 320,
-    "__str__": "CEHOSPMETR: 01/01/2025 - 31/12/2026",
-    "metadata": {},
-    "comissao": 140,
-    "periodo": 17
-  },
-  {
-    "id": 324,
-    "__str__": "CENEURODIV: 01/01/2025 - 31/12/2026",
-    "metadata": {},
-    "comissao": 144,
-    "periodo": 17
-  },
-  {
-    "id": 327,
-    "__str__": "CEPOSTOSCB: 01/01/2025 - 31/12/2026",
-    "metadata": {},
-    "comissao": 147,
-    "periodo": 17
-  },
-  {
-    "id": 318,
-    "__str__": "CEECINEMA: 01/01/2025 - 31/12/2026",
-    "metadata": {},
-    "comissao": 138,
-    "periodo": 17
-  },
-  {
-    "id": 299,
-    "__str__": "CEHO: 01/01/2025 - 31/12/2026",
-    "metadata": {},
-    "comissao": 17,
-    "periodo": 17
-  },
-  {
-    "id": 279,
-    "__str__": "CPPD: 22/06/2023 - 31/12/2024",
-    "metadata": {},
-    "comissao": 66,
-    "periodo": 16
-  },
-  {
-    "id": 276,
-    "__str__": "COPSS: 22/06/2023 - 31/12/2024",
-    "metadata": {},
-    "comissao": 47,
-    "periodo": 16
-  },
-  {
-    "id": 283,
-    "__str__": "CCTEC: 22/06/2023 - 31/12/2024",
-    "metadata": {},
-    "comissao": 14,
-    "periodo": 16
-  },
-  {
-    "id": 281,
-    "__str__": "CMA: 22/06/2023 - 31/12/2024",
-    "metadata": {},
-    "comissao": 36,
-    "periodo": 16
-  },
-  {
-    "id": 273,
-    "__str__": "CPU: 22/06/2023 - 31/12/2024",
-    "metadata": {},
-    "comissao": 35,
-    "periodo": 16
-  },
-  {
-    "id": 284,
-    "__str__": "COMDECAJ: 22/06/2023 - 31/12/2024",
-    "metadata": {},
-    "comissao": 71,
-    "periodo": 16
-  },
-  {
-    "id": 275,
-    "__str__": "CONSTILEG: 22/06/2023 - 31/12/2024",
-    "metadata": {},
-    "comissao": 46,
-    "periodo": 16
-  },
-  {
-    "id": 272,
-    "__str__": "CEHO: 22/06/2023 - 31/12/2024",
-    "metadata": {},
-    "comissao": 17,
-    "periodo": 16
-  },
-  {
-    "id": 280,
-    "__str__": "CPPD: 07/06/2023 - 21/06/2023",
-    "metadata": {},
-    "comissao": 66,
-    "periodo": 15
-  },
-  {
-    "id": 282,
-    "__str__": "CMA: 07/06/2023 - 21/06/2023",
-    "metadata": {},
-    "comissao": 36,
-    "periodo": 15
-  },
-  {
-    "id": 277,
-    "__str__": "COPSS: 07/06/2023 - 21/06/2023",
-    "metadata": {},
-    "comissao": 47,
-    "periodo": 15
-  },
-  {
-    "id": 278,
-    "__str__": "CEHO: 07/06/2023 - 21/06/2023",
-    "metadata": {},
-    "comissao": 17,
-    "periodo": 15
-  },
-  {
-    "id": 274,
-    "__str__": "CONSTILEG: 07/06/2023 - 21/06/2023",
-    "metadata": {},
-    "comissao": 46,
-    "periodo": 15
-  },
-  {
-    "id": 287,
-    "__str__": "COMDECAJ: 07/06/2023 - 21/06/2023",
-    "metadata": {},
-    "comissao": 71,
-    "periodo": 15
-  },
-  {
-    "id": 286,
-    "__str__": "CCTEC: 07/06/2023 - 21/06/2023",
-    "metadata": {},
-    "comissao": 14,
-    "periodo": 15
-  },
-  {
-    "id": 285,
-    "__str__": "CPU: 07/06/2023 - 21/06/2023",
-    "metadata": {},
-    "comissao": 35,
-    "periodo": 15
-  },
-  {
-    "id": 253,
-    "__str__": "COMARC: 01/01/2023 - 31/12/2024",
-    "metadata": {},
-    "comissao": 15,
-    "periodo": 13
-  },
-  {
-    "id": 254,
-    "__str__": "CCULT: 01/01/2023 - 31/12/2024",
-    "metadata": {},
-    "comissao": 69,
-    "periodo": 13
-  },
-  {
-    "id": 250,
-    "__str__": "CDDH: 01/01/2023 - 31/12/2024",
-    "metadata": {},
-    "comissao": 12,
-    "periodo": 13
-  },
-  {
-    "id": 251,
-    "__str__": "COMASP: 01/01/2023 - 31/12/2024",
-    "metadata": {},
-    "comissao": 13,
-    "periodo": 13
-  },
-  {
-    "id": 249,
-    "__str__": "CADM: 01/01/2023 - 31/12/2024",
-    "metadata": {},
-    "comissao": 11,
-    "periodo": 13
-  },
-  {
-    "id": 247,
-    "__str__": "CEDIC: 01/01/2023 - 31/12/2024",
-    "metadata": {},
-    "comissao": 9,
-    "periodo": 13
-  },
-  {
-    "id": 244,
-    "__str__": "CFO: 01/01/2023 - 31/12/2024",
-    "metadata": {},
-    "comissao": 6,
-    "periodo": 13
-  },
-  {
-    "id": 256,
-    "__str__": "CPDA: 01/01/2023 - 31/12/2024",
-    "metadata": {},
-    "comissao": 34,
-    "periodo": 13
-  },
-  {
-    "id": 248,
-    "__str__": "CEESP: 01/01/2023 - 31/12/2024",
-    "metadata": {},
-    "comissao": 68,
-    "periodo": 13
-  },
-  {
-    "id": 267,
-    "__str__": "CEEREFTRIB: 01/01/2023 - 31/12/2024",
-    "metadata": {},
-    "comissao": 126,
-    "periodo": 13
-  },
-  {
-    "id": 268,
-    "__str__": "CEEDISTIND: 01/01/2023 - 31/12/2024",
-    "metadata": {},
-    "comissao": 127,
-    "periodo": 13
-  },
-  {
-    "id": 269,
-    "__str__": "CEEZAE: 01/01/2023 - 31/12/2024",
-    "metadata": {},
-    "comissao": 128,
-    "periodo": 13
-  },
-  {
-    "id": 266,
-    "__str__": "CEEALV: 01/01/2023 - 31/12/2024",
-    "metadata": {},
-    "comissao": 125,
-    "periodo": 13
-  },
-  {
-    "id": 270,
-    "__str__": "CEERUA: 01/01/2023 - 31/12/2024",
-    "metadata": {},
-    "comissao": 129,
-    "periodo": 13
-  },
-  {
-    "id": 265,
-    "__str__": "CEEARB: 01/01/2023 - 31/12/2024",
-    "metadata": {},
-    "comissao": 124,
-    "periodo": 13
-  },
-  {
-    "id": 271,
-    "__str__": "CEEROD: 01/01/2023 - 31/12/2024",
-    "metadata": {},
-    "comissao": 130,
-    "periodo": 13
-  },
-  {
-    "id": 260,
-    "__str__": "CMUPV: 01/01/2023 - 31/12/2024",
-    "metadata": {},
-    "comissao": 48,
-    "periodo": 13
-  },
-  {
-    "id": 261,
-    "__str__": "CPDMR: 01/01/2023 - 31/12/2024",
-    "metadata": {},
-    "comissao": 72,
-    "periodo": 13
-  },
-  {
-    "id": 262,
-    "__str__": "CRIN: 01/01/2023 - 31/12/2024",
-    "metadata": {},
-    "comissao": 70,
-    "periodo": 13
-  },
-  {
-    "id": 259,
-    "__str__": "CIAP: 01/01/2023 - 31/12/2024",
-    "metadata": {},
-    "comissao": 37,
-    "periodo": 13
-  },
-  {
-    "id": 257,
-    "__str__": "CMU: 01/01/2023 - 31/12/2024",
+    "id": 16,
+    "__str__": "CMU: 02/02/2005 - 31/12/2006",
     "metadata": {},
     "comissao": 32,
-    "periodo": 13
+    "periodo": 2
   },
   {
-    "id": 252,
-    "__str__": "CCTEC: 01/01/2023 - 06/06/2023",
-    "metadata": {},
-    "comissao": 14,
-    "periodo": 14
-  },
-  {
-    "id": 255,
-    "__str__": "COMDECAJ: 01/01/2023 - 06/06/2023",
-    "metadata": {},
-    "comissao": 71,
-    "periodo": 14
-  },
-  {
-    "id": 245,
-    "__str__": "CPU: 01/01/2023 - 06/06/2023",
-    "metadata": {},
-    "comissao": 35,
-    "periodo": 14
-  },
-  {
-    "id": 246,
-    "__str__": "COPSS: 01/01/2023 - 06/06/2023",
-    "metadata": {},
-    "comissao": 47,
-    "periodo": 14
-  },
-  {
-    "id": 243,
-    "__str__": "CONSTILEG: 01/01/2023 - 06/06/2023",
-    "metadata": {},
-    "comissao": 46,
-    "periodo": 14
-  },
-  {
-    "id": 263,
-    "__str__": "CPPD: 01/01/2023 - 06/06/2023",
-    "metadata": {},
-    "comissao": 66,
-    "periodo": 14
-  },
-  {
-    "id": 258,
-    "__str__": "CMA: 01/01/2023 - 06/06/2023",
-    "metadata": {},
-    "comissao": 36,
-    "periodo": 14
-  },
-  {
-    "id": 264,
-    "__str__": "CEHO: 01/01/2023 - 06/06/2023",
-    "metadata": {},
-    "comissao": 17,
-    "periodo": 14
-  },
-  {
-    "id": 240,
-    "__str__": "CEEIPTU: 01/01/2021 - 31/12/2022",
-    "metadata": {},
-    "comissao": 121,
-    "periodo": 12
-  },
-  {
-    "id": 207,
-    "__str__": "CPPD: 01/01/2021 - 31/12/2022",
-    "metadata": {},
-    "comissao": 66,
-    "periodo": 12
-  },
-  {
-    "id": 239,
-    "__str__": "CPICONT: 01/01/2021 - 31/12/2022",
-    "metadata": {},
-    "comissao": 120,
-    "periodo": 12
-  },
-  {
-    "id": 241,
-    "__str__": "CEEMEDIC: 01/01/2021 - 31/12/2022",
-    "metadata": {},
-    "comissao": 122,
-    "periodo": 12
-  },
-  {
-    "id": 209,
-    "__str__": "CRALÇAS: 01/01/2021 - 31/12/2022",
-    "metadata": {},
-    "comissao": 88,
-    "periodo": 12
-  },
-  {
-    "id": 205,
-    "__str__": "CPDMR: 01/01/2021 - 31/12/2022",
-    "metadata": {},
-    "comissao": 72,
-    "periodo": 12
-  },
-  {
-    "id": 242,
-    "__str__": "CEEORCIMPO: 01/01/2021 - 31/12/2022",
-    "metadata": {},
-    "comissao": 123,
-    "periodo": 12
-  },
-  {
-    "id": 233,
-    "__str__": "CEECRECHE: 01/01/2021 - 31/12/2022",
-    "metadata": {},
-    "comissao": 114,
-    "periodo": 12
-  },
-  {
-    "id": 232,
-    "__str__": "CEEENCH: 01/01/2021 - 31/12/2022",
-    "metadata": {},
-    "comissao": 113,
-    "periodo": 12
-  },
-  {
-    "id": 231,
-    "__str__": "CEEFUNCPUB: 01/01/2021 - 31/12/2022",
-    "metadata": {},
-    "comissao": 112,
-    "periodo": 12
-  },
-  {
-    "id": 230,
-    "__str__": "CEEZAE: 01/01/2021 - 31/12/2022",
-    "metadata": {},
-    "comissao": 111,
-    "periodo": 12
-  },
-  {
-    "id": 229,
-    "__str__": "CEEMINEDUC: 01/01/2021 - 31/12/2022",
-    "metadata": {},
-    "comissao": 110,
-    "periodo": 12
-  },
-  {
-    "id": 228,
-    "__str__": "CEECIVMIL: 01/01/2021 - 31/12/2022",
-    "metadata": {},
-    "comissao": 109,
-    "periodo": 12
-  },
-  {
-    "id": 227,
-    "__str__": "CEEAPLIC: 01/01/2021 - 31/12/2022",
-    "metadata": {},
-    "comissao": 106,
-    "periodo": 12
-  },
-  {
-    "id": 226,
-    "__str__": "CEECENTRO: 01/01/2021 - 31/12/2022",
-    "metadata": {},
-    "comissao": 105,
-    "periodo": 12
-  },
-  {
-    "id": 225,
-    "__str__": "CEEINSTFED: 01/01/2021 - 31/12/2022",
-    "metadata": {},
-    "comissao": 104,
-    "periodo": 12
-  },
-  {
-    "id": 224,
-    "__str__": "CEEAPA: 01/01/2021 - 31/12/2022",
-    "metadata": {},
-    "comissao": 103,
-    "periodo": 12
-  },
-  {
-    "id": 223,
-    "__str__": "CEEFERR: 01/01/2021 - 31/12/2022",
-    "metadata": {},
-    "comissao": 102,
-    "periodo": 12
-  },
-  {
-    "id": 222,
-    "__str__": "CEELEGIS: 01/01/2021 - 31/12/2022",
-    "metadata": {},
-    "comissao": 101,
-    "periodo": 12
-  },
-  {
-    "id": 221,
-    "__str__": "CEECONV: 01/01/2021 - 31/12/2022",
-    "metadata": {},
-    "comissao": 100,
-    "periodo": 12
-  },
-  {
-    "id": 220,
-    "__str__": "CRCORONA: 01/01/2021 - 31/12/2022",
-    "metadata": {},
-    "comissao": 99,
-    "periodo": 12
-  },
-  {
-    "id": 219,
-    "__str__": "CEERBM: 01/01/2021 - 31/12/2022",
-    "metadata": {},
-    "comissao": 98,
-    "periodo": 12
-  },
-  {
-    "id": 218,
-    "__str__": "CEECPGR: 01/01/2021 - 31/12/2022",
-    "metadata": {},
-    "comissao": 97,
-    "periodo": 12
-  },
-  {
-    "id": 217,
-    "__str__": "CEEPAND: 01/01/2021 - 31/12/2022",
-    "metadata": {},
-    "comissao": 96,
-    "periodo": 12
-  },
-  {
-    "id": 216,
-    "__str__": "CEESOLO: 01/01/2021 - 31/12/2022",
-    "metadata": {},
-    "comissao": 95,
-    "periodo": 12
-  },
-  {
-    "id": 215,
-    "__str__": "CEEBRT: 01/01/2021 - 31/12/2022",
-    "metadata": {},
-    "comissao": 94,
-    "periodo": 12
-  },
-  {
-    "id": 214,
-    "__str__": "CEEPOUPAT: 01/01/2021 - 31/12/2022",
-    "metadata": {},
-    "comissao": 93,
-    "periodo": 12
-  },
-  {
-    "id": 213,
-    "__str__": "CEEDESBUR: 01/01/2021 - 31/12/2022",
-    "metadata": {},
-    "comissao": 92,
-    "periodo": 12
-  },
-  {
-    "id": 212,
-    "__str__": "CEECRIANÇA: 01/01/2021 - 31/12/2022",
-    "metadata": {},
-    "comissao": 91,
-    "periodo": 12
-  },
-  {
-    "id": 211,
-    "__str__": "CRCAMINHO: 01/01/2021 - 31/12/2022",
-    "metadata": {},
-    "comissao": 90,
-    "periodo": 12
-  },
-  {
-    "id": 210,
-    "__str__": "CRCART: 01/01/2021 - 31/12/2022",
-    "metadata": {},
-    "comissao": 89,
-    "periodo": 12
-  },
-  {
-    "id": 209,
-    "__str__": "CRALÇAS: 01/01/2021 - 31/12/2022",
-    "metadata": {},
-    "comissao": 88,
-    "periodo": 12
-  },
-  {
-    "id": 208,
-    "__str__": "CEEVMRSD: 01/01/2021 - 31/12/2022",
-    "metadata": {},
-    "comissao": 87,
-    "periodo": 12
-  },
-  {
-    "id": 207,
-    "__str__": "CPPD: 01/01/2021 - 31/12/2022",
-    "metadata": {},
-    "comissao": 66,
-    "periodo": 12
-  },
-  {
-    "id": 206,
-    "__str__": "CRIN: 01/01/2021 - 31/12/2022",
-    "metadata": {},
-    "comissao": 70,
-    "periodo": 12
-  },
-  {
-    "id": 205,
-    "__str__": "CPDMR: 01/01/2021 - 31/12/2022",
-    "metadata": {},
-    "comissao": 72,
-    "periodo": 12
-  },
-  {
-    "id": 204,
-    "__str__": "CMUPV: 01/01/2021 - 31/12/2022",
-    "metadata": {},
-    "comissao": 48,
-    "periodo": 12
-  },
-  {
-    "id": 203,
-    "__str__": "CEHO: 01/01/2021 - 31/12/2022",
-    "metadata": {},
-    "comissao": 17,
-    "periodo": 12
-  },
-  {
-    "id": 202,
-    "__str__": "CIAP: 01/01/2021 - 31/12/2022",
-    "metadata": {},
-    "comissao": 37,
-    "periodo": 12
-  },
-  {
-    "id": 201,
-    "__str__": "CMA: 01/01/2021 - 31/12/2022",
-    "metadata": {},
-    "comissao": 36,
-    "periodo": 12
-  },
-  {
-    "id": 200,
-    "__str__": "CMU: 01/01/2021 - 31/12/2022",
-    "metadata": {},
-    "comissao": 32,
-    "periodo": 12
-  },
-  {
-    "id": 199,
-    "__str__": "CPDA: 01/01/2021 - 31/12/2022",
+    "id": 17,
+    "__str__": "CPDA: 02/02/2005 - 31/12/2006",
     "metadata": {},
     "comissao": 34,
-    "periodo": 12
+    "periodo": 2
   },
   {
-    "id": 186,
-    "__str__": "CONSTILEG: 01/01/2021 - 31/12/2022",
+    "id": 18,
+    "__str__": "CMU: 06/02/2007 - 31/12/2008",
     "metadata": {},
-    "comissao": 46,
-    "periodo": 12
+    "comissao": 32,
+    "periodo": 5
   },
   {
-    "id": 192,
-    "__str__": "CADM: 01/01/2021 - 31/12/2022",
+    "id": 19,
+    "__str__": "CPDA: 06/02/2007 - 31/12/2008",
     "metadata": {},
-    "comissao": 11,
-    "periodo": 12
+    "comissao": 34,
+    "periodo": 5
   },
   {
-    "id": 197,
-    "__str__": "CCULT: 01/01/2021 - 31/12/2022",
+    "id": 20,
+    "__str__": "COMPUMA: 06/02/2007 - 31/12/2008",
     "metadata": {},
-    "comissao": 69,
-    "periodo": 12
+    "comissao": 7,
+    "periodo": 5
   },
   {
-    "id": 196,
-    "__str__": "COMARC: 01/01/2021 - 31/12/2022",
-    "metadata": {},
-    "comissao": 15,
-    "periodo": 12
-  },
-  {
-    "id": 195,
-    "__str__": "CCTEC: 01/01/2021 - 31/12/2022",
-    "metadata": {},
-    "comissao": 14,
-    "periodo": 12
-  },
-  {
-    "id": 194,
-    "__str__": "COMASP: 01/01/2021 - 31/12/2022",
-    "metadata": {},
-    "comissao": 13,
-    "periodo": 12
-  },
-  {
-    "id": 193,
-    "__str__": "CDDH: 01/01/2021 - 31/12/2022",
-    "metadata": {},
-    "comissao": 12,
-    "periodo": 12
-  },
-  {
-    "id": 198,
-    "__str__": "COMDECAJ: 01/01/2021 - 31/12/2022",
-    "metadata": {},
-    "comissao": 71,
-    "periodo": 12
-  },
-  {
-    "id": 191,
-    "__str__": "CEESP: 01/01/2021 - 31/12/2022",
-    "metadata": {},
-    "comissao": 68,
-    "periodo": 12
-  },
-  {
-    "id": 190,
-    "__str__": "CEDIC: 01/01/2021 - 31/12/2022",
+    "id": 21,
+    "__str__": "CEDIC: 06/02/2007 - 31/12/2008",
     "metadata": {},
     "comissao": 9,
-    "periodo": 12
+    "periodo": 5
   },
   {
-    "id": 189,
-    "__str__": "COPSS: 01/01/2021 - 31/12/2022",
+    "id": 22,
+    "__str__": "CADM: 06/02/2007 - 31/12/2008",
     "metadata": {},
-    "comissao": 47,
-    "periodo": 12
+    "comissao": 11,
+    "periodo": 5
   },
   {
-    "id": 188,
-    "__str__": "CPU: 01/01/2021 - 31/12/2022",
+    "id": 23,
+    "__str__": "CDDH: 06/02/2007 - 31/12/2008",
     "metadata": {},
-    "comissao": 35,
-    "periodo": 12
+    "comissao": 12,
+    "periodo": 5
   },
   {
-    "id": 187,
-    "__str__": "CFO: 01/01/2021 - 31/12/2022",
+    "id": 24,
+    "__str__": "CCTEC: 06/02/2007 - 31/12/2008",
+    "metadata": {},
+    "comissao": 14,
+    "periodo": 5
+  },
+  {
+    "id": 25,
+    "__str__": "COMLEPAR: 06/02/2007 - 31/12/2008",
+    "metadata": {},
+    "comissao": 16,
+    "periodo": 5
+  },
+  {
+    "id": 26,
+    "__str__": "CONSTILEG: 06/02/2007 - 31/12/2008",
+    "metadata": {},
+    "comissao": 5,
+    "periodo": 5
+  },
+  {
+    "id": 27,
+    "__str__": "CFO: 06/02/2007 - 31/12/2008",
     "metadata": {},
     "comissao": 6,
-    "periodo": 12
+    "periodo": 5
   },
   {
-    "id": 242,
-    "__str__": "CEEORCIMPO: 01/01/2021 - 31/12/2022",
+    "id": 28,
+    "__str__": "COMPS: 06/02/2007 - 31/12/2008",
     "metadata": {},
-    "comissao": 123,
-    "periodo": 12
+    "comissao": 8,
+    "periodo": 5
   },
   {
-    "id": 241,
-    "__str__": "CEEMEDIC: 01/01/2021 - 31/12/2022",
+    "id": 29,
+    "__str__": "CECESP: 06/02/2007 - 31/12/2008",
     "metadata": {},
-    "comissao": 122,
-    "periodo": 12
+    "comissao": 10,
+    "periodo": 5
   },
   {
-    "id": 168,
-    "__str__": "CPPD: 01/01/2019 - 31/12/2020",
+    "id": 30,
+    "__str__": "COMASP: 06/02/2007 - 31/12/2008",
+    "metadata": {},
+    "comissao": 13,
+    "periodo": 5
+  },
+  {
+    "id": 31,
+    "__str__": "COMARC: 06/02/2007 - 31/12/2008",
+    "metadata": {},
+    "comissao": 15,
+    "periodo": 5
+  },
+  {
+    "id": 32,
+    "__str__": "COMDECA: 06/02/2007 - 31/12/2008",
+    "metadata": {},
+    "comissao": 19,
+    "periodo": 5
+  },
+  {
+    "id": 33,
+    "__str__": "CEHO: 06/02/2007 - 31/12/2008",
+    "metadata": {},
+    "comissao": 17,
+    "periodo": 5
+  },
+  {
+    "id": 34,
+    "__str__": "CMU: 02/02/2009 - 31/12/2010",
+    "metadata": {},
+    "comissao": 32,
+    "periodo": 6
+  },
+  {
+    "id": 35,
+    "__str__": "CADM: 02/02/2009 - 31/12/2010",
+    "metadata": {},
+    "comissao": 11,
+    "periodo": 6
+  },
+  {
+    "id": 36,
+    "__str__": "CCTEC: 02/02/2009 - 31/12/2010",
+    "metadata": {},
+    "comissao": 14,
+    "periodo": 6
+  },
+  {
+    "id": 37,
+    "__str__": "CONSTILEG: 02/02/2009 - 31/12/2010",
+    "metadata": {},
+    "comissao": 5,
+    "periodo": 6
+  },
+  {
+    "id": 38,
+    "__str__": "COMDECA: 02/02/2009 - 31/12/2010",
+    "metadata": {},
+    "comissao": 19,
+    "periodo": 6
+  },
+  {
+    "id": 39,
+    "__str__": "CDDH: 02/02/2009 - 31/12/2010",
+    "metadata": {},
+    "comissao": 12,
+    "periodo": 6
+  },
+  {
+    "id": 40,
+    "__str__": "CEDIC: 02/02/2009 - 31/12/2010",
+    "metadata": {},
+    "comissao": 9,
+    "periodo": 6
+  },
+  {
+    "id": 41,
+    "__str__": "CECESP: 02/02/2009 - 31/12/2010",
+    "metadata": {},
+    "comissao": 10,
+    "periodo": 6
+  },
+  {
+    "id": 42,
+    "__str__": "CFO: 02/02/2009 - 31/12/2010",
+    "metadata": {},
+    "comissao": 6,
+    "periodo": 6
+  },
+  {
+    "id": 43,
+    "__str__": "COMLEPAR: 02/02/2009 - 31/12/2010",
+    "metadata": {},
+    "comissao": 16,
+    "periodo": 6
+  },
+  {
+    "id": 44,
+    "__str__": "CMA: 02/02/2009 - 31/12/2010",
+    "metadata": {},
+    "comissao": 36,
+    "periodo": 6
+  },
+  {
+    "id": 45,
+    "__str__": "COMPS: 02/02/2009 - 31/12/2010",
+    "metadata": {},
+    "comissao": 8,
+    "periodo": 6
+  },
+  {
+    "id": 46,
+    "__str__": "CPU: 02/02/2009 - 31/12/2010",
+    "metadata": {},
+    "comissao": 35,
+    "periodo": 6
+  },
+  {
+    "id": 47,
+    "__str__": "CPDA: 02/02/2009 - 31/12/2010",
+    "metadata": {},
+    "comissao": 34,
+    "periodo": 6
+  },
+  {
+    "id": 48,
+    "__str__": "CEHO: 02/02/2009 - 31/12/2010",
+    "metadata": {},
+    "comissao": 17,
+    "periodo": 6
+  },
+  {
+    "id": 49,
+    "__str__": "COMARC: 02/02/2009 - 31/12/2010",
+    "metadata": {},
+    "comissao": 15,
+    "periodo": 6
+  },
+  {
+    "id": 50,
+    "__str__": "COMASP: 02/02/2009 - 31/12/2010",
+    "metadata": {},
+    "comissao": 13,
+    "periodo": 6
+  },
+  {
+    "id": 51,
+    "__str__": "CIAP: 02/02/2009 - 31/12/2010",
+    "metadata": {},
+    "comissao": 37,
+    "periodo": 6
+  },
+  {
+    "id": 52,
+    "__str__": "CONSTILEG: 02/02/2011 - 31/12/2012",
+    "metadata": {},
+    "comissao": 46,
+    "periodo": 7
+  },
+  {
+    "id": 53,
+    "__str__": "CFO: 02/02/2011 - 31/12/2012",
+    "metadata": {},
+    "comissao": 6,
+    "periodo": 7
+  },
+  {
+    "id": 54,
+    "__str__": "CPU: 02/02/2011 - 31/12/2012",
+    "metadata": {},
+    "comissao": 35,
+    "periodo": 7
+  },
+  {
+    "id": 55,
+    "__str__": "COPSS: 02/02/2011 - 31/12/2012",
+    "metadata": {},
+    "comissao": 47,
+    "periodo": 7
+  },
+  {
+    "id": 56,
+    "__str__": "CEDIC: 02/02/2011 - 31/12/2012",
+    "metadata": {},
+    "comissao": 9,
+    "periodo": 7
+  },
+  {
+    "id": 57,
+    "__str__": "CECESP: 02/02/2011 - 31/12/2012",
+    "metadata": {},
+    "comissao": 10,
+    "periodo": 7
+  },
+  {
+    "id": 58,
+    "__str__": "CADM: 02/02/2011 - 31/12/2012",
+    "metadata": {},
+    "comissao": 11,
+    "periodo": 7
+  },
+  {
+    "id": 59,
+    "__str__": "CDDH: 02/02/2011 - 31/12/2012",
+    "metadata": {},
+    "comissao": 12,
+    "periodo": 7
+  },
+  {
+    "id": 60,
+    "__str__": "COMASP: 02/02/2011 - 31/12/2012",
+    "metadata": {},
+    "comissao": 13,
+    "periodo": 7
+  },
+  {
+    "id": 61,
+    "__str__": "CCTEC: 02/02/2011 - 31/12/2012",
+    "metadata": {},
+    "comissao": 14,
+    "periodo": 7
+  },
+  {
+    "id": 62,
+    "__str__": "COMARC: 02/02/2011 - 31/12/2012",
+    "metadata": {},
+    "comissao": 15,
+    "periodo": 7
+  },
+  {
+    "id": 63,
+    "__str__": "COMLEPAR: 02/02/2011 - 31/12/2012",
+    "metadata": {},
+    "comissao": 16,
+    "periodo": 7
+  },
+  {
+    "id": 64,
+    "__str__": "COMDECA: 02/02/2011 - 31/12/2012",
+    "metadata": {},
+    "comissao": 19,
+    "periodo": 7
+  },
+  {
+    "id": 65,
+    "__str__": "CPDA: 02/02/2011 - 31/12/2012",
+    "metadata": {},
+    "comissao": 34,
+    "periodo": 7
+  },
+  {
+    "id": 66,
+    "__str__": "CMU: 02/02/2011 - 31/12/2012",
+    "metadata": {},
+    "comissao": 32,
+    "periodo": 7
+  },
+  {
+    "id": 67,
+    "__str__": "CMA: 02/02/2011 - 31/12/2012",
+    "metadata": {},
+    "comissao": 36,
+    "periodo": 7
+  },
+  {
+    "id": 68,
+    "__str__": "CIAP: 02/02/2011 - 31/12/2012",
+    "metadata": {},
+    "comissao": 37,
+    "periodo": 7
+  },
+  {
+    "id": 69,
+    "__str__": "CEHO: 02/02/2011 - 31/12/2012",
+    "metadata": {},
+    "comissao": 17,
+    "periodo": 7
+  },
+  {
+    "id": 70,
+    "__str__": "CMUPV: 02/02/2011 - 31/12/2012",
+    "metadata": {},
+    "comissao": 48,
+    "periodo": 7
+  },
+  {
+    "id": 71,
+    "__str__": "CMU: 14/02/2013 - 31/12/2014",
+    "metadata": {},
+    "comissao": 32,
+    "periodo": 8
+  },
+  {
+    "id": 72,
+    "__str__": "CCTEC: 14/02/2013 - 31/12/2014",
+    "metadata": {},
+    "comissao": 14,
+    "periodo": 8
+  },
+  {
+    "id": 73,
+    "__str__": "COMDECA: 14/02/2013 - 31/12/2014",
+    "metadata": {},
+    "comissao": 19,
+    "periodo": 8
+  },
+  {
+    "id": 74,
+    "__str__": "CADM: 14/02/2013 - 31/12/2014",
+    "metadata": {},
+    "comissao": 11,
+    "periodo": 8
+  },
+  {
+    "id": 75,
+    "__str__": "CONSTILEG: 14/02/2013 - 31/12/2014",
+    "metadata": {},
+    "comissao": 46,
+    "periodo": 8
+  },
+  {
+    "id": 76,
+    "__str__": "CECESP: 14/02/2013 - 31/12/2014",
+    "metadata": {},
+    "comissao": 10,
+    "periodo": 8
+  },
+  {
+    "id": 77,
+    "__str__": "CDDH: 14/02/2013 - 31/12/2014",
+    "metadata": {},
+    "comissao": 12,
+    "periodo": 8
+  },
+  {
+    "id": 78,
+    "__str__": "CEDIC: 14/02/2013 - 31/12/2014",
+    "metadata": {},
+    "comissao": 9,
+    "periodo": 8
+  },
+  {
+    "id": 79,
+    "__str__": "CFO: 14/02/2013 - 31/12/2014",
+    "metadata": {},
+    "comissao": 6,
+    "periodo": 8
+  },
+  {
+    "id": 80,
+    "__str__": "COMLEPAR: 14/02/2013 - 31/12/2014",
+    "metadata": {},
+    "comissao": 16,
+    "periodo": 8
+  },
+  {
+    "id": 81,
+    "__str__": "CMA: 14/02/2013 - 31/12/2014",
+    "metadata": {},
+    "comissao": 36,
+    "periodo": 8
+  },
+  {
+    "id": 82,
+    "__str__": "CMUPV: 14/02/2013 - 31/12/2014",
+    "metadata": {},
+    "comissao": 48,
+    "periodo": 8
+  },
+  {
+    "id": 83,
+    "__str__": "COPSS: 14/02/2013 - 31/12/2014",
+    "metadata": {},
+    "comissao": 47,
+    "periodo": 8
+  },
+  {
+    "id": 84,
+    "__str__": "CPU: 14/02/2013 - 31/12/2014",
+    "metadata": {},
+    "comissao": 35,
+    "periodo": 8
+  },
+  {
+    "id": 85,
+    "__str__": "CPDA: 14/02/2013 - 31/12/2014",
+    "metadata": {},
+    "comissao": 34,
+    "periodo": 8
+  },
+  {
+    "id": 86,
+    "__str__": "CIAP: 14/02/2013 - 31/12/2014",
+    "metadata": {},
+    "comissao": 37,
+    "periodo": 8
+  },
+  {
+    "id": 87,
+    "__str__": "CEHO: 14/02/2013 - 31/12/2014",
+    "metadata": {},
+    "comissao": 17,
+    "periodo": 8
+  },
+  {
+    "id": 88,
+    "__str__": "COMARC: 14/02/2013 - 31/12/2014",
+    "metadata": {},
+    "comissao": 15,
+    "periodo": 8
+  },
+  {
+    "id": 89,
+    "__str__": "COMASP: 14/02/2013 - 31/12/2014",
+    "metadata": {},
+    "comissao": 13,
+    "periodo": 8
+  },
+  {
+    "id": 90,
+    "__str__": "CPDFMR: 14/02/2013 - 31/12/2014",
+    "metadata": {},
+    "comissao": 49,
+    "periodo": 8
+  },
+  {
+    "id": 91,
+    "__str__": "CMU: 26/01/2015 - 31/12/2016",
+    "metadata": {},
+    "comissao": 32,
+    "periodo": 9
+  },
+  {
+    "id": 92,
+    "__str__": "CONSTILEG: 26/01/2015 - 31/12/2016",
+    "metadata": {},
+    "comissao": 46,
+    "periodo": 9
+  },
+  {
+    "id": 93,
+    "__str__": "CFO: 26/01/2015 - 31/12/2016",
+    "metadata": {},
+    "comissao": 6,
+    "periodo": 9
+  },
+  {
+    "id": 94,
+    "__str__": "CPU: 26/01/2015 - 31/12/2016",
+    "metadata": {},
+    "comissao": 35,
+    "periodo": 9
+  },
+  {
+    "id": 95,
+    "__str__": "COPSS: 26/01/2015 - 31/12/2016",
+    "metadata": {},
+    "comissao": 47,
+    "periodo": 9
+  },
+  {
+    "id": 96,
+    "__str__": "CEDIC: 26/01/2015 - 31/12/2016",
+    "metadata": {},
+    "comissao": 9,
+    "periodo": 9
+  },
+  {
+    "id": 97,
+    "__str__": "CECESP: 26/01/2015 - 31/12/2016",
+    "metadata": {},
+    "comissao": 10,
+    "periodo": 9
+  },
+  {
+    "id": 98,
+    "__str__": "CADM: 26/01/2015 - 31/12/2016",
+    "metadata": {},
+    "comissao": 11,
+    "periodo": 9
+  },
+  {
+    "id": 99,
+    "__str__": "CDDH: 26/01/2015 - 31/12/2016",
+    "metadata": {},
+    "comissao": 12,
+    "periodo": 9
+  },
+  {
+    "id": 100,
+    "__str__": "COMASP: 26/01/2015 - 31/12/2016",
+    "metadata": {},
+    "comissao": 13,
+    "periodo": 9
+  },
+  {
+    "id": 101,
+    "__str__": "CCTEC: 26/01/2015 - 31/12/2016",
+    "metadata": {},
+    "comissao": 14,
+    "periodo": 9
+  },
+  {
+    "id": 102,
+    "__str__": "COMARC: 26/01/2015 - 31/12/2016",
+    "metadata": {},
+    "comissao": 15,
+    "periodo": 9
+  },
+  {
+    "id": 103,
+    "__str__": "COMLEPAR: 26/01/2015 - 31/12/2016",
+    "metadata": {},
+    "comissao": 16,
+    "periodo": 9
+  },
+  {
+    "id": 104,
+    "__str__": "COMDECA: 26/01/2015 - 31/12/2016",
+    "metadata": {},
+    "comissao": 19,
+    "periodo": 9
+  },
+  {
+    "id": 105,
+    "__str__": "CPDA: 26/01/2015 - 31/12/2016",
+    "metadata": {},
+    "comissao": 34,
+    "periodo": 9
+  },
+  {
+    "id": 106,
+    "__str__": "CEHO: 26/01/2015 - 31/12/2016",
+    "metadata": {},
+    "comissao": 17,
+    "periodo": 9
+  },
+  {
+    "id": 107,
+    "__str__": "CMA: 26/01/2015 - 31/12/2016",
+    "metadata": {},
+    "comissao": 36,
+    "periodo": 9
+  },
+  {
+    "id": 108,
+    "__str__": "CIAP: 26/01/2015 - 31/12/2016",
+    "metadata": {},
+    "comissao": 37,
+    "periodo": 9
+  },
+  {
+    "id": 109,
+    "__str__": "CPDFMR: 26/01/2015 - 31/12/2016",
+    "metadata": {},
+    "comissao": 49,
+    "periodo": 9
+  },
+  {
+    "id": 110,
+    "__str__": "CMUPV: 26/01/2015 - 31/12/2016",
+    "metadata": {},
+    "comissao": 48,
+    "periodo": 9
+  },
+  {
+    "id": 111,
+    "__str__": "CONSTILEG: 01/02/2017 - 31/12/2018",
+    "metadata": {},
+    "comissao": 46,
+    "periodo": 10
+  },
+  {
+    "id": 112,
+    "__str__": "CFO: 01/02/2017 - 31/12/2018",
+    "metadata": {},
+    "comissao": 6,
+    "periodo": 10
+  },
+  {
+    "id": 113,
+    "__str__": "CPU: 01/02/2017 - 31/12/2018",
+    "metadata": {},
+    "comissao": 35,
+    "periodo": 10
+  },
+  {
+    "id": 114,
+    "__str__": "COPSS: 01/02/2017 - 31/12/2018",
+    "metadata": {},
+    "comissao": 47,
+    "periodo": 10
+  },
+  {
+    "id": 115,
+    "__str__": "CEDIC: 01/02/2017 - 31/12/2018",
+    "metadata": {},
+    "comissao": 9,
+    "periodo": 10
+  },
+  {
+    "id": 116,
+    "__str__": "CECESP: 01/02/2017 - 31/12/2018",
+    "metadata": {},
+    "comissao": 10,
+    "periodo": 10
+  },
+  {
+    "id": 117,
+    "__str__": "CADM: 01/02/2017 - 31/12/2018",
+    "metadata": {},
+    "comissao": 11,
+    "periodo": 10
+  },
+  {
+    "id": 118,
+    "__str__": "CDDH: 01/02/2017 - 31/12/2018",
+    "metadata": {},
+    "comissao": 12,
+    "periodo": 10
+  },
+  {
+    "id": 119,
+    "__str__": "COMASP: 01/02/2017 - 31/12/2018",
+    "metadata": {},
+    "comissao": 13,
+    "periodo": 10
+  },
+  {
+    "id": 120,
+    "__str__": "CCTEC: 01/02/2017 - 31/12/2018",
+    "metadata": {},
+    "comissao": 14,
+    "periodo": 10
+  },
+  {
+    "id": 121,
+    "__str__": "COMARC: 01/02/2017 - 31/12/2018",
+    "metadata": {},
+    "comissao": 15,
+    "periodo": 10
+  },
+  {
+    "id": 122,
+    "__str__": "COMLEPAR: 01/02/2017 - 31/12/2018",
+    "metadata": {},
+    "comissao": 16,
+    "periodo": 10
+  },
+  {
+    "id": 123,
+    "__str__": "COMDECA: 01/02/2017 - 31/12/2018",
+    "metadata": {},
+    "comissao": 19,
+    "periodo": 10
+  },
+  {
+    "id": 124,
+    "__str__": "CPDA: 01/02/2017 - 31/12/2018",
+    "metadata": {},
+    "comissao": 34,
+    "periodo": 10
+  },
+  {
+    "id": 125,
+    "__str__": "CMU: 01/02/2017 - 31/12/2018",
+    "metadata": {},
+    "comissao": 32,
+    "periodo": 10
+  },
+  {
+    "id": 126,
+    "__str__": "CMA: 01/02/2017 - 31/12/2018",
+    "metadata": {},
+    "comissao": 36,
+    "periodo": 10
+  },
+  {
+    "id": 127,
+    "__str__": "CIAP: 01/02/2017 - 31/12/2018",
+    "metadata": {},
+    "comissao": 37,
+    "periodo": 10
+  },
+  {
+    "id": 128,
+    "__str__": "CMUPV: 01/02/2017 - 31/12/2018",
+    "metadata": {},
+    "comissao": 48,
+    "periodo": 10
+  },
+  {
+    "id": 129,
+    "__str__": "CPDFMR: 01/02/2017 - 31/12/2018",
+    "metadata": {},
+    "comissao": 49,
+    "periodo": 10
+  },
+  {
+    "id": 130,
+    "__str__": "CEHO: 01/02/2017 - 31/12/2018",
+    "metadata": {},
+    "comissao": 17,
+    "periodo": 10
+  },
+  {
+    "id": 131,
+    "__str__": " CESAU: 01/02/2017 - 31/12/2018",
+    "metadata": {},
+    "comissao": 53,
+    "periodo": 10
+  },
+  {
+    "id": 132,
+    "__str__": " REFUR: 01/02/2017 - 31/12/2018",
+    "metadata": {},
+    "comissao": 54,
+    "periodo": 10
+  },
+  {
+    "id": 133,
+    "__str__": " CONS: 01/02/2017 - 31/12/2018",
+    "metadata": {},
+    "comissao": 55,
+    "periodo": 10
+  },
+  {
+    "id": 134,
+    "__str__": " HIST: 01/02/2017 - 31/12/2018",
+    "metadata": {},
+    "comissao": 56,
+    "periodo": 10
+  },
+  {
+    "id": 135,
+    "__str__": " ECO: 01/02/2017 - 31/12/2018",
+    "metadata": {},
+    "comissao": 57,
+    "periodo": 10
+  },
+  {
+    "id": 136,
+    "__str__": " PAIS: 01/02/2017 - 31/12/2018",
+    "metadata": {},
+    "comissao": 58,
+    "periodo": 10
+  },
+  {
+    "id": 137,
+    "__str__": "BRT: 01/02/2017 - 31/12/2018",
+    "metadata": {},
+    "comissao": 59,
+    "periodo": 10
+  },
+  {
+    "id": 138,
+    "__str__": "EHA: 01/02/2017 - 31/12/2018",
+    "metadata": {},
+    "comissao": 60,
+    "periodo": 10
+  },
+  {
+    "id": 139,
+    "__str__": "CEL: 01/02/2017 - 31/12/2018",
+    "metadata": {},
+    "comissao": 61,
+    "periodo": 10
+  },
+  {
+    "id": 140,
+    "__str__": "DESAU: 01/02/2017 - 31/12/2018",
+    "metadata": {},
+    "comissao": 62,
+    "periodo": 10
+  },
+  {
+    "id": 141,
+    "__str__": "DEL: 01/02/2017 - 31/12/2018",
+    "metadata": {},
+    "comissao": 63,
+    "periodo": 10
+  },
+  {
+    "id": 142,
+    "__str__": "ER: 01/02/2017 - 31/12/2018",
+    "metadata": {},
+    "comissao": 64,
+    "periodo": 10
+  },
+  {
+    "id": 143,
+    "__str__": "CCULT: 01/02/2017 - 31/12/2018",
+    "metadata": {},
+    "comissao": 69,
+    "periodo": 10
+  },
+  {
+    "id": 144,
+    "__str__": "CEESP: 01/02/2017 - 31/12/2018",
+    "metadata": {},
+    "comissao": 68,
+    "periodo": 10
+  },
+  {
+    "id": 145,
+    "__str__": "COMDECAJ: 01/02/2017 - 31/12/2018",
+    "metadata": {},
+    "comissao": 71,
+    "periodo": 10
+  },
+  {
+    "id": 146,
+    "__str__": "CPDMR: 01/02/2017 - 31/12/2018",
+    "metadata": {},
+    "comissao": 72,
+    "periodo": 10
+  },
+  {
+    "id": 147,
+    "__str__": "CRIN: 01/02/2017 - 31/12/2018",
+    "metadata": {},
+    "comissao": 70,
+    "periodo": 10
+  },
+  {
+    "id": 148,
+    "__str__": "CPPD: 01/02/2017 - 31/12/2018",
     "metadata": {},
     "comissao": 66,
-    "periodo": 11
+    "periodo": 10
+  },
+  {
+    "id": 149,
+    "__str__": "CEST: 01/02/2017 - 31/12/2018",
+    "metadata": {},
+    "comissao": 74,
+    "periodo": 10
+  },
+  {
+    "id": 150,
+    "__str__": "CCONTR: 01/02/2017 - 31/12/2018",
+    "metadata": {},
+    "comissao": 73,
+    "periodo": 10
+  },
+  {
+    "id": 151,
+    "__str__": "ERR: 01/02/2017 - 31/12/2018",
+    "metadata": {},
+    "comissao": 75,
+    "periodo": 10
+  },
+  {
+    "id": 152,
+    "__str__": "TEA: 01/02/2017 - 31/12/2018",
+    "metadata": {},
+    "comissao": 76,
+    "periodo": 10
+  },
+  {
+    "id": 153,
+    "__str__": "RUA: 01/02/2017 - 31/12/2018",
+    "metadata": {},
+    "comissao": 77,
+    "periodo": 10
+  },
+  {
+    "id": 154,
+    "__str__": "UPO: 01/02/2017 - 31/12/2018",
+    "metadata": {},
+    "comissao": 78,
+    "periodo": 10
+  },
+  {
+    "id": 155,
+    "__str__": "RSD: 01/02/2017 - 31/12/2018",
+    "metadata": {},
+    "comissao": 79,
+    "periodo": 10
+  },
+  {
+    "id": 156,
+    "__str__": "AFRO: 01/02/2017 - 31/12/2018",
+    "metadata": {},
+    "comissao": 80,
+    "periodo": 10
   },
   {
     "id": 157,
@@ -1131,6 +1166,13 @@
     "__str__": "CPU: 01/01/2019 - 31/12/2020",
     "metadata": {},
     "comissao": 35,
+    "periodo": 11
+  },
+  {
+    "id": 168,
+    "__str__": "CPPD: 01/01/2019 - 31/12/2020",
+    "metadata": {},
+    "comissao": 66,
     "periodo": 11
   },
   {
@@ -1232,6 +1274,13 @@
     "periodo": 11
   },
   {
+    "id": 183,
+    "__str__": "CONSTILEG: 02/02/2009 - 31/12/2010",
+    "metadata": {},
+    "comissao": 46,
+    "periodo": 6
+  },
+  {
     "id": 184,
     "__str__": "LICTRANSP: 01/01/2019 - 31/12/2020",
     "metadata": {},
@@ -1246,1102 +1295,1053 @@
     "periodo": 11
   },
   {
-    "id": 142,
-    "__str__": "ER: 01/02/2017 - 31/12/2018",
-    "metadata": {},
-    "comissao": 64,
-    "periodo": 10
-  },
-  {
-    "id": 156,
-    "__str__": "AFRO: 01/02/2017 - 31/12/2018",
-    "metadata": {},
-    "comissao": 80,
-    "periodo": 10
-  },
-  {
-    "id": 155,
-    "__str__": "RSD: 01/02/2017 - 31/12/2018",
-    "metadata": {},
-    "comissao": 79,
-    "periodo": 10
-  },
-  {
-    "id": 154,
-    "__str__": "UPO: 01/02/2017 - 31/12/2018",
-    "metadata": {},
-    "comissao": 78,
-    "periodo": 10
-  },
-  {
-    "id": 153,
-    "__str__": "RUA: 01/02/2017 - 31/12/2018",
-    "metadata": {},
-    "comissao": 77,
-    "periodo": 10
-  },
-  {
-    "id": 152,
-    "__str__": "TEA: 01/02/2017 - 31/12/2018",
-    "metadata": {},
-    "comissao": 76,
-    "periodo": 10
-  },
-  {
-    "id": 130,
-    "__str__": "CEHO: 01/02/2017 - 31/12/2018",
-    "metadata": {},
-    "comissao": 17,
-    "periodo": 10
-  },
-  {
-    "id": 129,
-    "__str__": "CPDFMR: 01/02/2017 - 31/12/2018",
-    "metadata": {},
-    "comissao": 49,
-    "periodo": 10
-  },
-  {
-    "id": 128,
-    "__str__": "CMUPV: 01/02/2017 - 31/12/2018",
-    "metadata": {},
-    "comissao": 48,
-    "periodo": 10
-  },
-  {
-    "id": 127,
-    "__str__": "CIAP: 01/02/2017 - 31/12/2018",
-    "metadata": {},
-    "comissao": 37,
-    "periodo": 10
-  },
-  {
-    "id": 126,
-    "__str__": "CMA: 01/02/2017 - 31/12/2018",
-    "metadata": {},
-    "comissao": 36,
-    "periodo": 10
-  },
-  {
-    "id": 125,
-    "__str__": "CMU: 01/02/2017 - 31/12/2018",
-    "metadata": {},
-    "comissao": 32,
-    "periodo": 10
-  },
-  {
-    "id": 124,
-    "__str__": "CPDA: 01/02/2017 - 31/12/2018",
-    "metadata": {},
-    "comissao": 34,
-    "periodo": 10
-  },
-  {
-    "id": 123,
-    "__str__": "COMDECA: 01/02/2017 - 31/12/2018",
-    "metadata": {},
-    "comissao": 19,
-    "periodo": 10
-  },
-  {
-    "id": 122,
-    "__str__": "COMLEPAR: 01/02/2017 - 31/12/2018",
-    "metadata": {},
-    "comissao": 16,
-    "periodo": 10
-  },
-  {
-    "id": 121,
-    "__str__": "COMARC: 01/02/2017 - 31/12/2018",
-    "metadata": {},
-    "comissao": 15,
-    "periodo": 10
-  },
-  {
-    "id": 120,
-    "__str__": "CCTEC: 01/02/2017 - 31/12/2018",
-    "metadata": {},
-    "comissao": 14,
-    "periodo": 10
-  },
-  {
-    "id": 119,
-    "__str__": "COMASP: 01/02/2017 - 31/12/2018",
-    "metadata": {},
-    "comissao": 13,
-    "periodo": 10
-  },
-  {
-    "id": 118,
-    "__str__": "CDDH: 01/02/2017 - 31/12/2018",
-    "metadata": {},
-    "comissao": 12,
-    "periodo": 10
-  },
-  {
-    "id": 117,
-    "__str__": "CADM: 01/02/2017 - 31/12/2018",
-    "metadata": {},
-    "comissao": 11,
-    "periodo": 10
-  },
-  {
-    "id": 116,
-    "__str__": "CECESP: 01/02/2017 - 31/12/2018",
-    "metadata": {},
-    "comissao": 10,
-    "periodo": 10
-  },
-  {
-    "id": 115,
-    "__str__": "CEDIC: 01/02/2017 - 31/12/2018",
-    "metadata": {},
-    "comissao": 9,
-    "periodo": 10
-  },
-  {
-    "id": 114,
-    "__str__": "COPSS: 01/02/2017 - 31/12/2018",
-    "metadata": {},
-    "comissao": 47,
-    "periodo": 10
-  },
-  {
-    "id": 113,
-    "__str__": "CPU: 01/02/2017 - 31/12/2018",
-    "metadata": {},
-    "comissao": 35,
-    "periodo": 10
-  },
-  {
-    "id": 112,
-    "__str__": "CFO: 01/02/2017 - 31/12/2018",
-    "metadata": {},
-    "comissao": 6,
-    "periodo": 10
-  },
-  {
-    "id": 111,
-    "__str__": "CONSTILEG: 01/02/2017 - 31/12/2018",
+    "id": 186,
+    "__str__": "CONSTILEG: 01/01/2021 - 31/12/2022",
     "metadata": {},
     "comissao": 46,
-    "periodo": 10
+    "periodo": 12
   },
   {
-    "id": 151,
-    "__str__": "ERR: 01/02/2017 - 31/12/2018",
+    "id": 187,
+    "__str__": "CFO: 01/01/2021 - 31/12/2022",
     "metadata": {},
-    "comissao": 75,
-    "periodo": 10
+    "comissao": 6,
+    "periodo": 12
   },
   {
-    "id": 150,
-    "__str__": "CCONTR: 01/02/2017 - 31/12/2018",
+    "id": 188,
+    "__str__": "CPU: 01/01/2021 - 31/12/2022",
     "metadata": {},
-    "comissao": 73,
-    "periodo": 10
+    "comissao": 35,
+    "periodo": 12
   },
   {
-    "id": 149,
-    "__str__": "CEST: 01/02/2017 - 31/12/2018",
+    "id": 189,
+    "__str__": "COPSS: 01/01/2021 - 31/12/2022",
     "metadata": {},
-    "comissao": 74,
-    "periodo": 10
+    "comissao": 47,
+    "periodo": 12
   },
   {
-    "id": 148,
-    "__str__": "CPPD: 01/02/2017 - 31/12/2018",
+    "id": 190,
+    "__str__": "CEDIC: 01/01/2021 - 31/12/2022",
     "metadata": {},
-    "comissao": 66,
-    "periodo": 10
+    "comissao": 9,
+    "periodo": 12
   },
   {
-    "id": 147,
-    "__str__": "CRIN: 01/02/2017 - 31/12/2018",
-    "metadata": {},
-    "comissao": 70,
-    "periodo": 10
-  },
-  {
-    "id": 146,
-    "__str__": "CPDMR: 01/02/2017 - 31/12/2018",
-    "metadata": {},
-    "comissao": 72,
-    "periodo": 10
-  },
-  {
-    "id": 145,
-    "__str__": "COMDECAJ: 01/02/2017 - 31/12/2018",
-    "metadata": {},
-    "comissao": 71,
-    "periodo": 10
-  },
-  {
-    "id": 144,
-    "__str__": "CEESP: 01/02/2017 - 31/12/2018",
+    "id": 191,
+    "__str__": "CEESP: 01/01/2021 - 31/12/2022",
     "metadata": {},
     "comissao": 68,
-    "periodo": 10
+    "periodo": 12
   },
   {
-    "id": 143,
-    "__str__": "CCULT: 01/02/2017 - 31/12/2018",
+    "id": 192,
+    "__str__": "CADM: 01/01/2021 - 31/12/2022",
+    "metadata": {},
+    "comissao": 11,
+    "periodo": 12
+  },
+  {
+    "id": 193,
+    "__str__": "CDDH: 01/01/2021 - 31/12/2022",
+    "metadata": {},
+    "comissao": 12,
+    "periodo": 12
+  },
+  {
+    "id": 194,
+    "__str__": "COMASP: 01/01/2021 - 31/12/2022",
+    "metadata": {},
+    "comissao": 13,
+    "periodo": 12
+  },
+  {
+    "id": 195,
+    "__str__": "CCTEC: 01/01/2021 - 31/12/2022",
+    "metadata": {},
+    "comissao": 14,
+    "periodo": 12
+  },
+  {
+    "id": 196,
+    "__str__": "COMARC: 01/01/2021 - 31/12/2022",
+    "metadata": {},
+    "comissao": 15,
+    "periodo": 12
+  },
+  {
+    "id": 197,
+    "__str__": "CCULT: 01/01/2021 - 31/12/2022",
     "metadata": {},
     "comissao": 69,
-    "periodo": 10
+    "periodo": 12
   },
   {
-    "id": 141,
-    "__str__": "DEL: 01/02/2017 - 31/12/2018",
+    "id": 198,
+    "__str__": "COMDECAJ: 01/01/2021 - 31/12/2022",
     "metadata": {},
-    "comissao": 63,
-    "periodo": 10
+    "comissao": 71,
+    "periodo": 12
   },
   {
-    "id": 140,
-    "__str__": "DESAU: 01/02/2017 - 31/12/2018",
+    "id": 199,
+    "__str__": "CPDA: 01/01/2021 - 31/12/2022",
     "metadata": {},
-    "comissao": 62,
-    "periodo": 10
+    "comissao": 34,
+    "periodo": 12
   },
   {
-    "id": 139,
-    "__str__": "CEL: 01/02/2017 - 31/12/2018",
-    "metadata": {},
-    "comissao": 61,
-    "periodo": 10
-  },
-  {
-    "id": 138,
-    "__str__": "EHA: 01/02/2017 - 31/12/2018",
-    "metadata": {},
-    "comissao": 60,
-    "periodo": 10
-  },
-  {
-    "id": 137,
-    "__str__": "BRT: 01/02/2017 - 31/12/2018",
-    "metadata": {},
-    "comissao": 59,
-    "periodo": 10
-  },
-  {
-    "id": 136,
-    "__str__": " PAIS: 01/02/2017 - 31/12/2018",
-    "metadata": {},
-    "comissao": 58,
-    "periodo": 10
-  },
-  {
-    "id": 135,
-    "__str__": " ECO: 01/02/2017 - 31/12/2018",
-    "metadata": {},
-    "comissao": 57,
-    "periodo": 10
-  },
-  {
-    "id": 134,
-    "__str__": " HIST: 01/02/2017 - 31/12/2018",
-    "metadata": {},
-    "comissao": 56,
-    "periodo": 10
-  },
-  {
-    "id": 133,
-    "__str__": " CONS: 01/02/2017 - 31/12/2018",
-    "metadata": {},
-    "comissao": 55,
-    "periodo": 10
-  },
-  {
-    "id": 132,
-    "__str__": " REFUR: 01/02/2017 - 31/12/2018",
-    "metadata": {},
-    "comissao": 54,
-    "periodo": 10
-  },
-  {
-    "id": 131,
-    "__str__": " CESAU: 01/02/2017 - 31/12/2018",
-    "metadata": {},
-    "comissao": 53,
-    "periodo": 10
-  },
-  {
-    "id": 91,
-    "__str__": "CMU: 26/01/2015 - 31/12/2016",
+    "id": 200,
+    "__str__": "CMU: 01/01/2021 - 31/12/2022",
     "metadata": {},
     "comissao": 32,
-    "periodo": 9
+    "periodo": 12
   },
   {
-    "id": 96,
-    "__str__": "CEDIC: 26/01/2015 - 31/12/2016",
+    "id": 201,
+    "__str__": "CMA: 01/01/2021 - 31/12/2022",
     "metadata": {},
-    "comissao": 9,
-    "periodo": 9
+    "comissao": 36,
+    "periodo": 12
   },
   {
-    "id": 95,
-    "__str__": "COPSS: 26/01/2015 - 31/12/2016",
+    "id": 202,
+    "__str__": "CIAP: 01/01/2021 - 31/12/2022",
     "metadata": {},
-    "comissao": 47,
-    "periodo": 9
+    "comissao": 37,
+    "periodo": 12
   },
   {
-    "id": 94,
-    "__str__": "CPU: 26/01/2015 - 31/12/2016",
+    "id": 203,
+    "__str__": "CEHO: 01/01/2021 - 31/12/2022",
     "metadata": {},
-    "comissao": 35,
-    "periodo": 9
+    "comissao": 17,
+    "periodo": 12
   },
   {
-    "id": 93,
-    "__str__": "CFO: 26/01/2015 - 31/12/2016",
-    "metadata": {},
-    "comissao": 6,
-    "periodo": 9
-  },
-  {
-    "id": 110,
-    "__str__": "CMUPV: 26/01/2015 - 31/12/2016",
+    "id": 204,
+    "__str__": "CMUPV: 01/01/2021 - 31/12/2022",
     "metadata": {},
     "comissao": 48,
-    "periodo": 9
+    "periodo": 12
   },
   {
-    "id": 109,
-    "__str__": "CPDFMR: 26/01/2015 - 31/12/2016",
+    "id": 205,
+    "__str__": "CPDMR: 01/01/2021 - 31/12/2022",
     "metadata": {},
-    "comissao": 49,
-    "periodo": 9
+    "comissao": 72,
+    "periodo": 12
   },
   {
-    "id": 108,
-    "__str__": "CIAP: 26/01/2015 - 31/12/2016",
+    "id": 206,
+    "__str__": "CRIN: 01/01/2021 - 31/12/2022",
     "metadata": {},
-    "comissao": 37,
-    "periodo": 9
+    "comissao": 70,
+    "periodo": 12
   },
   {
-    "id": 107,
-    "__str__": "CMA: 26/01/2015 - 31/12/2016",
+    "id": 207,
+    "__str__": "CPPD: 01/01/2021 - 31/12/2022",
     "metadata": {},
-    "comissao": 36,
-    "periodo": 9
+    "comissao": 66,
+    "periodo": 12
   },
   {
-    "id": 106,
-    "__str__": "CEHO: 26/01/2015 - 31/12/2016",
+    "id": 208,
+    "__str__": "CEEVMRSD: 01/01/2021 - 31/12/2022",
     "metadata": {},
-    "comissao": 17,
-    "periodo": 9
+    "comissao": 87,
+    "periodo": 12
   },
   {
-    "id": 92,
-    "__str__": "CONSTILEG: 26/01/2015 - 31/12/2016",
+    "id": 209,
+    "__str__": "CRALÇAS: 01/01/2021 - 31/12/2022",
+    "metadata": {},
+    "comissao": 88,
+    "periodo": 12
+  },
+  {
+    "id": 210,
+    "__str__": "CRCART: 01/01/2021 - 31/12/2022",
+    "metadata": {},
+    "comissao": 89,
+    "periodo": 12
+  },
+  {
+    "id": 211,
+    "__str__": "CRCAMINHO: 01/01/2021 - 31/12/2022",
+    "metadata": {},
+    "comissao": 90,
+    "periodo": 12
+  },
+  {
+    "id": 212,
+    "__str__": "CEECRIANÇA: 01/01/2021 - 31/12/2022",
+    "metadata": {},
+    "comissao": 91,
+    "periodo": 12
+  },
+  {
+    "id": 213,
+    "__str__": "CEEDESBUR: 01/01/2021 - 31/12/2022",
+    "metadata": {},
+    "comissao": 92,
+    "periodo": 12
+  },
+  {
+    "id": 214,
+    "__str__": "CEEPOUPAT: 01/01/2021 - 31/12/2022",
+    "metadata": {},
+    "comissao": 93,
+    "periodo": 12
+  },
+  {
+    "id": 215,
+    "__str__": "CEEBRT: 01/01/2021 - 31/12/2022",
+    "metadata": {},
+    "comissao": 94,
+    "periodo": 12
+  },
+  {
+    "id": 216,
+    "__str__": "CEESOLO: 01/01/2021 - 31/12/2022",
+    "metadata": {},
+    "comissao": 95,
+    "periodo": 12
+  },
+  {
+    "id": 217,
+    "__str__": "CEEPAND: 01/01/2021 - 31/12/2022",
+    "metadata": {},
+    "comissao": 96,
+    "periodo": 12
+  },
+  {
+    "id": 218,
+    "__str__": "CEECPGR: 01/01/2021 - 31/12/2022",
+    "metadata": {},
+    "comissao": 97,
+    "periodo": 12
+  },
+  {
+    "id": 219,
+    "__str__": "CEERBM: 01/01/2021 - 31/12/2022",
+    "metadata": {},
+    "comissao": 98,
+    "periodo": 12
+  },
+  {
+    "id": 220,
+    "__str__": "CRCORONA: 01/01/2021 - 31/12/2022",
+    "metadata": {},
+    "comissao": 99,
+    "periodo": 12
+  },
+  {
+    "id": 221,
+    "__str__": "CEECONV: 01/01/2021 - 31/12/2022",
+    "metadata": {},
+    "comissao": 100,
+    "periodo": 12
+  },
+  {
+    "id": 222,
+    "__str__": "CEELEGIS: 01/01/2021 - 31/12/2022",
+    "metadata": {},
+    "comissao": 101,
+    "periodo": 12
+  },
+  {
+    "id": 223,
+    "__str__": "CEEFERR: 01/01/2021 - 31/12/2022",
+    "metadata": {},
+    "comissao": 102,
+    "periodo": 12
+  },
+  {
+    "id": 224,
+    "__str__": "CEEAPA: 01/01/2021 - 31/12/2022",
+    "metadata": {},
+    "comissao": 103,
+    "periodo": 12
+  },
+  {
+    "id": 225,
+    "__str__": "CEEINSTFED: 01/01/2021 - 31/12/2022",
+    "metadata": {},
+    "comissao": 104,
+    "periodo": 12
+  },
+  {
+    "id": 226,
+    "__str__": "CEECENTRO: 01/01/2021 - 31/12/2022",
+    "metadata": {},
+    "comissao": 105,
+    "periodo": 12
+  },
+  {
+    "id": 227,
+    "__str__": "CEEAPLIC: 01/01/2021 - 31/12/2022",
+    "metadata": {},
+    "comissao": 106,
+    "periodo": 12
+  },
+  {
+    "id": 228,
+    "__str__": "CEECIVMIL: 01/01/2021 - 31/12/2022",
+    "metadata": {},
+    "comissao": 109,
+    "periodo": 12
+  },
+  {
+    "id": 229,
+    "__str__": "CEEMINEDUC: 01/01/2021 - 31/12/2022",
+    "metadata": {},
+    "comissao": 110,
+    "periodo": 12
+  },
+  {
+    "id": 230,
+    "__str__": "CEEZAE: 01/01/2021 - 31/12/2022",
+    "metadata": {},
+    "comissao": 111,
+    "periodo": 12
+  },
+  {
+    "id": 231,
+    "__str__": "CEEFUNCPUB: 01/01/2021 - 31/12/2022",
+    "metadata": {},
+    "comissao": 112,
+    "periodo": 12
+  },
+  {
+    "id": 232,
+    "__str__": "CEEENCH: 01/01/2021 - 31/12/2022",
+    "metadata": {},
+    "comissao": 113,
+    "periodo": 12
+  },
+  {
+    "id": 233,
+    "__str__": "CEECRECHE: 01/01/2021 - 31/12/2022",
+    "metadata": {},
+    "comissao": 114,
+    "periodo": 12
+  },
+  {
+    "id": 234,
+    "__str__": "CPIVIOL: 01/01/2021 - 31/12/2022",
+    "metadata": {},
+    "comissao": 115,
+    "periodo": 12
+  },
+  {
+    "id": 235,
+    "__str__": "CRREGFUND: 01/01/2021 - 31/12/2022",
+    "metadata": {},
+    "comissao": 116,
+    "periodo": 12
+  },
+  {
+    "id": 236,
+    "__str__": "CEETRANSP: 01/01/2021 - 31/12/2022",
+    "metadata": {},
+    "comissao": 117,
+    "periodo": 12
+  },
+  {
+    "id": 237,
+    "__str__": "CEEPLDIR: 01/01/2021 - 31/12/2022",
+    "metadata": {},
+    "comissao": 118,
+    "periodo": 12
+  },
+  {
+    "id": 238,
+    "__str__": "CEELICIT: 01/01/2021 - 31/12/2022",
+    "metadata": {},
+    "comissao": 119,
+    "periodo": 12
+  },
+  {
+    "id": 239,
+    "__str__": "CPICONT: 01/01/2021 - 31/12/2022",
+    "metadata": {},
+    "comissao": 120,
+    "periodo": 12
+  },
+  {
+    "id": 240,
+    "__str__": "CEEIPTU: 01/01/2021 - 31/12/2022",
+    "metadata": {},
+    "comissao": 121,
+    "periodo": 12
+  },
+  {
+    "id": 241,
+    "__str__": "CEEMEDIC: 01/01/2021 - 31/12/2022",
+    "metadata": {},
+    "comissao": 122,
+    "periodo": 12
+  },
+  {
+    "id": 242,
+    "__str__": "CEEORCIMPO: 01/01/2021 - 31/12/2022",
+    "metadata": {},
+    "comissao": 123,
+    "periodo": 12
+  },
+  {
+    "id": 243,
+    "__str__": "CONSTILEG: 01/01/2023 - 06/06/2023",
     "metadata": {},
     "comissao": 46,
-    "periodo": 9
+    "periodo": 14
   },
   {
-    "id": 105,
-    "__str__": "CPDA: 26/01/2015 - 31/12/2016",
+    "id": 244,
+    "__str__": "CFO: 01/01/2023 - 31/12/2024",
     "metadata": {},
-    "comissao": 34,
-    "periodo": 9
+    "comissao": 6,
+    "periodo": 13
   },
   {
-    "id": 104,
-    "__str__": "COMDECA: 26/01/2015 - 31/12/2016",
-    "metadata": {},
-    "comissao": 19,
-    "periodo": 9
-  },
-  {
-    "id": 103,
-    "__str__": "COMLEPAR: 26/01/2015 - 31/12/2016",
-    "metadata": {},
-    "comissao": 16,
-    "periodo": 9
-  },
-  {
-    "id": 102,
-    "__str__": "COMARC: 26/01/2015 - 31/12/2016",
-    "metadata": {},
-    "comissao": 15,
-    "periodo": 9
-  },
-  {
-    "id": 101,
-    "__str__": "CCTEC: 26/01/2015 - 31/12/2016",
-    "metadata": {},
-    "comissao": 14,
-    "periodo": 9
-  },
-  {
-    "id": 100,
-    "__str__": "COMASP: 26/01/2015 - 31/12/2016",
-    "metadata": {},
-    "comissao": 13,
-    "periodo": 9
-  },
-  {
-    "id": 99,
-    "__str__": "CDDH: 26/01/2015 - 31/12/2016",
-    "metadata": {},
-    "comissao": 12,
-    "periodo": 9
-  },
-  {
-    "id": 98,
-    "__str__": "CADM: 26/01/2015 - 31/12/2016",
-    "metadata": {},
-    "comissao": 11,
-    "periodo": 9
-  },
-  {
-    "id": 97,
-    "__str__": "CECESP: 26/01/2015 - 31/12/2016",
-    "metadata": {},
-    "comissao": 10,
-    "periodo": 9
-  },
-  {
-    "id": 80,
-    "__str__": "COMLEPAR: 14/02/2013 - 31/12/2014",
-    "metadata": {},
-    "comissao": 16,
-    "periodo": 8
-  },
-  {
-    "id": 90,
-    "__str__": "CPDFMR: 14/02/2013 - 31/12/2014",
-    "metadata": {},
-    "comissao": 49,
-    "periodo": 8
-  },
-  {
-    "id": 89,
-    "__str__": "COMASP: 14/02/2013 - 31/12/2014",
-    "metadata": {},
-    "comissao": 13,
-    "periodo": 8
-  },
-  {
-    "id": 88,
-    "__str__": "COMARC: 14/02/2013 - 31/12/2014",
-    "metadata": {},
-    "comissao": 15,
-    "periodo": 8
-  },
-  {
-    "id": 87,
-    "__str__": "CEHO: 14/02/2013 - 31/12/2014",
-    "metadata": {},
-    "comissao": 17,
-    "periodo": 8
-  },
-  {
-    "id": 86,
-    "__str__": "CIAP: 14/02/2013 - 31/12/2014",
-    "metadata": {},
-    "comissao": 37,
-    "periodo": 8
-  },
-  {
-    "id": 85,
-    "__str__": "CPDA: 14/02/2013 - 31/12/2014",
-    "metadata": {},
-    "comissao": 34,
-    "periodo": 8
-  },
-  {
-    "id": 84,
-    "__str__": "CPU: 14/02/2013 - 31/12/2014",
+    "id": 245,
+    "__str__": "CPU: 01/01/2023 - 06/06/2023",
     "metadata": {},
     "comissao": 35,
-    "periodo": 8
+    "periodo": 14
   },
   {
-    "id": 83,
-    "__str__": "COPSS: 14/02/2013 - 31/12/2014",
+    "id": 246,
+    "__str__": "COPSS: 01/01/2023 - 06/06/2023",
     "metadata": {},
     "comissao": 47,
-    "periodo": 8
+    "periodo": 14
   },
   {
-    "id": 82,
-    "__str__": "CMUPV: 14/02/2013 - 31/12/2014",
-    "metadata": {},
-    "comissao": 48,
-    "periodo": 8
-  },
-  {
-    "id": 81,
-    "__str__": "CMA: 14/02/2013 - 31/12/2014",
-    "metadata": {},
-    "comissao": 36,
-    "periodo": 8
-  },
-  {
-    "id": 79,
-    "__str__": "CFO: 14/02/2013 - 31/12/2014",
-    "metadata": {},
-    "comissao": 6,
-    "periodo": 8
-  },
-  {
-    "id": 78,
-    "__str__": "CEDIC: 14/02/2013 - 31/12/2014",
+    "id": 247,
+    "__str__": "CEDIC: 01/01/2023 - 31/12/2024",
     "metadata": {},
     "comissao": 9,
-    "periodo": 8
+    "periodo": 13
   },
   {
-    "id": 77,
-    "__str__": "CDDH: 14/02/2013 - 31/12/2014",
+    "id": 248,
+    "__str__": "CEESP: 01/01/2023 - 31/12/2024",
     "metadata": {},
-    "comissao": 12,
-    "periodo": 8
+    "comissao": 68,
+    "periodo": 13
   },
   {
-    "id": 76,
-    "__str__": "CECESP: 14/02/2013 - 31/12/2014",
-    "metadata": {},
-    "comissao": 10,
-    "periodo": 8
-  },
-  {
-    "id": 75,
-    "__str__": "CONSTILEG: 14/02/2013 - 31/12/2014",
-    "metadata": {},
-    "comissao": 46,
-    "periodo": 8
-  },
-  {
-    "id": 74,
-    "__str__": "CADM: 14/02/2013 - 31/12/2014",
+    "id": 249,
+    "__str__": "CADM: 01/01/2023 - 31/12/2024",
     "metadata": {},
     "comissao": 11,
-    "periodo": 8
+    "periodo": 13
   },
   {
-    "id": 73,
-    "__str__": "COMDECA: 14/02/2013 - 31/12/2014",
+    "id": 250,
+    "__str__": "CDDH: 01/01/2023 - 31/12/2024",
     "metadata": {},
-    "comissao": 19,
-    "periodo": 8
+    "comissao": 12,
+    "periodo": 13
   },
   {
-    "id": 72,
-    "__str__": "CCTEC: 14/02/2013 - 31/12/2014",
-    "metadata": {},
-    "comissao": 14,
-    "periodo": 8
-  },
-  {
-    "id": 71,
-    "__str__": "CMU: 14/02/2013 - 31/12/2014",
-    "metadata": {},
-    "comissao": 32,
-    "periodo": 8
-  },
-  {
-    "id": 53,
-    "__str__": "CFO: 02/02/2011 - 31/12/2012",
-    "metadata": {},
-    "comissao": 6,
-    "periodo": 7
-  },
-  {
-    "id": 52,
-    "__str__": "CONSTILEG: 02/02/2011 - 31/12/2012",
-    "metadata": {},
-    "comissao": 46,
-    "periodo": 7
-  },
-  {
-    "id": 70,
-    "__str__": "CMUPV: 02/02/2011 - 31/12/2012",
-    "metadata": {},
-    "comissao": 48,
-    "periodo": 7
-  },
-  {
-    "id": 69,
-    "__str__": "CEHO: 02/02/2011 - 31/12/2012",
-    "metadata": {},
-    "comissao": 17,
-    "periodo": 7
-  },
-  {
-    "id": 68,
-    "__str__": "CIAP: 02/02/2011 - 31/12/2012",
-    "metadata": {},
-    "comissao": 37,
-    "periodo": 7
-  },
-  {
-    "id": 67,
-    "__str__": "CMA: 02/02/2011 - 31/12/2012",
-    "metadata": {},
-    "comissao": 36,
-    "periodo": 7
-  },
-  {
-    "id": 66,
-    "__str__": "CMU: 02/02/2011 - 31/12/2012",
-    "metadata": {},
-    "comissao": 32,
-    "periodo": 7
-  },
-  {
-    "id": 65,
-    "__str__": "CPDA: 02/02/2011 - 31/12/2012",
-    "metadata": {},
-    "comissao": 34,
-    "periodo": 7
-  },
-  {
-    "id": 64,
-    "__str__": "COMDECA: 02/02/2011 - 31/12/2012",
-    "metadata": {},
-    "comissao": 19,
-    "periodo": 7
-  },
-  {
-    "id": 63,
-    "__str__": "COMLEPAR: 02/02/2011 - 31/12/2012",
-    "metadata": {},
-    "comissao": 16,
-    "periodo": 7
-  },
-  {
-    "id": 62,
-    "__str__": "COMARC: 02/02/2011 - 31/12/2012",
-    "metadata": {},
-    "comissao": 15,
-    "periodo": 7
-  },
-  {
-    "id": 61,
-    "__str__": "CCTEC: 02/02/2011 - 31/12/2012",
-    "metadata": {},
-    "comissao": 14,
-    "periodo": 7
-  },
-  {
-    "id": 60,
-    "__str__": "COMASP: 02/02/2011 - 31/12/2012",
+    "id": 251,
+    "__str__": "COMASP: 01/01/2023 - 31/12/2024",
     "metadata": {},
     "comissao": 13,
-    "periodo": 7
+    "periodo": 13
   },
   {
-    "id": 59,
-    "__str__": "CDDH: 02/02/2011 - 31/12/2012",
+    "id": 252,
+    "__str__": "CCTEC: 01/01/2023 - 06/06/2023",
     "metadata": {},
-    "comissao": 12,
-    "periodo": 7
+    "comissao": 14,
+    "periodo": 14
   },
   {
-    "id": 58,
-    "__str__": "CADM: 02/02/2011 - 31/12/2012",
+    "id": 253,
+    "__str__": "COMARC: 01/01/2023 - 31/12/2024",
     "metadata": {},
-    "comissao": 11,
-    "periodo": 7
+    "comissao": 15,
+    "periodo": 13
   },
   {
-    "id": 57,
-    "__str__": "CECESP: 02/02/2011 - 31/12/2012",
+    "id": 254,
+    "__str__": "CCULT: 01/01/2023 - 31/12/2024",
     "metadata": {},
-    "comissao": 10,
-    "periodo": 7
+    "comissao": 69,
+    "periodo": 13
   },
   {
-    "id": 56,
-    "__str__": "CEDIC: 02/02/2011 - 31/12/2012",
+    "id": 255,
+    "__str__": "COMDECAJ: 01/01/2023 - 06/06/2023",
     "metadata": {},
-    "comissao": 9,
-    "periodo": 7
+    "comissao": 71,
+    "periodo": 14
   },
   {
-    "id": 55,
-    "__str__": "COPSS: 02/02/2011 - 31/12/2012",
+    "id": 256,
+    "__str__": "CPDA: 01/01/2023 - 31/12/2024",
+    "metadata": {},
+    "comissao": 34,
+    "periodo": 13
+  },
+  {
+    "id": 257,
+    "__str__": "CMU: 01/01/2023 - 31/12/2024",
+    "metadata": {},
+    "comissao": 32,
+    "periodo": 13
+  },
+  {
+    "id": 258,
+    "__str__": "CMA: 01/01/2023 - 06/06/2023",
+    "metadata": {},
+    "comissao": 36,
+    "periodo": 14
+  },
+  {
+    "id": 259,
+    "__str__": "CIAP: 01/01/2023 - 31/12/2024",
+    "metadata": {},
+    "comissao": 37,
+    "periodo": 13
+  },
+  {
+    "id": 260,
+    "__str__": "CMUPV: 01/01/2023 - 31/12/2024",
+    "metadata": {},
+    "comissao": 48,
+    "periodo": 13
+  },
+  {
+    "id": 261,
+    "__str__": "CPDMR: 01/01/2023 - 31/12/2024",
+    "metadata": {},
+    "comissao": 72,
+    "periodo": 13
+  },
+  {
+    "id": 262,
+    "__str__": "CRIN: 01/01/2023 - 31/12/2024",
+    "metadata": {},
+    "comissao": 70,
+    "periodo": 13
+  },
+  {
+    "id": 263,
+    "__str__": "CPPD: 01/01/2023 - 06/06/2023",
+    "metadata": {},
+    "comissao": 66,
+    "periodo": 14
+  },
+  {
+    "id": 264,
+    "__str__": "CEHO: 01/01/2023 - 06/06/2023",
+    "metadata": {},
+    "comissao": 17,
+    "periodo": 14
+  },
+  {
+    "id": 265,
+    "__str__": "CEEARB: 01/01/2023 - 31/12/2024",
+    "metadata": {},
+    "comissao": 124,
+    "periodo": 13
+  },
+  {
+    "id": 266,
+    "__str__": "CEEALV: 01/01/2023 - 31/12/2024",
+    "metadata": {},
+    "comissao": 125,
+    "periodo": 13
+  },
+  {
+    "id": 267,
+    "__str__": "CEEREFTRIB: 01/01/2023 - 31/12/2024",
+    "metadata": {},
+    "comissao": 126,
+    "periodo": 13
+  },
+  {
+    "id": 268,
+    "__str__": "CEEDISTIND: 01/01/2023 - 31/12/2024",
+    "metadata": {},
+    "comissao": 127,
+    "periodo": 13
+  },
+  {
+    "id": 269,
+    "__str__": "CEEZAE: 01/01/2023 - 31/12/2024",
+    "metadata": {},
+    "comissao": 128,
+    "periodo": 13
+  },
+  {
+    "id": 270,
+    "__str__": "CEERUA: 01/01/2023 - 31/12/2024",
+    "metadata": {},
+    "comissao": 129,
+    "periodo": 13
+  },
+  {
+    "id": 271,
+    "__str__": "CEEROD: 01/01/2023 - 31/12/2024",
+    "metadata": {},
+    "comissao": 130,
+    "periodo": 13
+  },
+  {
+    "id": 272,
+    "__str__": "CEHO: 22/06/2023 - 31/12/2024",
+    "metadata": {},
+    "comissao": 17,
+    "periodo": 16
+  },
+  {
+    "id": 273,
+    "__str__": "CPU: 22/06/2023 - 31/12/2024",
+    "metadata": {},
+    "comissao": 35,
+    "periodo": 16
+  },
+  {
+    "id": 274,
+    "__str__": "CONSTILEG: 07/06/2023 - 21/06/2023",
+    "metadata": {},
+    "comissao": 46,
+    "periodo": 15
+  },
+  {
+    "id": 275,
+    "__str__": "CONSTILEG: 22/06/2023 - 31/12/2024",
+    "metadata": {},
+    "comissao": 46,
+    "periodo": 16
+  },
+  {
+    "id": 276,
+    "__str__": "COPSS: 22/06/2023 - 31/12/2024",
     "metadata": {},
     "comissao": 47,
-    "periodo": 7
+    "periodo": 16
   },
   {
-    "id": 54,
-    "__str__": "CPU: 02/02/2011 - 31/12/2012",
+    "id": 277,
+    "__str__": "COPSS: 07/06/2023 - 21/06/2023",
     "metadata": {},
-    "comissao": 35,
-    "periodo": 7
+    "comissao": 47,
+    "periodo": 15
   },
   {
-    "id": 45,
-    "__str__": "COMPS: 02/02/2009 - 31/12/2010",
-    "metadata": {},
-    "comissao": 8,
-    "periodo": 6
-  },
-  {
-    "id": 51,
-    "__str__": "CIAP: 02/02/2009 - 31/12/2010",
-    "metadata": {},
-    "comissao": 37,
-    "periodo": 6
-  },
-  {
-    "id": 50,
-    "__str__": "COMASP: 02/02/2009 - 31/12/2010",
-    "metadata": {},
-    "comissao": 13,
-    "periodo": 6
-  },
-  {
-    "id": 49,
-    "__str__": "COMARC: 02/02/2009 - 31/12/2010",
-    "metadata": {},
-    "comissao": 15,
-    "periodo": 6
-  },
-  {
-    "id": 48,
-    "__str__": "CEHO: 02/02/2009 - 31/12/2010",
+    "id": 278,
+    "__str__": "CEHO: 07/06/2023 - 21/06/2023",
     "metadata": {},
     "comissao": 17,
-    "periodo": 6
+    "periodo": 15
   },
   {
-    "id": 47,
-    "__str__": "CPDA: 02/02/2009 - 31/12/2010",
+    "id": 279,
+    "__str__": "CPPD: 22/06/2023 - 31/12/2024",
     "metadata": {},
-    "comissao": 34,
-    "periodo": 6
+    "comissao": 66,
+    "periodo": 16
   },
   {
-    "id": 46,
-    "__str__": "CPU: 02/02/2009 - 31/12/2010",
+    "id": 280,
+    "__str__": "CPPD: 07/06/2023 - 21/06/2023",
     "metadata": {},
-    "comissao": 35,
-    "periodo": 6
+    "comissao": 66,
+    "periodo": 15
   },
   {
-    "id": 44,
-    "__str__": "CMA: 02/02/2009 - 31/12/2010",
+    "id": 281,
+    "__str__": "CMA: 22/06/2023 - 31/12/2024",
     "metadata": {},
     "comissao": 36,
-    "periodo": 6
+    "periodo": 16
   },
   {
-    "id": 43,
-    "__str__": "COMLEPAR: 02/02/2009 - 31/12/2010",
+    "id": 282,
+    "__str__": "CMA: 07/06/2023 - 21/06/2023",
     "metadata": {},
-    "comissao": 16,
-    "periodo": 6
+    "comissao": 36,
+    "periodo": 15
   },
   {
-    "id": 42,
-    "__str__": "CFO: 02/02/2009 - 31/12/2010",
-    "metadata": {},
-    "comissao": 6,
-    "periodo": 6
-  },
-  {
-    "id": 41,
-    "__str__": "CECESP: 02/02/2009 - 31/12/2010",
-    "metadata": {},
-    "comissao": 10,
-    "periodo": 6
-  },
-  {
-    "id": 40,
-    "__str__": "CEDIC: 02/02/2009 - 31/12/2010",
-    "metadata": {},
-    "comissao": 9,
-    "periodo": 6
-  },
-  {
-    "id": 39,
-    "__str__": "CDDH: 02/02/2009 - 31/12/2010",
-    "metadata": {},
-    "comissao": 12,
-    "periodo": 6
-  },
-  {
-    "id": 38,
-    "__str__": "COMDECA: 02/02/2009 - 31/12/2010",
-    "metadata": {},
-    "comissao": 19,
-    "periodo": 6
-  },
-  {
-    "id": 37,
-    "__str__": "CONSTILEG: 02/02/2009 - 31/12/2010",
-    "metadata": {},
-    "comissao": 5,
-    "periodo": 6
-  },
-  {
-    "id": 36,
-    "__str__": "CCTEC: 02/02/2009 - 31/12/2010",
+    "id": 283,
+    "__str__": "CCTEC: 22/06/2023 - 31/12/2024",
     "metadata": {},
     "comissao": 14,
-    "periodo": 6
+    "periodo": 16
   },
   {
-    "id": 35,
-    "__str__": "CADM: 02/02/2009 - 31/12/2010",
+    "id": 284,
+    "__str__": "COMDECAJ: 22/06/2023 - 31/12/2024",
     "metadata": {},
-    "comissao": 11,
-    "periodo": 6
+    "comissao": 71,
+    "periodo": 16
   },
   {
-    "id": 34,
-    "__str__": "CMU: 02/02/2009 - 31/12/2010",
+    "id": 285,
+    "__str__": "CPU: 07/06/2023 - 21/06/2023",
+    "metadata": {},
+    "comissao": 35,
+    "periodo": 15
+  },
+  {
+    "id": 286,
+    "__str__": "CCTEC: 07/06/2023 - 21/06/2023",
+    "metadata": {},
+    "comissao": 14,
+    "periodo": 15
+  },
+  {
+    "id": 287,
+    "__str__": "COMDECAJ: 07/06/2023 - 21/06/2023",
+    "metadata": {},
+    "comissao": 71,
+    "periodo": 15
+  },
+  {
+    "id": 288,
+    "__str__": "CMU: 01/01/2025 - 31/12/2026",
     "metadata": {},
     "comissao": 32,
-    "periodo": 6
+    "periodo": 17
   },
   {
-    "id": 183,
-    "__str__": "CONSTILEG: 02/02/2009 - 31/12/2010",
+    "id": 289,
+    "__str__": "CONSTILEG: 01/01/2025 - 31/12/2026",
     "metadata": {},
     "comissao": 46,
-    "periodo": 6
+    "periodo": 17
   },
   {
-    "id": 24,
-    "__str__": "CCTEC: 06/02/2007 - 31/12/2008",
-    "metadata": {},
-    "comissao": 14,
-    "periodo": 5
-  },
-  {
-    "id": 23,
-    "__str__": "CDDH: 06/02/2007 - 31/12/2008",
-    "metadata": {},
-    "comissao": 12,
-    "periodo": 5
-  },
-  {
-    "id": 22,
-    "__str__": "CADM: 06/02/2007 - 31/12/2008",
-    "metadata": {},
-    "comissao": 11,
-    "periodo": 5
-  },
-  {
-    "id": 21,
-    "__str__": "CEDIC: 06/02/2007 - 31/12/2008",
-    "metadata": {},
-    "comissao": 9,
-    "periodo": 5
-  },
-  {
-    "id": 20,
-    "__str__": "COMPUMA: 06/02/2007 - 31/12/2008",
-    "metadata": {},
-    "comissao": 7,
-    "periodo": 5
-  },
-  {
-    "id": 31,
-    "__str__": "COMARC: 06/02/2007 - 31/12/2008",
-    "metadata": {},
-    "comissao": 15,
-    "periodo": 5
-  },
-  {
-    "id": 19,
-    "__str__": "CPDA: 06/02/2007 - 31/12/2008",
-    "metadata": {},
-    "comissao": 34,
-    "periodo": 5
-  },
-  {
-    "id": 18,
-    "__str__": "CMU: 06/02/2007 - 31/12/2008",
-    "metadata": {},
-    "comissao": 32,
-    "periodo": 5
-  },
-  {
-    "id": 30,
-    "__str__": "COMASP: 06/02/2007 - 31/12/2008",
-    "metadata": {},
-    "comissao": 13,
-    "periodo": 5
-  },
-  {
-    "id": 29,
-    "__str__": "CECESP: 06/02/2007 - 31/12/2008",
-    "metadata": {},
-    "comissao": 10,
-    "periodo": 5
-  },
-  {
-    "id": 28,
-    "__str__": "COMPS: 06/02/2007 - 31/12/2008",
-    "metadata": {},
-    "comissao": 8,
-    "periodo": 5
-  },
-  {
-    "id": 27,
-    "__str__": "CFO: 06/02/2007 - 31/12/2008",
+    "id": 290,
+    "__str__": "CFO: 01/01/2025 - 31/12/2026",
     "metadata": {},
     "comissao": 6,
-    "periodo": 5
+    "periodo": 17
   },
   {
-    "id": 26,
-    "__str__": "CONSTILEG: 06/02/2007 - 31/12/2008",
+    "id": 291,
+    "__str__": "CPU: 01/01/2025 - 31/12/2026",
     "metadata": {},
-    "comissao": 5,
-    "periodo": 5
+    "comissao": 35,
+    "periodo": 17
   },
   {
-    "id": 33,
-    "__str__": "CEHO: 06/02/2007 - 31/12/2008",
+    "id": 292,
+    "__str__": "COPSS: 01/01/2025 - 31/12/2026",
     "metadata": {},
-    "comissao": 17,
-    "periodo": 5
+    "comissao": 47,
+    "periodo": 17
   },
   {
-    "id": 32,
-    "__str__": "COMDECA: 06/02/2007 - 31/12/2008",
-    "metadata": {},
-    "comissao": 19,
-    "periodo": 5
-  },
-  {
-    "id": 25,
-    "__str__": "COMLEPAR: 06/02/2007 - 31/12/2008",
-    "metadata": {},
-    "comissao": 16,
-    "periodo": 5
-  },
-  {
-    "id": 11,
-    "__str__": "CEHO: 02/02/2005 - 31/12/2006",
-    "metadata": {},
-    "comissao": 17,
-    "periodo": 2
-  },
-  {
-    "id": 12,
-    "__str__": "CDDA: 02/02/2005 - 31/12/2006",
-    "metadata": {},
-    "comissao": 22,
-    "periodo": 2
-  },
-  {
-    "id": 3,
-    "__str__": "COMPUMA: 02/02/2005 - 31/12/2006",
-    "metadata": {},
-    "comissao": 7,
-    "periodo": 2
-  },
-  {
-    "id": 10,
-    "__str__": "CCTEC: 02/02/2005 - 31/12/2006",
-    "metadata": {},
-    "comissao": 14,
-    "periodo": 2
-  },
-  {
-    "id": 4,
-    "__str__": "COMPS: 02/02/2005 - 31/12/2006",
-    "metadata": {},
-    "comissao": 8,
-    "periodo": 2
-  },
-  {
-    "id": 5,
-    "__str__": "CEDIC: 02/02/2005 - 31/12/2006",
+    "id": 293,
+    "__str__": "CEDIC: 01/01/2025 - 31/12/2026",
     "metadata": {},
     "comissao": 9,
-    "periodo": 2
+    "periodo": 17
   },
   {
-    "id": 6,
-    "__str__": "CECESP: 02/02/2005 - 31/12/2006",
+    "id": 294,
+    "__str__": "CEESP: 01/01/2025 - 31/12/2026",
     "metadata": {},
-    "comissao": 10,
-    "periodo": 2
+    "comissao": 68,
+    "periodo": 17
   },
   {
-    "id": 2,
-    "__str__": "CFO: 02/02/2005 - 31/12/2006",
-    "metadata": {},
-    "comissao": 6,
-    "periodo": 2
-  },
-  {
-    "id": 8,
-    "__str__": "CDDH: 02/02/2005 - 31/12/2006",
-    "metadata": {},
-    "comissao": 12,
-    "periodo": 2
-  },
-  {
-    "id": 9,
-    "__str__": "COMASP: 02/02/2005 - 31/12/2006",
-    "metadata": {},
-    "comissao": 13,
-    "periodo": 2
-  },
-  {
-    "id": 1,
-    "__str__": "CONSTILEG: 02/02/2005 - 31/12/2006",
-    "metadata": {},
-    "comissao": 5,
-    "periodo": 2
-  },
-  {
-    "id": 17,
-    "__str__": "CPDA: 02/02/2005 - 31/12/2006",
-    "metadata": {},
-    "comissao": 34,
-    "periodo": 2
-  },
-  {
-    "id": 7,
-    "__str__": "CADM: 02/02/2005 - 31/12/2006",
+    "id": 295,
+    "__str__": "CADM: 01/01/2025 - 31/12/2026",
     "metadata": {},
     "comissao": 11,
-    "periodo": 2
+    "periodo": 17
   },
   {
-    "id": 16,
-    "__str__": "CMU: 02/02/2005 - 31/12/2006",
+    "id": 296,
+    "__str__": "CDDH: 01/01/2025 - 31/12/2026",
     "metadata": {},
-    "comissao": 32,
-    "periodo": 2
+    "comissao": 12,
+    "periodo": 17
   },
   {
-    "id": 15,
-    "__str__": "COMDECA: 02/02/2005 - 31/12/2006",
+    "id": 297,
+    "__str__": "COMASP: 01/01/2025 - 31/12/2026",
     "metadata": {},
-    "comissao": 19,
-    "periodo": 2
+    "comissao": 13,
+    "periodo": 17
   },
   {
-    "id": 14,
-    "__str__": "COMLEPAR: 02/02/2005 - 31/12/2006",
+    "id": 298,
+    "__str__": "COMLEPAR: 01/01/2025 - 31/12/2026",
     "metadata": {},
     "comissao": 16,
-    "periodo": 2
+    "periodo": 17
   },
   {
-    "id": 13,
-    "__str__": "COMARC: 02/02/2005 - 31/12/2006",
+    "id": 299,
+    "__str__": "CEHO: 01/01/2025 - 31/12/2026",
+    "metadata": {},
+    "comissao": 17,
+    "periodo": 17
+  },
+  {
+    "id": 300,
+    "__str__": "CCTEC: 01/01/2025 - 31/12/2026",
+    "metadata": {},
+    "comissao": 14,
+    "periodo": 17
+  },
+  {
+    "id": 301,
+    "__str__": "COMARC: 01/01/2025 - 31/12/2026",
     "metadata": {},
     "comissao": 15,
-    "periodo": 2
+    "periodo": 17
+  },
+  {
+    "id": 302,
+    "__str__": "CCULT: 01/01/2025 - 31/12/2026",
+    "metadata": {},
+    "comissao": 69,
+    "periodo": 17
+  },
+  {
+    "id": 303,
+    "__str__": "COMDECAJ: 01/01/2025 - 31/12/2026",
+    "metadata": {},
+    "comissao": 71,
+    "periodo": 17
+  },
+  {
+    "id": 304,
+    "__str__": "CPDA: 01/01/2025 - 31/12/2026",
+    "metadata": {},
+    "comissao": 34,
+    "periodo": 17
+  },
+  {
+    "id": 305,
+    "__str__": "CMA: 01/01/2025 - 31/12/2026",
+    "metadata": {},
+    "comissao": 36,
+    "periodo": 17
+  },
+  {
+    "id": 306,
+    "__str__": "CIAP: 01/01/2025 - 31/12/2026",
+    "metadata": {},
+    "comissao": 37,
+    "periodo": 17
+  },
+  {
+    "id": 307,
+    "__str__": "CMUPV: 01/01/2025 - 31/12/2026",
+    "metadata": {},
+    "comissao": 48,
+    "periodo": 17
+  },
+  {
+    "id": 308,
+    "__str__": "CRIN: 01/01/2025 - 31/12/2026",
+    "metadata": {},
+    "comissao": 70,
+    "periodo": 17
+  },
+  {
+    "id": 309,
+    "__str__": "CPDMR: 01/01/2025 - 31/12/2026",
+    "metadata": {},
+    "comissao": 72,
+    "periodo": 17
+  },
+  {
+    "id": 310,
+    "__str__": "CPPD: 01/01/2025 - 31/12/2026",
+    "metadata": {},
+    "comissao": 66,
+    "periodo": 17
+  },
+  {
+    "id": 311,
+    "__str__": "CEE6X1: 01/01/2025 - 31/12/2026",
+    "metadata": {},
+    "comissao": 131,
+    "periodo": 17
+  },
+  {
+    "id": 312,
+    "__str__": "CEECENTRO: 01/01/2025 - 31/12/2026",
+    "metadata": {},
+    "comissao": 132,
+    "periodo": 17
+  },
+  {
+    "id": 313,
+    "__str__": "CEECOMBDEN: 01/01/2025 - 31/12/2026",
+    "metadata": {},
+    "comissao": 133,
+    "periodo": 17
+  },
+  {
+    "id": 314,
+    "__str__": "CEEPEMOG: 01/01/2025 - 31/12/2026",
+    "metadata": {},
+    "comissao": 134,
+    "periodo": 17
+  },
+  {
+    "id": 315,
+    "__str__": "CEEESCOLAS: 01/01/2025 - 31/12/2026",
+    "metadata": {},
+    "comissao": 135,
+    "periodo": 17
+  },
+  {
+    "id": 316,
+    "__str__": "CEEENCHENT: 01/01/2025 - 31/12/2026",
+    "metadata": {},
+    "comissao": 136,
+    "periodo": 17
+  },
+  {
+    "id": 317,
+    "__str__": "CEEREFTRIB: 01/01/2025 - 31/12/2026",
+    "metadata": {},
+    "comissao": 137,
+    "periodo": 17
+  },
+  {
+    "id": 318,
+    "__str__": "CEECINEMA: 01/01/2025 - 31/12/2026",
+    "metadata": {},
+    "comissao": 138,
+    "periodo": 17
+  },
+  {
+    "id": 319,
+    "__str__": "CEEDIABET: 01/01/2025 - 31/12/2026",
+    "metadata": {},
+    "comissao": 139,
+    "periodo": 17
+  },
+  {
+    "id": 320,
+    "__str__": "CEHOSPMETR: 01/01/2025 - 31/12/2026",
+    "metadata": {},
+    "comissao": 140,
+    "periodo": 17
+  },
+  {
+    "id": 321,
+    "__str__": "CECOMEXT: 01/01/2025 - 31/12/2026",
+    "metadata": {},
+    "comissao": 141,
+    "periodo": 17
+  },
+  {
+    "id": 322,
+    "__str__": "CCTECI: 01/01/2025 - 31/12/2026",
+    "metadata": {},
+    "comissao": 142,
+    "periodo": 17
+  },
+  {
+    "id": 323,
+    "__str__": "CDDHIRC: 01/01/2025 - 31/12/2026",
+    "metadata": {},
+    "comissao": 143,
+    "periodo": 17
+  },
+  {
+    "id": 324,
+    "__str__": "CENEURODIV: 01/01/2025 - 31/12/2026",
+    "metadata": {},
+    "comissao": 144,
+    "periodo": 17
+  },
+  {
+    "id": 325,
+    "__str__": "CESAUDMENT: 01/01/2025 - 31/12/2026",
+    "metadata": {},
+    "comissao": 145,
+    "periodo": 17
+  },
+  {
+    "id": 326,
+    "__str__": "CERESIDUOS: 01/01/2025 - 31/12/2026",
+    "metadata": {},
+    "comissao": 146,
+    "periodo": 17
+  },
+  {
+    "id": 327,
+    "__str__": "CEPOSTOSCB: 01/01/2025 - 31/12/2026",
+    "metadata": {},
+    "comissao": 147,
+    "periodo": 17
+  },
+  {
+    "id": 328,
+    "__str__": "CEENERVEIC: 01/01/2025 - 31/12/2026",
+    "metadata": {},
+    "comissao": 148,
+    "periodo": 17
+  },
+  {
+    "id": 329,
+    "__str__": "CEFAZACOLH: 01/01/2025 - 31/12/2026",
+    "metadata": {},
+    "comissao": 149,
+    "periodo": 17
+  },
+  {
+    "id": 330,
+    "__str__": "SUBSEGHID: 01/01/2025 - 31/12/2026",
+    "metadata": {},
+    "comissao": 150,
+    "periodo": 17
+  },
+  {
+    "id": 331,
+    "__str__": "CELICTRANS: 01/01/2025 - 31/12/2026",
+    "metadata": {},
+    "comissao": 151,
+    "periodo": 17
+  },
+  {
+    "id": 332,
+    "__str__": "CP 394/26: 01/01/2025 - 31/12/2026",
+    "metadata": {},
+    "comissao": 152,
+    "periodo": 17
+  },
+  {
+    "id": 333,
+    "__str__": "CECOMEXTE: 01/01/2025 - 31/12/2026",
+    "metadata": {},
+    "comissao": 153,
+    "periodo": 17
+  },
+  {
+    "id": 334,
+    "__str__": "CEDISTIND: 01/01/2025 - 31/12/2026",
+    "metadata": {},
+    "comissao": 154,
+    "periodo": 17
+  },
+  {
+    "id": 335,
+    "__str__": "CEPME: 01/01/2025 - 31/12/2026",
+    "metadata": {},
+    "comissao": 155,
+    "periodo": 17
   }
 ]

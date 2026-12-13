@@ -2,7 +2,7 @@
   "cidade": "Campinas-SP",
   "camara": "Câmara Municipal de Campinas",
   "gestao_atual": "leg-19",
-  "atualizado_em": "2026-12-13T12:57:50-03:00",
+  "atualizado_em": "2026-12-13T19:53:20-03:00",
   "gestoes": [
     {
       "id": "leg-19",
@@ -10,7 +10,7 @@
       "titulo": "19ª Legislatura (2025–2028)",
       "atual": true,
       "periodo_dados": "2025-02-03 a 2026-12-14",
-      "atualizado_em": "2026-12-13T12:57:50-03:00",
+      "atualizado_em": "2026-12-13T19:53:20-03:00",
       "kpis": {
         "vereadores_ativos": 33,
         "sessoes_total": 270,
@@ -22,9 +22,9 @@
         "total_homenagens": 1742,
         "total_perguntas_cobrancas": 3463,
         "total_outros": 3358,
-        "total_votacoes": 1692,
-        "total_votacoes_divergentes": 169,
-        "divergentes_com_vereador_identificado": 124,
+        "total_votacoes": 1895,
+        "total_votacoes_divergentes": 208,
+        "divergentes_com_vereador_identificado": 154,
         "total_pares_repetidos": 3401,
         "total_pares_repetidos_3plus": 1494
       }

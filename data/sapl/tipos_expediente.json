@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "__str__": "Correspondência Recebida",
+    "metadata": {},
+    "nome": "Correspondência Recebida",
+    "ordenacao": 2
+  },
+  {
+    "id": 2,
+    "__str__": "Matérias desta Reunião",
+    "metadata": {},
+    "nome": "Matérias desta Reunião",
+    "ordenacao": 3
+  },
+  {
+    "id": 3,
+    "__str__": "Matérias Adiadas",
+    "metadata": {},
+    "nome": "Matérias Adiadas",
+    "ordenacao": 1
+  }
+]

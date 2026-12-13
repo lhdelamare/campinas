@@ -1,13 +1,22 @@
 import { useEffect, useMemo, useState } from 'react';
-import { ArrowUpDown, Search } from 'lucide-react';
+import { ArrowUpDown, ExternalLink, Search } from 'lucide-react';
 import { loadVereadores } from '../lib/dataLoader';
 import { normalizeText } from '../lib/format';
 import { saplLinks } from '../lib/saplLinks';
 import type { Vereador } from '../types/dados';
-import { SourceNumber } from '../components/SourceNumber';
 import { VereadorCard } from '../components/VereadorCard';
 
-type SortKey = 'nome_asc' | 'presenca_desc' | 'presenca_asc' | 'projetos_desc' | 'materias_desc' | 'votos_desc';
+type SortKey =
+  | 'nome_asc'
+  | 'gastos_desc'
+  | 'gastos_asc'
+  | 'presenca_desc'
+  | 'presenca_asc'
+  | 'projetos_desc'
+  | 'materias_desc'
+  | 'votos_desc';
+
+type StatusFiltro = 'ativos' | 'inativos' | 'todos';
 
 export function VereadoresPage() {
   const [vereadores, setVereadores] = useState<Vereador[]>([]);
@@ -15,7 +24,7 @@ export function VereadoresPage() {
   const [busca, setBusca] = useState('');
   const [partido, setPartido] = useState('todos');
   const [sortBy, setSortBy] = useState<SortKey>('nome_asc');
-  const [mostrarInativos, setMostrarInativos] = useState(false);
+  const [statusFiltro, setStatusFiltro] = useState<StatusFiltro>('ativos');
 
   useEffect(() => {
     loadVereadores()
@@ -23,19 +32,31 @@ export function VereadoresPage() {
       .finally(() => setLoading(false));
   }, []);
 
+  const contagensStatus = useMemo(() => {
+    let ativos = 0;
+    let inativos = 0;
+    for (const v of vereadores) {
+      if (v.ativo) ativos += 1;
+      else inativos += 1;
+    }
+    return { ativos, inativos, todos: vereadores.length };
+  }, [vereadores]);
+
   const partidos = useMemo(() => {
     const map = new Map<string, number>();
     for (const v of vereadores) {
-      if (!mostrarInativos && !v.ativo) continue;
+      if (statusFiltro === 'ativos' && !v.ativo) continue;
+      if (statusFiltro === 'inativos' && v.ativo) continue;
       map.set(v.partido, (map.get(v.partido) ?? 0) + 1);
     }
     return [...map.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
-  }, [vereadores, mostrarInativos]);
+  }, [vereadores, statusFiltro]);
 
   const lista = useMemo(() => {
     const q = normalizeText(busca);
     const filtered = vereadores.filter((v) => {
-      if (!mostrarInativos && !v.ativo) return false;
+      if (statusFiltro === 'ativos' && !v.ativo) return false;
+      if (statusFiltro === 'inativos' && v.ativo) return false;
       if (partido !== 'todos' && v.partido !== partido) return false;
       if (
         q &&
@@ -50,6 +71,10 @@ export function VereadoresPage() {
 
     return [...filtered].sort((a, b) => {
       switch (sortBy) {
+        case 'gastos_desc':
+          return (b.gastos?.total_geral ?? 0) - (a.gastos?.total_geral ?? 0);
+        case 'gastos_asc':
+          return (a.gastos?.total_geral ?? 0) - (b.gastos?.total_geral ?? 0);
         case 'presenca_desc':
           return (
             b.presenca.taxa_ordem_dia_pct - a.presenca.taxa_ordem_dia_pct ||
@@ -71,7 +96,7 @@ export function VereadoresPage() {
           return a.nome.localeCompare(b.nome);
       }
     });
-  }, [vereadores, busca, partido, sortBy, mostrarInativos]);
+  }, [vereadores, busca, partido, sortBy, statusFiltro]);
 
   if (loading) {
     return (
@@ -96,19 +121,23 @@ export function VereadoresPage() {
             Vereadores de Campinas
           </h1>
           <p className="font-body text-body-lg text-slate-600 max-w-2xl">
-            Veja os números oficiais de cada parlamentar. Toque em qualquer número para conferir diretamente no site da
-            Câmara (SAPL).
+            Veja os números oficiais de cada parlamentar. Toque em qualquer vereador ou indicador para explorar todos os
+            detalhes aqui no site.
           </p>
         </div>
 
-        <SourceNumber
-          href={saplLinks.parlamentares}
-          title="Abrir lista oficial de vereadores no SAPL"
-          className="font-mono text-mono-sm text-slate-500 shrink-0"
-          iconClassName="w-3.5 h-3.5"
-        >
-          {lista.length} vereadores exibidos
-        </SourceNumber>
+        <div className="flex flex-wrap items-center gap-3 shrink-0">
+          <span className="font-mono text-mono-sm text-slate-500">{lista.length} vereadores exibidos</span>
+          <a
+            href={saplLinks.parlamentares}
+            target="_blank"
+            rel="noreferrer"
+            className="inline-flex items-center gap-1 px-3 py-1.5 rounded-full border border-slate-200 bg-white hover:border-slate-400 font-label text-label-sm text-slate-600 transition-colors"
+          >
+            <ExternalLink className="w-3.5 h-3.5" />
+            <span>Fonte oficial (SAPL)</span>
+          </a>
+        </div>
       </div>
 
       {/* Controls */}
@@ -126,15 +155,36 @@ export function VereadoresPage() {
           </div>
 
           <div className="flex flex-wrap items-center gap-3">
-            <label className="inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-slate-50 border border-slate-200/80 font-body text-body-sm text-slate-700 cursor-pointer min-h-[40px]">
-              <input
-                type="checkbox"
-                checked={mostrarInativos}
-                onChange={(e) => setMostrarInativos(e.target.checked)}
-                className="rounded border-slate-300 text-slate-900 focus:ring-slate-900"
-              />
-              Mostrar afastados/licenciados
-            </label>
+            <div
+              role="group"
+              aria-label="Filtrar por situação do mandato"
+              className="inline-flex items-center p-1 rounded-full bg-slate-100 border border-slate-200/80"
+            >
+              {(
+                [
+                  ['ativos', `Em exercício (${contagensStatus.ativos})`],
+                  ['inativos', `Afastados / licenciados (${contagensStatus.inativos})`],
+                  ['todos', `Todos (${contagensStatus.todos})`],
+                ] as [StatusFiltro, string][]
+              ).map(([key, label]) => (
+                <button
+                  key={key}
+                  type="button"
+                  onClick={() => {
+                    setStatusFiltro(key);
+                    setPartido('todos');
+                  }}
+                  aria-pressed={statusFiltro === key}
+                  className={`px-3.5 py-1.5 rounded-full font-label text-label-sm transition-colors ${
+                    statusFiltro === key
+                      ? 'bg-slate-900 text-white shadow-xs'
+                      : 'text-slate-600 hover:text-slate-950'
+                  }`}
+                >
+                  {label}
+                </button>
+              ))}
+            </div>
 
             <div className="inline-flex items-center gap-2 bg-white border border-slate-200 rounded-full px-4 py-2 min-h-[40px] shadow-xs">
               <ArrowUpDown className="w-3.5 h-3.5 text-slate-400" />
@@ -145,6 +195,8 @@ export function VereadoresPage() {
                 className="bg-transparent border-0 font-label text-label-sm text-slate-800 focus:outline-none pr-1"
               >
                 <option value="nome_asc">Ordem alfabética (A–Z)</option>
+                <option value="gastos_desc">Gastos: maior para menor</option>
+                <option value="gastos_asc">Gastos: menor para maior</option>
                 <option value="presenca_desc">Presença: maior para menor</option>
                 <option value="presenca_asc">Presença: menor para maior</option>
                 <option value="projetos_desc">Mais propostas de lei</option>
@@ -199,6 +251,7 @@ export function VereadoresPage() {
             onClick={() => {
               setBusca('');
               setPartido('todos');
+              setStatusFiltro('todos');
             }}
             className="px-5 py-2.5 rounded-full bg-slate-900 text-white font-label text-label-sm hover:bg-slate-800 transition-colors"
           >

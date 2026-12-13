@@ -8,6 +8,25 @@ export function formatPercent(n: number): string {
   return `${n.toFixed(1).replace('.', ',')}%`;
 }
 
+export function formatCurrency(n: number): string {
+  return new Intl.NumberFormat('pt-BR', {
+    style: 'currency',
+    currency: 'BRL',
+    minimumFractionDigits: 2,
+    maximumFractionDigits: 2,
+  }).format(n || 0);
+}
+
+export function formatCurrencyCompact(n: number): string {
+  if (Math.abs(n) >= 1_000_000) {
+    return `R$ ${(n / 1_000_000).toFixed(2).replace('.', ',')} mi`;
+  }
+  if (Math.abs(n) >= 1_000) {
+    return `R$ ${(n / 1_000).toFixed(1).replace('.', ',')} mil`;
+  }
+  return formatCurrency(n);
+}
+
 export function formatDate(iso: string | null | undefined): string {
   if (!iso) return '—';
   const match = iso.match(/^(\d{4})-(\d{2})-(\d{2})/);
@@ -141,4 +160,30 @@ export function resultadoVotacaoVariant(
   if (natureza === 'A') return 'success';
   if (natureza === 'R') return 'error';
   return 'neutral';
+}
+
+export function resolveSessaoStatus(s: {
+  status?: string;
+  iniciada?: boolean | null;
+  finalizada?: boolean | null;
+  data?: string | null;
+  presentes_sessao: number[];
+  presentes_ordem_dia: number[];
+  ata_pdf: string | null;
+}): 'agendada' | 'em_andamento' | 'nao_iniciada' | 'realizada' {
+  const temPresenca = s.presentes_sessao.length > 0 || s.presentes_ordem_dia.length > 0;
+  if (s.iniciada === false && s.finalizada === false && !temPresenca && !s.ata_pdf) {
+    const today = new Date();
+    const y = today.getFullYear();
+    const m = String(today.getMonth() + 1).padStart(2, '0');
+    const d = String(today.getDate()).padStart(2, '0');
+    const todayIso = `${y}-${m}-${d}`;
+    if (s.data && s.data >= todayIso) return 'agendada';
+    return 'nao_iniciada';
+  }
+  if (s.iniciada === true && s.finalizada === false) return 'em_andamento';
+  if (s.status === 'agendada' || s.status === 'em_andamento' || s.status === 'nao_iniciada' || s.status === 'realizada') {
+    return s.status;
+  }
+  return 'realizada';
 }

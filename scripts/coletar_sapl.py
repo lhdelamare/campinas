@@ -5,7 +5,7 @@ Fonte: https://sapl.campinas.sp.leg.br/api/
 
 Modos:
   --mode=full         Coleta todas as tabelas de referência e todos os dados da 19ª Legislatura (2025-2026).
-  --mode=incremental  Atualiza tabelas de referência, sessões, presenças recentes, votações e matérias de 2026 (mais rápido).
+  --mode=incremental  Atualiza tabelas de referência, sessões, presenças, pautas, votações e matérias de 2026 (mais rápido).
 """
 
 import argparse
@@ -72,9 +72,23 @@ def fetch_json(url: str, retries: int = 5):
     raise RuntimeError(f"Falha ao baixar {url}: {last_err}")
 
 
-def fetch_paginated(endpoint: str, extra_params: str = "", page_size: int = 100, max_workers: int = 4):
-    sep = "&" if extra_params else ""
-    first_url = f"{BASE_URL}{endpoint}?{extra_params}{sep}page_size={page_size}&page=1"
+def fetch_paginated(
+    endpoint: str,
+    extra_params: str = "",
+    page_size: int = 100,
+    max_workers: int = 4,
+    order_by_id: bool = True,
+):
+    """
+    Baixa todas as páginas de um endpoint paginado do SAPL.
+    Usa `o=id` por padrão para garantir ordenação determinística no PostgreSQL/DRF
+    (evitando registros duplicados ou pulados entre páginas).
+    """
+    params = extra_params.strip("&")
+    if order_by_id and "o=" not in params:
+        params = f"{params}&o=id" if params else "o=id"
+    sep = "&" if params else ""
+    first_url = f"{BASE_URL}{endpoint}?{params}{sep}page_size={page_size}&page=1"
     first = fetch_json(first_url)
     if isinstance(first, list):
         return first
@@ -86,7 +100,7 @@ def fetch_paginated(endpoint: str, extra_params: str = "", page_size: int = 100,
     page_results = {1: results}
 
     def _get_page(p):
-        u = f"{BASE_URL}{endpoint}?{extra_params}{sep}page_size={page_size}&page={p}"
+        u = f"{BASE_URL}{endpoint}?{params}{sep}page_size={page_size}&page={p}"
         data = fetch_json(u)
         return p, data.get("results", [])
 
@@ -104,6 +118,17 @@ def fetch_paginated(endpoint: str, extra_params: str = "", page_size: int = 100,
     all_rows = []
     for p in range(1, total_pages + 1):
         all_rows.extend(page_results[p])
+
+    # Deduplica por id se presente
+    if all_rows and isinstance(all_rows[0], dict) and "id" in all_rows[0]:
+        seen = set()
+        deduped = []
+        for r in all_rows:
+            rid = r.get("id")
+            if rid not in seen:
+                seen.add(rid)
+                deduped.append(r)
+        return deduped
     return all_rows
 
 
@@ -162,7 +187,6 @@ def fetch_recent_matching(
 
             page = end_page + 1
 
-    # Deduplica preservando ordem por id decrescente
     dedup = {r["id"]: r for r in matched}
     return sorted(dedup.values(), key=lambda r: r["id"], reverse=True)
 
@@ -213,6 +237,7 @@ def main():
         ("tipos_autor.json", "base/tipoautor/", ""),
         ("tipos_materia.json", "materia/tipomaterialegislativa/", ""),
         ("tipos_sessao.json", "sessao/tiposessaoplenaria/", ""),
+        ("tipos_expediente.json", "sessao/tipoexpediente/", ""),
         ("tipos_resultado_votacao.json", "sessao/tiporesultadovotacao/", ""),
         ("tipos_justificativa.json", "sessao/tipojustificativa/", ""),
         ("comissoes.json", "comissoes/comissao/", ""),
@@ -223,14 +248,47 @@ def main():
         data = fetch_paginated(ep, params)
         save_json(fname, data)
 
-    print("\n[Etapa 2/5] Sessões plenárias e justificativas de ausência...", flush=True)
-    sessoes = fetch_paginated("sessao/sessaoplenaria/")
+    print("\n[Etapa 2/5] Sessões plenárias, detalhes de solenes e justificativas...", flush=True)
+    sessoes = fetch_paginated("sessao/sessaoplenaria/", order_by_id=False)
     save_json("sessoes_plenarias.json", sessoes)
 
     justificativas = fetch_paginated("sessao/justificativaausencia/")
     save_json("justificativas_ausencia.json", justificativas)
 
     sessoes_leg19 = [s for s in sessoes if is_sessao_leg_atual(s)]
+    all_leg19_sids = {s["id"] for s in sessoes_leg19}
+    min_leg19_sid = min(all_leg19_sids) if all_leg19_sids else 0
+
+    # Detalhes completos das sessões da 19ª Legislatura (iniciada, finalizada, hora_fim, tema_solene, vídeo/áudio)
+    existing_detalhes = {d["id"]: d for d in load_existing("sessoes_leg19_detalhes.json")}
+    # Aproveita cache antigo de solenes se existir
+    if not existing_detalhes and (OUT_DIR / "sessoes_solenes_detalhes.json").exists():
+        existing_detalhes = {d["id"]: d for d in load_existing("sessoes_solenes_detalhes.json")}
+
+    all_leg19_sorted = sorted(all_leg19_sids)
+    if args.mode == "full":
+        detalhes_to_fetch = all_leg19_sorted
+    else:
+        detalhes_to_fetch = [
+            sid
+            for sid in all_leg19_sorted
+            if sid not in existing_detalhes
+            or not existing_detalhes[sid].get("finalizada")
+            or (existing_detalhes[sid].get("data_inicio") or "") >= "2026-01-01"
+        ]
+    if detalhes_to_fetch:
+        def _fetch_sess_detail(sid):
+            try:
+                return fetch_json(f"{BASE_URL}sessao/sessaoplenaria/{sid}/")
+            except Exception:
+                return None
+
+        with ThreadPoolExecutor(max_workers=4) as ex:
+            for item in ex.map(_fetch_sess_detail, detalhes_to_fetch):
+                if item and item.get("id"):
+                    existing_detalhes[item["id"]] = item
+    save_json("sessoes_leg19_detalhes.json", sorted(existing_detalhes.values(), key=lambda x: x["id"], reverse=True))
+
     if args.mode == "incremental" and (OUT_DIR / "presencas_sessao_leg19.json").exists():
         sids_to_fetch = sorted(
             s["id"] for s in sessoes_leg19 if (s.get("data_inicio") or "") >= "2026-01-01"
@@ -272,16 +330,38 @@ def main():
     pres_od.sort(key=lambda r: (r.get("sessao_plenaria", 0), r.get("parlamentar", 0)))
     save_json("presencas_ordem_dia_leg19.json", pres_od)
 
-    print("\n[Etapa 4/5] Ordem do Dia, Registros de Votação e Votos Nominais...", flush=True)
+    print("\n[Etapa 4/5] Pautas (Ordem do Dia e Expediente), Votações e Votos Nominais...", flush=True)
     if args.mode == "incremental" and (OUT_DIR / "ordem_dia_2025_2026.json").exists():
         od_old = [r for r in load_existing("ordem_dia_2025_2026.json") if (r.get("data_ordem") or "") < "2026-01-01"]
         od_2026 = fetch_paginated("sessao/ordemdia/", "data_ordem__year=2026")
-        ordem_dia_all = od_old + od_2026
+        od_dedup = {r["id"]: r for r in (od_old + od_2026)}
+        ordem_dia_all = sorted(od_dedup.values(), key=lambda r: r["id"])
     else:
         od_2025 = fetch_paginated("sessao/ordemdia/", "data_ordem__year=2025")
         od_2026 = fetch_paginated("sessao/ordemdia/", "data_ordem__year=2026")
-        ordem_dia_all = od_2025 + od_2026
+        od_dedup = {r["id"]: r for r in (od_2025 + od_2026)}
+        ordem_dia_all = sorted(od_dedup.values(), key=lambda r: r["id"])
     save_json("ordem_dia_2025_2026.json", ordem_dia_all)
+
+    if args.mode == "incremental" and (OUT_DIR / "expediente_materias_2025_2026.json").exists():
+        em_old = [r for r in load_existing("expediente_materias_2025_2026.json") if (r.get("data_ordem") or "") < "2026-01-01"]
+        em_2026 = fetch_paginated("sessao/expedientemateria/", "data_ordem__year=2026")
+        em_dedup = {r["id"]: r for r in (em_old + em_2026)}
+        exp_mat_all = sorted(em_dedup.values(), key=lambda r: r["id"])
+    else:
+        em_2025 = fetch_paginated("sessao/expedientemateria/", "data_ordem__year=2025")
+        em_2026 = fetch_paginated("sessao/expedientemateria/", "data_ordem__year=2026")
+        em_dedup = {r["id"]: r for r in (em_2025 + em_2026)}
+        exp_mat_all = sorted(em_dedup.values(), key=lambda r: r["id"])
+    save_json("expediente_materias_2025_2026.json", exp_mat_all)
+
+    exp_sess = fetch_recent_matching(
+        "sessao/expedientesessao/",
+        "sessao_plenaria",
+        all_leg19_sids,
+        min_leg19_sid,
+    )
+    save_json("expedientes_sessao_leg19.json", exp_sess)
 
     od_ids = {o["id"] for o in ordem_dia_all if o.get("id")}
     min_od_id = min(od_ids) if od_ids else 0
@@ -339,13 +419,17 @@ def main():
     mat_2026 = fetch_paginated("materia/materialegislativa/", "ano=2026")
     save_json("materias_2026.json", mat_2026)
 
-    # Busca metadados de matérias de anos anteriores que foram votadas em 2025-2026
+    # Busca metadados de matérias de anos anteriores presentes na pauta ou votadas em 2025-2026
     known_mat_ids = {m["id"] for m in mat_2025} | {m["id"] for m in mat_2026}
     existing_extras = {m["id"]: m for m in load_existing("materias_votadas_extras.json")}
-    voted_mat_ids = {r.get("materia") for r in reg_vot_all if r.get("materia")}
-    missing_mat_ids = sorted(mid for mid in voted_mat_ids if mid not in known_mat_ids and mid not in existing_extras)
+    ref_mat_ids = (
+        {r.get("materia") for r in reg_vot_all if r.get("materia")}
+        | {o.get("materia") for o in ordem_dia_all if o.get("materia")}
+        | {e.get("materia") for e in exp_mat_all if e.get("materia")}
+    )
+    missing_mat_ids = sorted(mid for mid in ref_mat_ids if mid not in known_mat_ids and mid not in existing_extras)
     if missing_mat_ids:
-        print(f"Buscando {len(missing_mat_ids)} matérias de anos anteriores votadas em 2025-2026...", flush=True)
+        print(f"Buscando {len(missing_mat_ids)} matérias de anos anteriores da pauta/votações 2025-2026...", flush=True)
 
         def _fetch_mat(mid):
             try:

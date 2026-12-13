@@ -128,6 +128,188 @@ export interface PedidoRepetidoGrupo {
   pedidos: PedidoRepetidoOcorrencia[];
 }
 
+export interface GastoTotais {
+  total_geral: number;
+  total_gabinete: number;
+  funcionarios: number;
+  subsidio_bruto: number;
+  subsidio_liquido: number;
+  combustivel: number;
+  combustivel_litros: number;
+  material: number;
+  honrarias: number;
+  viagens: number;
+  reprografia_qtd: number;
+  correspondencia_qtd: number;
+}
+
+export interface GastoReferenciaCargo {
+  cargo: string;
+  referencia: number;
+  vagas_existentes: number;
+  data_referencia: string;
+}
+
+export interface GastoRankingItem {
+  id: number;
+  nome: string;
+  partido: string;
+  foto: string | null;
+  ativo: boolean;
+  slug_transparencia?: string | null;
+  totais: GastoTotais;
+  por_ano: Record<string, GastoTotais>;
+  ultimo_salario_bruto: number;
+  ultimo_salario_liquido: number;
+  vagas_atual: number;
+  meses_com_dados: number;
+  posicao_geral: number;
+  posicao_ativos: number | null;
+}
+
+export interface ComissionadoItem {
+  nome: string;
+  cargo: string;
+  bruto: number;
+  eventuais: number;
+  auxilios: number;
+  descontos: number;
+  liquido: number;
+  data_admissao: string | null;
+}
+
+export interface GastosData {
+  periodo: string;
+  atualizado_em: string;
+  fonte_oficial: string;
+  totais_gerais: GastoTotais;
+  totais_por_ano: Record<string, GastoTotais>;
+  referencia_cargos: GastoReferenciaCargo[];
+  ranking: GastoRankingItem[];
+  comissionados_ultimo_mes: {
+    ano: number;
+    mes: number;
+    total_servidores: number;
+    total_bruto: number;
+    total_liquido: number;
+    registros: ComissionadoItem[];
+  } | null;
+}
+
+export interface VereadorGastoDetalhe {
+  id: number;
+  slug_transparencia?: string | null;
+  url_transparencia: string;
+  totais: GastoTotais;
+  por_ano: Record<string, GastoTotais>;
+  ultimo_salario_bruto: number;
+  ultimo_salario_liquido: number;
+  vagas_atual: number;
+  posicao_geral: number;
+  posicao_ativos: number | null;
+  mensal: {
+    ym: string;
+    ano: number;
+    mes: number;
+    funcionarios: number;
+    subsidio_bruto: number;
+    subsidio_liquido: number;
+    combustivel: number;
+    material: number;
+    honrarias: number;
+    viagens: number;
+    reprografia_qtd: number;
+    correspondencia_qtd: number;
+    vagas: number;
+    total_gabinete: number;
+    total_geral: number;
+  }[];
+  cargos_resumo: {
+    cargo: string;
+    total: number;
+    total_2025: number;
+    total_2026: number;
+    meses: number;
+    vagas_ultimo: number;
+    referencia_oficial?: number | null;
+  }[];
+  cargos_mensal: {
+    ym: string;
+    ano: number;
+    mes: number;
+    cargo: string;
+    vagas: number;
+    total: number;
+  }[];
+  salarios: {
+    ano: number;
+    mes: number;
+    bruto: number;
+    eventuais: number;
+    auxilios: number;
+    ferias: number;
+    antecipacao_13: number;
+    descontos_legais: number;
+    liquido: number;
+    recebida: number;
+  }[];
+  combustivel_itens: {
+    data: string | null;
+    ano: number;
+    mes: number;
+    litros: number;
+    preco_litro: number;
+    custo_total: number;
+    tipo: string;
+  }[];
+  material_itens: {
+    data: string | null;
+    ano: number;
+    mes: number;
+    descricao: string;
+    quantidade: number;
+    unidade: string;
+    custo_total: number;
+  }[];
+  reprografia_mensal: { ano: number; mes: number; tipo: string; quantidade: number }[];
+  correspondencia_mensal: { ano: number; mes: number; tipo: string; quantidade: number }[];
+  honrarias_itens: { data: string | null; ano: number; mes: number; nome: string; quantidade: number; valor_total: number }[];
+  viagens_itens: {
+    data_inicio: string | null;
+    data_fim: string | null;
+    ano: number;
+    mes: number;
+    evento: string;
+    local: string;
+    valor_hospedagem: number;
+    valor_passagens: number;
+    valor_total: number;
+  }[];
+}
+
+export interface GastosResumoHome {
+  fonte_oficial: string;
+  totais_gerais: GastoTotais;
+  totais_por_ano: Record<string, GastoTotais>;
+  top_gastadores: {
+    id: number;
+    nome: string;
+    partido: string;
+    foto: string | null;
+    total_geral: number;
+    total_gabinete: number;
+    funcionarios: number;
+    combustivel: number;
+    material: number;
+  }[];
+  menor_gasto_ativo: {
+    id: number;
+    nome: string;
+    partido: string;
+    total_geral: number;
+  } | null;
+}
+
 export interface ResumoData {
   gestao: {
     id: string;
@@ -145,6 +327,7 @@ export interface ResumoData {
   top_propositores: TopPropositor[];
   votacoes_destaque: Votacao[];
   partidos_ativos: [string, number][];
+  gastos_resumo?: GastosResumoHome | null;
 }
 
 export interface ComissaoParticipacao {
@@ -213,6 +396,16 @@ export interface Vereador {
     votos_contrarios_declarados: number;
     abstencoes_declaradas: number;
   };
+  gastos?: {
+    total_geral: number;
+    total_gabinete: number;
+    funcionarios: number;
+    subsidio_bruto: number;
+    combustivel: number;
+    material: number;
+    posicao_ativos: number | null;
+    vagas_atual: number;
+  };
 }
 
 export interface JustificativaItem {
@@ -223,18 +416,57 @@ export interface JustificativaItem {
   observacao: string;
 }
 
+export interface PautaItem {
+  id: number;
+  numero_ordem: number;
+  sub_numero_ordem?: number;
+  materia_id: number;
+  titulo: string;
+  sigla: string;
+  ementa: string;
+  autores_nomes: string[];
+  autores_parl_ids: number[];
+  turno?: number | null;
+  tipo_votacao?: string;
+  observacao: string;
+  votado: boolean;
+  resultado?: string | null;
+  pdf: string | null;
+  url_sapl: string;
+}
+
+export interface ExpedienteTexto {
+  tipo: string;
+  conteudo: string;
+}
+
+export type SessaoStatus = 'agendada' | 'em_andamento' | 'nao_iniciada' | 'realizada';
+
 export interface Sessao {
   id: number;
   numero: number;
   tipo: string;
   titulo: string;
   data: string | null;
+  data_fim?: string | null;
   hora_inicio: string;
+  hora_fim?: string;
+  iniciada?: boolean | null;
+  finalizada?: boolean | null;
+  publicar_pauta?: boolean;
+  status?: SessaoStatus;
+  tema_solene?: string | null;
   presentes_sessao: number[];
   presentes_ordem_dia: number[];
   justificativas: JustificativaItem[];
+  pauta_ordem_dia?: PautaItem[];
+  pauta_expediente?: PautaItem[];
+  expediente_textos?: ExpedienteTexto[];
   ata_pdf: string | null;
   pauta_pdf: string | null;
+  anexo_pdf?: string | null;
+  url_video?: string | null;
+  url_audio?: string | null;
   url_sapl: string;
 }
 

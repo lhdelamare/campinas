@@ -1,0 +1,577 @@
+[
+  {
+    "id": 901,
+    "vereador": {
+      "id": 97,
+      "nome": "Eduardo Magoga",
+      "ativo": false,
+      "slug": "eduardo-magoga",
+      "idSAPL": 324,
+      "idAutoriaSAPL": 384
+    },
+    "honraria": {
+      "id": 1,
+      "quantidade": 131,
+      "atualizado_em": "2024-10-30T12:53:45.673505-03:00",
+      "nome": "Título de Cidadão Campineiro",
+      "descricao": "<p><span style=\"background-color:rgb(255,255,255);color:rgb(51,51,51);\">Art. 198 Os títulos de Cidadão Campineiro e Cidadão Emérito serão concedidos, através de decretos-legislativos às pessoas que radicadas ou não no Município tenham reconhecidamente prestado relevantes serviços a Campinas.</span><br><br><span style=\"background-color:rgb(255,255,255);color:rgb(51,51,51);\">Parágrafo Único - O título de Cidadão Campineiro será outorgado a pessoas naturais de outras cidades e o de Cidadão Emérito aos nascidos em Campinas.</span></p>",
+      "slug": "titulo-de-cidadao-campineiro"
+    },
+    "atualizado_em": "2025-06-03T11:20:15.465284-03:00",
+    "data": "2025-05-06",
+    "quantidade": 1,
+    "valor_total": "36.05",
+    "mes": 5,
+    "ano": 2025
+  },
+  {
+    "id": 905,
+    "vereador": {
+      "id": 204,
+      "nome": "Major Jaime",
+      "ativo": false,
+      "slug": "major-jaime",
+      "idSAPL": 334,
+      "idAutoriaSAPL": 392
+    },
+    "honraria": {
+      "id": 2,
+      "quantidade": 50,
+      "atualizado_em": "2024-10-30T12:57:51.779682-03:00",
+      "nome": "Diploma de Mérito Gastronômico",
+      "descricao": "<p>Art. 37. O Diploma de Mérito Gastronômico será concedido a pessoas e entidades que tenham se destacado por suas contribuições para o desenvolvimento da gastronomia e afins no âmbito do município de Campinas.</p>",
+      "slug": "diploma-de-merito-gastronomico"
+    },
+    "atualizado_em": "2025-06-03T11:31:22.081502-03:00",
+    "data": "2025-05-09",
+    "quantidade": 1,
+    "valor_total": "31.19",
+    "mes": 5,
+    "ano": 2025
+  },
+  {
+    "id": 930,
+    "vereador": {
+      "id": 73,
+      "nome": "Cidão Santos",
+      "ativo": false,
+      "slug": "cidao-santos",
+      "idSAPL": 262,
+      "idAutoriaSAPL": 304
+    },
+    "honraria": {
+      "id": 11,
+      "quantidade": 65,
+      "atualizado_em": "2024-10-30T12:57:31.368070-03:00",
+      "nome": "Diploma de Mérito Esportivo “Sérgio José Salvucci”",
+      "descricao": "<p>Art. 18. O Diploma de Mérito Esportivo \"Sérgio José Salvucci\" será concedido a entidades, atletas, técnicos e dirigentes que tenham se destacado por seus feitos no esporte.&nbsp;</p>",
+      "slug": "diploma-de-merito-esportivo-sergio-jose-salvucci"
+    },
+    "atualizado_em": "2025-07-01T12:53:16.707019-03:00",
+    "data": "2025-06-26",
+    "quantidade": 1,
+    "valor_total": "31.19",
+    "mes": 6,
+    "ano": 2025
+  },
+  {
+    "id": 934,
+    "vereador": {
+      "id": 107,
+      "nome": "Fernando Mendes",
+      "ativo": false,
+      "slug": "fernando-mendes",
+      "idSAPL": 312,
+      "idAutoriaSAPL": 371
+    },
+    "honraria": {
+      "id": 50,
+      "quantidade": 37,
+      "atualizado_em": "2024-10-08T12:49:18.779355-03:00",
+      "nome": "Medalha Arautos da Paz",
+      "descricao": "<p>A Medalha Arautos da Paz será concedida a pessoas e entidades, religiosas ou não, que<br>tenham se destacado servindo ao próximo na defesa da vida e da paz no município de Campinas<br>ou fora dele.</p>",
+      "slug": "medalha-arautos-da-paz"
+    },
+    "atualizado_em": "2025-07-01T13:01:29.320961-03:00",
+    "data": "2025-06-28",
+    "quantidade": 1,
+    "valor_total": "204.80",
+    "mes": 6,
+    "ano": 2025
+  },
+  {
+    "id": 973,
+    "vereador": {
+      "id": 97,
+      "nome": "Eduardo Magoga",
+      "ativo": false,
+      "slug": "eduardo-magoga",
+      "idSAPL": 324,
+      "idAutoriaSAPL": 384
+    },
+    "honraria": {
+      "id": 10,
+      "quantidade": 105,
+      "atualizado_em": "2024-10-30T12:49:24.911042-03:00",
+      "nome": "Medalha Exemplo Digno “General Nelson Santini Júnior”",
+      "descricao": "<p>Art. 5º A Medalha Exemplo Digno “General Nelson Santini Júnior” será concedida a policiais militares, a policiais civis, a componentes da Guarda Municipal, a policiais federais e a membros das Forças Armadas que se destacarem por atos de dedicação à comunidade no exercício de suas funções.</p>",
+      "slug": "medalha-exemplo-digno-general-nelson-santini-junior"
+    },
+    "atualizado_em": "2025-09-02T15:37:19.182890-03:00",
+    "data": "2025-08-05",
+    "quantidade": 2,
+    "valor_total": "320.48",
+    "mes": 8,
+    "ano": 2025
+  },
+  {
+    "id": 980,
+    "vereador": {
+      "id": 98,
+      "nome": "Edvaldo Cabelo",
+      "ativo": false,
+      "slug": "edvaldo-cabelo",
+      "idSAPL": 325,
+      "idAutoriaSAPL": 385
+    },
+    "honraria": {
+      "id": 10,
+      "quantidade": 105,
+      "atualizado_em": "2024-10-30T12:49:24.911042-03:00",
+      "nome": "Medalha Exemplo Digno “General Nelson Santini Júnior”",
+      "descricao": "<p>Art. 5º A Medalha Exemplo Digno “General Nelson Santini Júnior” será concedida a policiais militares, a policiais civis, a componentes da Guarda Municipal, a policiais federais e a membros das Forças Armadas que se destacarem por atos de dedicação à comunidade no exercício de suas funções.</p>",
+      "slug": "medalha-exemplo-digno-general-nelson-santini-junior"
+    },
+    "atualizado_em": "2025-09-02T15:41:19.768383-03:00",
+    "data": "2025-08-05",
+    "quantidade": 1,
+    "valor_total": "160.24",
+    "mes": 8,
+    "ano": 2025
+  },
+  {
+    "id": 981,
+    "vereador": {
+      "id": 107,
+      "nome": "Fernando Mendes",
+      "ativo": false,
+      "slug": "fernando-mendes",
+      "idSAPL": 312,
+      "idAutoriaSAPL": 371
+    },
+    "honraria": {
+      "id": 10,
+      "quantidade": 105,
+      "atualizado_em": "2024-10-30T12:49:24.911042-03:00",
+      "nome": "Medalha Exemplo Digno “General Nelson Santini Júnior”",
+      "descricao": "<p>Art. 5º A Medalha Exemplo Digno “General Nelson Santini Júnior” será concedida a policiais militares, a policiais civis, a componentes da Guarda Municipal, a policiais federais e a membros das Forças Armadas que se destacarem por atos de dedicação à comunidade no exercício de suas funções.</p>",
+      "slug": "medalha-exemplo-digno-general-nelson-santini-junior"
+    },
+    "atualizado_em": "2025-09-02T15:41:52.865404-03:00",
+    "data": "2025-08-05",
+    "quantidade": 3,
+    "valor_total": "480.72",
+    "mes": 8,
+    "ano": 2025
+  },
+  {
+    "id": 982,
+    "vereador": {
+      "id": 148,
+      "nome": "Jorge Schneider",
+      "ativo": false,
+      "slug": "jorge-schneider",
+      "idSAPL": 265,
+      "idAutoriaSAPL": 307
+    },
+    "honraria": {
+      "id": 10,
+      "quantidade": 105,
+      "atualizado_em": "2024-10-30T12:49:24.911042-03:00",
+      "nome": "Medalha Exemplo Digno “General Nelson Santini Júnior”",
+      "descricao": "<p>Art. 5º A Medalha Exemplo Digno “General Nelson Santini Júnior” será concedida a policiais militares, a policiais civis, a componentes da Guarda Municipal, a policiais federais e a membros das Forças Armadas que se destacarem por atos de dedicação à comunidade no exercício de suas funções.</p>",
+      "slug": "medalha-exemplo-digno-general-nelson-santini-junior"
+    },
+    "atualizado_em": "2025-09-02T15:42:46.969105-03:00",
+    "data": "2025-08-05",
+    "quantidade": 3,
+    "valor_total": "480.72",
+    "mes": 8,
+    "ano": 2025
+  },
+  {
+    "id": 983,
+    "vereador": {
+      "id": 137,
+      "nome": "Jair da Farmácia",
+      "ativo": false,
+      "slug": "jair-da-farmacia",
+      "idSAPL": 333,
+      "idAutoriaSAPL": 400
+    },
+    "honraria": {
+      "id": 10,
+      "quantidade": 105,
+      "atualizado_em": "2024-10-30T12:49:24.911042-03:00",
+      "nome": "Medalha Exemplo Digno “General Nelson Santini Júnior”",
+      "descricao": "<p>Art. 5º A Medalha Exemplo Digno “General Nelson Santini Júnior” será concedida a policiais militares, a policiais civis, a componentes da Guarda Municipal, a policiais federais e a membros das Forças Armadas que se destacarem por atos de dedicação à comunidade no exercício de suas funções.</p>",
+      "slug": "medalha-exemplo-digno-general-nelson-santini-junior"
+    },
+    "atualizado_em": "2025-09-02T15:43:33.578481-03:00",
+    "data": "2025-08-05",
+    "quantidade": 3,
+    "valor_total": "480.72",
+    "mes": 8,
+    "ano": 2025
+  },
+  {
+    "id": 984,
+    "vereador": {
+      "id": 184,
+      "nome": "Juscelino da Barbarense",
+      "ativo": false,
+      "slug": "juscelino-da-barbarense",
+      "idSAPL": 326,
+      "idAutoriaSAPL": 386
+    },
+    "honraria": {
+      "id": 10,
+      "quantidade": 105,
+      "atualizado_em": "2024-10-30T12:49:24.911042-03:00",
+      "nome": "Medalha Exemplo Digno “General Nelson Santini Júnior”",
+      "descricao": "<p>Art. 5º A Medalha Exemplo Digno “General Nelson Santini Júnior” será concedida a policiais militares, a policiais civis, a componentes da Guarda Municipal, a policiais federais e a membros das Forças Armadas que se destacarem por atos de dedicação à comunidade no exercício de suas funções.</p>",
+      "slug": "medalha-exemplo-digno-general-nelson-santini-junior"
+    },
+    "atualizado_em": "2025-09-02T15:43:52.708010-03:00",
+    "data": "2025-08-05",
+    "quantidade": 2,
+    "valor_total": "320.48",
+    "mes": 8,
+    "ano": 2025
+  },
+  {
+    "id": 985,
+    "vereador": {
+      "id": 204,
+      "nome": "Major Jaime",
+      "ativo": false,
+      "slug": "major-jaime",
+      "idSAPL": 334,
+      "idAutoriaSAPL": 392
+    },
+    "honraria": {
+      "id": 10,
+      "quantidade": 105,
+      "atualizado_em": "2024-10-30T12:49:24.911042-03:00",
+      "nome": "Medalha Exemplo Digno “General Nelson Santini Júnior”",
+      "descricao": "<p>Art. 5º A Medalha Exemplo Digno “General Nelson Santini Júnior” será concedida a policiais militares, a policiais civis, a componentes da Guarda Municipal, a policiais federais e a membros das Forças Armadas que se destacarem por atos de dedicação à comunidade no exercício de suas funções.</p>",
+      "slug": "medalha-exemplo-digno-general-nelson-santini-junior"
+    },
+    "atualizado_em": "2025-09-02T15:44:10.466516-03:00",
+    "data": "2025-08-05",
+    "quantidade": 3,
+    "valor_total": "480.72",
+    "mes": 8,
+    "ano": 2025
+  },
+  {
+    "id": 986,
+    "vereador": {
+      "id": 210,
+      "nome": "Marcelo da Farmácia",
+      "ativo": false,
+      "slug": "marcelo-da-farmacia",
+      "idSAPL": 335,
+      "idAutoriaSAPL": 403
+    },
+    "honraria": {
+      "id": 10,
+      "quantidade": 105,
+      "atualizado_em": "2024-10-30T12:49:24.911042-03:00",
+      "nome": "Medalha Exemplo Digno “General Nelson Santini Júnior”",
+      "descricao": "<p>Art. 5º A Medalha Exemplo Digno “General Nelson Santini Júnior” será concedida a policiais militares, a policiais civis, a componentes da Guarda Municipal, a policiais federais e a membros das Forças Armadas que se destacarem por atos de dedicação à comunidade no exercício de suas funções.</p>",
+      "slug": "medalha-exemplo-digno-general-nelson-santini-junior"
+    },
+    "atualizado_em": "2025-09-02T15:44:32.012893-03:00",
+    "data": "2025-08-05",
+    "quantidade": 3,
+    "valor_total": "480.72",
+    "mes": 8,
+    "ano": 2025
+  },
+  {
+    "id": 993,
+    "vereador": {
+      "id": 244,
+      "nome": "Paulo Bufalo",
+      "ativo": false,
+      "slug": "paulo-bufalo",
+      "idSAPL": 15,
+      "idAutoriaSAPL": 17
+    },
+    "honraria": {
+      "id": 1,
+      "quantidade": 131,
+      "atualizado_em": "2024-10-30T12:53:45.673505-03:00",
+      "nome": "Título de Cidadão Campineiro",
+      "descricao": "<p><span style=\"background-color:rgb(255,255,255);color:rgb(51,51,51);\">Art. 198 Os títulos de Cidadão Campineiro e Cidadão Emérito serão concedidos, através de decretos-legislativos às pessoas que radicadas ou não no Município tenham reconhecidamente prestado relevantes serviços a Campinas.</span><br><br><span style=\"background-color:rgb(255,255,255);color:rgb(51,51,51);\">Parágrafo Único - O título de Cidadão Campineiro será outorgado a pessoas naturais de outras cidades e o de Cidadão Emérito aos nascidos em Campinas.</span></p>",
+      "slug": "titulo-de-cidadao-campineiro"
+    },
+    "atualizado_em": "2025-09-03T13:59:51.545906-03:00",
+    "data": "2025-08-16",
+    "quantidade": 1,
+    "valor_total": "36.05",
+    "mes": 8,
+    "ano": 2025
+  },
+  {
+    "id": 1022,
+    "vereador": {
+      "id": 348,
+      "nome": "Vini Oliveira",
+      "ativo": false,
+      "slug": "vini",
+      "idSAPL": 341,
+      "idAutoriaSAPL": 410
+    },
+    "honraria": {
+      "id": 1,
+      "quantidade": 131,
+      "atualizado_em": "2024-10-30T12:53:45.673505-03:00",
+      "nome": "Título de Cidadão Campineiro",
+      "descricao": "<p><span style=\"background-color:rgb(255,255,255);color:rgb(51,51,51);\">Art. 198 Os títulos de Cidadão Campineiro e Cidadão Emérito serão concedidos, através de decretos-legislativos às pessoas que radicadas ou não no Município tenham reconhecidamente prestado relevantes serviços a Campinas.</span><br><br><span style=\"background-color:rgb(255,255,255);color:rgb(51,51,51);\">Parágrafo Único - O título de Cidadão Campineiro será outorgado a pessoas naturais de outras cidades e o de Cidadão Emérito aos nascidos em Campinas.</span></p>",
+      "slug": "titulo-de-cidadao-campineiro"
+    },
+    "atualizado_em": "2025-10-14T10:42:25.768963-03:00",
+    "data": "2025-09-26",
+    "quantidade": 1,
+    "valor_total": "36.05",
+    "mes": 9,
+    "ano": 2025
+  },
+  {
+    "id": 1094,
+    "vereador": {
+      "id": 148,
+      "nome": "Jorge Schneider",
+      "ativo": false,
+      "slug": "jorge-schneider",
+      "idSAPL": 265,
+      "idAutoriaSAPL": 307
+    },
+    "honraria": {
+      "id": 1,
+      "quantidade": 131,
+      "atualizado_em": "2024-10-30T12:53:45.673505-03:00",
+      "nome": "Título de Cidadão Campineiro",
+      "descricao": "<p><span style=\"background-color:rgb(255,255,255);color:rgb(51,51,51);\">Art. 198 Os títulos de Cidadão Campineiro e Cidadão Emérito serão concedidos, através de decretos-legislativos às pessoas que radicadas ou não no Município tenham reconhecidamente prestado relevantes serviços a Campinas.</span><br><br><span style=\"background-color:rgb(255,255,255);color:rgb(51,51,51);\">Parágrafo Único - O título de Cidadão Campineiro será outorgado a pessoas naturais de outras cidades e o de Cidadão Emérito aos nascidos em Campinas.</span></p>",
+      "slug": "titulo-de-cidadao-campineiro"
+    },
+    "atualizado_em": "2025-12-05T10:42:26.164401-03:00",
+    "data": "2025-11-28",
+    "quantidade": 1,
+    "valor_total": "50.35",
+    "mes": 11,
+    "ano": 2025
+  },
+  {
+    "id": 1101,
+    "vereador": {
+      "id": 97,
+      "nome": "Eduardo Magoga",
+      "ativo": false,
+      "slug": "eduardo-magoga",
+      "idSAPL": 324,
+      "idAutoriaSAPL": 384
+    },
+    "honraria": {
+      "id": 48,
+      "quantidade": 34,
+      "atualizado_em": "2024-10-30T12:47:37.695664-03:00",
+      "nome": "Diploma “Noel Rosa”",
+      "descricao": "<p>Art. 35. O Diploma \"Noel Rosa\" será concedido a sambistas, grupos de samba e agremiações que tenham se destacado na divulgação, promoção e fortalecimento do samba, mantendo vivas as raízes e as tradições dessa manifestação da cultura brasileira no município de Campinas.</p>",
+      "slug": "diploma-noel-rosa"
+    },
+    "atualizado_em": "2026-01-07T16:32:36.226021-03:00",
+    "data": "2025-12-02",
+    "quantidade": 2,
+    "valor_total": "32.90",
+    "mes": 12,
+    "ano": 2025
+  },
+  {
+    "id": 1106,
+    "vereador": {
+      "id": 97,
+      "nome": "Eduardo Magoga",
+      "ativo": false,
+      "slug": "eduardo-magoga",
+      "idSAPL": 324,
+      "idAutoriaSAPL": 384
+    },
+    "honraria": {
+      "id": 11,
+      "quantidade": 65,
+      "atualizado_em": "2024-10-30T12:57:31.368070-03:00",
+      "nome": "Diploma de Mérito Esportivo “Sérgio José Salvucci”",
+      "descricao": "<p>Art. 18. O Diploma de Mérito Esportivo \"Sérgio José Salvucci\" será concedido a entidades, atletas, técnicos e dirigentes que tenham se destacado por seus feitos no esporte.&nbsp;</p>",
+      "slug": "diploma-de-merito-esportivo-sergio-jose-salvucci"
+    },
+    "atualizado_em": "2026-01-07T16:39:27.996984-03:00",
+    "data": "2025-12-05",
+    "quantidade": 3,
+    "valor_total": "49.35",
+    "mes": 12,
+    "ano": 2025
+  },
+  {
+    "id": 1107,
+    "vereador": {
+      "id": 97,
+      "nome": "Eduardo Magoga",
+      "ativo": false,
+      "slug": "eduardo-magoga",
+      "idSAPL": 324,
+      "idAutoriaSAPL": 384
+    },
+    "honraria": {
+      "id": 39,
+      "quantidade": 4,
+      "atualizado_em": "2024-10-30T12:58:20.895490-03:00",
+      "nome": "Diploma de Mérito do Voluntariado “Padre Haroldo Rahm”",
+      "descricao": "<p>Art. 23. O Diploma de Mérito do Voluntariado \"Padre Haroldo Rahm\" será concedido a pessoas e entidades que tenham se destacado de forma exemplar no trabalho voluntário e na reabilitação e acolhimento de dependentes químicos e alcoólicos no município de Campinas ou fora dele.</p>",
+      "slug": "diploma-de-merito-do-voluntariado-padre-haroldo-rahm"
+    },
+    "atualizado_em": "2026-01-07T16:39:49.535816-03:00",
+    "data": "2025-12-05",
+    "quantidade": 1,
+    "valor_total": "16.45",
+    "mes": 12,
+    "ano": 2025
+  },
+  {
+    "id": 1108,
+    "vereador": {
+      "id": 97,
+      "nome": "Eduardo Magoga",
+      "ativo": false,
+      "slug": "eduardo-magoga",
+      "idSAPL": 324,
+      "idAutoriaSAPL": 384
+    },
+    "honraria": {
+      "id": 26,
+      "quantidade": 4,
+      "atualizado_em": "2024-10-30T12:14:40.775001-03:00",
+      "nome": "Diploma da Diversidade e Inclusão “Herbert de Souza – Betinho”",
+      "descricao": "<p>Art. 32. O Diploma da Diversidade e Inclusão \"Herbert de Souza - Betinho\" será outorgado a pessoas e entidades que tenham contribuído significativamente, no município de Campinas ou fora dele, para a promoção da diversidade ou inclusão em diferentes contextos, tais como:</p>",
+      "slug": "diploma-da-diversidade-e-inclusao-herbert-de-souza-betinho"
+    },
+    "atualizado_em": "2026-01-07T16:40:12.108772-03:00",
+    "data": "2025-12-05",
+    "quantidade": 1,
+    "valor_total": "16.45",
+    "mes": 12,
+    "ano": 2025
+  },
+  {
+    "id": 1046,
+    "vereador": {
+      "id": 97,
+      "nome": "Eduardo Magoga",
+      "ativo": false,
+      "slug": "eduardo-magoga",
+      "idSAPL": 324,
+      "idAutoriaSAPL": 384
+    },
+    "honraria": {
+      "id": 12,
+      "quantidade": 38,
+      "atualizado_em": "2024-10-30T12:57:18.844328-03:00",
+      "nome": "Diploma de Mérito Empresarial “José Bonifácio Coutinho Nogueira”",
+      "descricao": "<p>Art. 36. O Diploma de Mérito Empresarial \"José Bonifácio Coutinho Nogueira\" será concedido a empresas e empresários que tenham exercido com destaque atividade econômica organizada para a produção ou a circulação de bens ou de serviços no município de Campinas.</p>",
+      "slug": "diploma-de-merito-empresarial-jose-bonifacio-coutinho-nogueira"
+    },
+    "atualizado_em": "2025-11-04T11:17:52.984339-03:00",
+    "data": "2025-10-10",
+    "quantidade": 1,
+    "valor_total": "31.19",
+    "mes": 10,
+    "ano": 2025
+  },
+  {
+    "id": 1050,
+    "vereador": {
+      "id": 69,
+      "nome": "Cecílio Santos",
+      "ativo": false,
+      "slug": "cecilio-santos",
+      "idSAPL": 329,
+      "idAutoriaSAPL": 395
+    },
+    "honraria": {
+      "id": 43,
+      "quantidade": 17,
+      "atualizado_em": "2024-10-30T12:36:32.535178-03:00",
+      "nome": "Diploma de Mérito Médico “Dr. Zeferino Vaz”",
+      "descricao": "<p>Art. 20. O Diploma de Mérito Médico \"Dr. Zeferino Vaz\" será concedido a entidades da área da medicina e a profissionais médicos que tenham se destacado por relevantes serviços prestados à comunidade campineira por meio do atendimento profissional, da pesquisa médico-científica ou da atuação acadêmica.</p>",
+      "slug": "diploma-de-merito-medico-dr-zeferino-vaz"
+    },
+    "atualizado_em": "2025-11-04T11:20:05.746334-03:00",
+    "data": "2025-10-17",
+    "quantidade": 1,
+    "valor_total": "31.19",
+    "mes": 10,
+    "ano": 2025
+  },
+  {
+    "id": 1059,
+    "vereador": {
+      "id": 97,
+      "nome": "Eduardo Magoga",
+      "ativo": false,
+      "slug": "eduardo-magoga",
+      "idSAPL": 324,
+      "idAutoriaSAPL": 384
+    },
+    "honraria": {
+      "id": 61,
+      "quantidade": 6,
+      "atualizado_em": "2025-11-04T11:30:21.078336-03:00",
+      "nome": "Diploma \"Reginaldo Mendes\"",
+      "descricao": "<p>Art. 43-A. O Diploma 'Reginaldo Mendes' será concedido a pessoas e entidades do<br>ramo da segurança privada e patrimonial, em especial a vigilantes que tenham se<br>destacado no município de Campinas em defesa da sua profissão.&nbsp;</p>",
+      "slug": "diploma-reginaldo-mendes"
+    },
+    "atualizado_em": "2025-11-04T11:32:23.277398-03:00",
+    "data": "2025-10-31",
+    "quantidade": 1,
+    "valor_total": "31.19",
+    "mes": 10,
+    "ano": 2025
+  },
+  {
+    "id": 1116,
+    "vereador": {
+      "id": 148,
+      "nome": "Jorge Schneider",
+      "ativo": false,
+      "slug": "jorge-schneider",
+      "idSAPL": 265,
+      "idAutoriaSAPL": 307
+    },
+    "honraria": {
+      "id": 1,
+      "quantidade": 131,
+      "atualizado_em": "2024-10-30T12:53:45.673505-03:00",
+      "nome": "Título de Cidadão Campineiro",
+      "descricao": "<p><span style=\"background-color:rgb(255,255,255);color:rgb(51,51,51);\">Art. 198 Os títulos de Cidadão Campineiro e Cidadão Emérito serão concedidos, através de decretos-legislativos às pessoas que radicadas ou não no Município tenham reconhecidamente prestado relevantes serviços a Campinas.</span><br><br><span style=\"background-color:rgb(255,255,255);color:rgb(51,51,51);\">Parágrafo Único - O título de Cidadão Campineiro será outorgado a pessoas naturais de outras cidades e o de Cidadão Emérito aos nascidos em Campinas.</span></p>",
+      "slug": "titulo-de-cidadao-campineiro"
+    },
+    "atualizado_em": "2026-01-07T17:02:37.413690-03:00",
+    "data": "2025-12-17",
+    "quantidade": 1,
+    "valor_total": "50.35",
+    "mes": 12,
+    "ano": 2025
+  }
+]

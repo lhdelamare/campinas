@@ -1,0 +1,801 @@
+[
+  {
+    "id": 11243,
+    "vereador": {
+      "id": 92,
+      "nome": "Edison Ribeiro",
+      "ativo": true,
+      "slug": "edison-ribeiro",
+      "idSAPL": 298,
+      "idAutoriaSAPL": 352
+    },
+    "atualizado_em": "2026-01-07T12:33:56.475947-03:00",
+    "tipo_correspondencia": "S",
+    "quantidade": 5089,
+    "unidade": "UN.",
+    "mes": 12,
+    "ano": 2025
+  },
+  {
+    "id": 11255,
+    "vereador": {
+      "id": 121,
+      "nome": "Guida Calixto",
+      "ativo": true,
+      "slug": "guida-calixto",
+      "idSAPL": 331,
+      "idAutoriaSAPL": 393
+    },
+    "atualizado_em": "2026-01-07T12:33:56.606151-03:00",
+    "tipo_correspondencia": "S",
+    "quantidade": 2,
+    "unidade": "UN.",
+    "mes": 12,
+    "ano": 2025
+  },
+  {
+    "id": 11294,
+    "vereador": {
+      "id": 346,
+      "nome": "Nick Schneider",
+      "ativo": true,
+      "slug": "nick-schneider",
+      "idSAPL": 342,
+      "idAutoriaSAPL": 409
+    },
+    "atualizado_em": "2026-01-07T12:33:57.021987-03:00",
+    "tipo_correspondencia": "S",
+    "quantidade": 2,
+    "unidade": "UN.",
+    "mes": 12,
+    "ano": 2025
+  },
+  {
+    "id": 11264,
+    "vereador": {
+      "id": 345,
+      "nome": "Hebert Ganem",
+      "ativo": true,
+      "slug": "hebert-ganem",
+      "idSAPL": 346,
+      "idAutoriaSAPL": 408
+    },
+    "atualizado_em": "2026-01-07T12:33:56.700615-03:00",
+    "tipo_correspondencia": "S",
+    "quantidade": 996,
+    "unidade": "UN.",
+    "mes": 12,
+    "ano": 2025
+  },
+  {
+    "id": 11174,
+    "vereador": {
+      "id": 346,
+      "nome": "Nick Schneider",
+      "ativo": true,
+      "slug": "nick-schneider",
+      "idSAPL": 342,
+      "idAutoriaSAPL": 409
+    },
+    "atualizado_em": "2025-12-04T17:19:26.493086-03:00",
+    "tipo_correspondencia": "S",
+    "quantidade": 2,
+    "unidade": "UN.",
+    "mes": 11,
+    "ano": 2025
+  },
+  {
+    "id": 11181,
+    "vereador": {
+      "id": 243,
+      "nome": "Paolla Miguel",
+      "ativo": true,
+      "slug": "paolla-miguel",
+      "idSAPL": 338,
+      "idAutoriaSAPL": 402
+    },
+    "atualizado_em": "2025-12-04T17:19:26.564103-03:00",
+    "tipo_correspondencia": "X",
+    "quantidade": 1,
+    "unidade": "UN.",
+    "mes": 11,
+    "ano": 2025
+  },
+  {
+    "id": 11126,
+    "vereador": {
+      "id": 97,
+      "nome": "Eduardo Magoga",
+      "ativo": false,
+      "slug": "eduardo-magoga",
+      "idSAPL": 324,
+      "idAutoriaSAPL": 384
+    },
+    "atualizado_em": "2025-12-04T17:19:25.995655-03:00",
+    "tipo_correspondencia": "S",
+    "quantidade": 1,
+    "unidade": "UN.",
+    "mes": 11,
+    "ano": 2025
+  },
+  {
+    "id": 11136,
+    "vereador": {
+      "id": 121,
+      "nome": "Guida Calixto",
+      "ativo": true,
+      "slug": "guida-calixto",
+      "idSAPL": 331,
+      "idAutoriaSAPL": 393
+    },
+    "atualizado_em": "2025-12-04T17:19:26.100753-03:00",
+    "tipo_correspondencia": "X",
+    "quantidade": 1,
+    "unidade": "UN.",
+    "mes": 11,
+    "ano": 2025
+  },
+  {
+    "id": 11135,
+    "vereador": {
+      "id": 121,
+      "nome": "Guida Calixto",
+      "ativo": true,
+      "slug": "guida-calixto",
+      "idSAPL": 331,
+      "idAutoriaSAPL": 393
+    },
+    "atualizado_em": "2025-12-04T17:19:26.090660-03:00",
+    "tipo_correspondencia": "S",
+    "quantidade": 2,
+    "unidade": "UN.",
+    "mes": 11,
+    "ano": 2025
+  },
+  {
+    "id": 11037,
+    "vereador": {
+      "id": 209,
+      "nome": "Marcelo Silva",
+      "ativo": true,
+      "slug": "marcelo-silva",
+      "idSAPL": 315,
+      "idAutoriaSAPL": 370
+    },
+    "atualizado_em": "2025-11-05T13:49:36.348545-03:00",
+    "tipo_correspondencia": "X",
+    "quantidade": 34,
+    "unidade": "UN.",
+    "mes": 10,
+    "ano": 2025
+  },
+  {
+    "id": 11016,
+    "vereador": {
+      "id": 121,
+      "nome": "Guida Calixto",
+      "ativo": true,
+      "slug": "guida-calixto",
+      "idSAPL": 331,
+      "idAutoriaSAPL": 393
+    },
+    "atualizado_em": "2025-11-05T13:49:36.131626-03:00",
+    "tipo_correspondencia": "X",
+    "quantidade": 1,
+    "unidade": "UN.",
+    "mes": 10,
+    "ano": 2025
+  },
+  {
+    "id": 11048,
+    "vereador": {
+      "id": 381,
+      "nome": "Mineiro do Espetinho",
+      "ativo": true,
+      "slug": "mineiro-do-espetinho",
+      "idSAPL": 349,
+      "idAutoriaSAPL": 422
+    },
+    "atualizado_em": "2025-11-05T13:49:36.459787-03:00",
+    "tipo_correspondencia": "S",
+    "quantidade": 1,
+    "unidade": "UN.",
+    "mes": 10,
+    "ano": 2025
+  },
+  {
+    "id": 11054,
+    "vereador": {
+      "id": 346,
+      "nome": "Nick Schneider",
+      "ativo": true,
+      "slug": "nick-schneider",
+      "idSAPL": 342,
+      "idAutoriaSAPL": 409
+    },
+    "atualizado_em": "2025-11-05T13:49:36.520449-03:00",
+    "tipo_correspondencia": "S",
+    "quantidade": 11,
+    "unidade": "UN.",
+    "mes": 10,
+    "ano": 2025
+  },
+  {
+    "id": 10934,
+    "vereador": {
+      "id": 346,
+      "nome": "Nick Schneider",
+      "ativo": true,
+      "slug": "nick-schneider",
+      "idSAPL": 342,
+      "idAutoriaSAPL": 409
+    },
+    "atualizado_em": "2025-10-06T14:56:45.078074-03:00",
+    "tipo_correspondencia": "S",
+    "quantidade": 22,
+    "unidade": "UN.",
+    "mes": 9,
+    "ano": 2025
+  },
+  {
+    "id": 10913,
+    "vereador": {
+      "id": 201,
+      "nome": "Luiz Rossini",
+      "ativo": true,
+      "slug": "luiz-rossini",
+      "idSAPL": 33,
+      "idAutoriaSAPL": 37
+    },
+    "atualizado_em": "2025-10-06T14:56:44.863881-03:00",
+    "tipo_correspondencia": "S",
+    "quantidade": 3,
+    "unidade": "UN.",
+    "mes": 9,
+    "ano": 2025
+  },
+  {
+    "id": 10895,
+    "vereador": {
+      "id": 121,
+      "nome": "Guida Calixto",
+      "ativo": true,
+      "slug": "guida-calixto",
+      "idSAPL": 331,
+      "idAutoriaSAPL": 393
+    },
+    "atualizado_em": "2025-10-06T14:56:44.675243-03:00",
+    "tipo_correspondencia": "S",
+    "quantidade": 321,
+    "unidade": "UN.",
+    "mes": 9,
+    "ano": 2025
+  },
+  {
+    "id": 10794,
+    "vereador": {
+      "id": 201,
+      "nome": "Luiz Rossini",
+      "ativo": true,
+      "slug": "luiz-rossini",
+      "idSAPL": 33,
+      "idAutoriaSAPL": 37
+    },
+    "atualizado_em": "2025-09-05T14:00:02.951855-03:00",
+    "tipo_correspondencia": "X",
+    "quantidade": 1,
+    "unidade": "UN.",
+    "mes": 8,
+    "ano": 2025
+  },
+  {
+    "id": 10832,
+    "vereador": {
+      "id": 272,
+      "nome": "Rodrigo Farmadic",
+      "ativo": true,
+      "slug": "rodrigo-da-farmadic",
+      "idSAPL": 319,
+      "idAutoriaSAPL": 374
+    },
+    "atualizado_em": "2025-09-05T14:00:03.332975-03:00",
+    "tipo_correspondencia": "S",
+    "quantidade": 1,
+    "unidade": "UN.",
+    "mes": 8,
+    "ano": 2025
+  },
+  {
+    "id": 10766,
+    "vereador": {
+      "id": 97,
+      "nome": "Eduardo Magoga",
+      "ativo": false,
+      "slug": "eduardo-magoga",
+      "idSAPL": 324,
+      "idAutoriaSAPL": 384
+    },
+    "atualizado_em": "2025-09-05T14:00:02.665848-03:00",
+    "tipo_correspondencia": "S",
+    "quantidade": 2,
+    "unidade": "UN.",
+    "mes": 8,
+    "ano": 2025
+  },
+  {
+    "id": 10814,
+    "vereador": {
+      "id": 346,
+      "nome": "Nick Schneider",
+      "ativo": true,
+      "slug": "nick-schneider",
+      "idSAPL": 342,
+      "idAutoriaSAPL": 409
+    },
+    "atualizado_em": "2025-09-05T14:00:03.151451-03:00",
+    "tipo_correspondencia": "S",
+    "quantidade": 12,
+    "unidade": "UN.",
+    "mes": 8,
+    "ano": 2025
+  },
+  {
+    "id": 10724,
+    "vereador": {
+      "id": 361,
+      "nome": "Presidência",
+      "ativo": true,
+      "slug": "presidencia",
+      "idSAPL": null,
+      "idAutoriaSAPL": 381
+    },
+    "atualizado_em": "2025-08-06T14:09:05.599032-03:00",
+    "tipo_correspondencia": "S",
+    "quantidade": 4,
+    "unidade": "UN.",
+    "mes": 7,
+    "ano": 2025
+  },
+  {
+    "id": 10625,
+    "vereador": {
+      "id": 341,
+      "nome": "Benê Lima",
+      "ativo": true,
+      "slug": "bene-lima",
+      "idSAPL": 343,
+      "idAutoriaSAPL": 404
+    },
+    "atualizado_em": "2025-08-06T14:09:04.475917-03:00",
+    "tipo_correspondencia": "S",
+    "quantidade": 566,
+    "unidade": "UN.",
+    "mes": 7,
+    "ano": 2025
+  },
+  {
+    "id": 10511,
+    "vereador": {
+      "id": 68,
+      "nome": "Carmo Luiz",
+      "ativo": true,
+      "slug": "carmo-luiz",
+      "idSAPL": 297,
+      "idAutoriaSAPL": 351
+    },
+    "atualizado_em": "2025-07-04T13:37:25.345883-03:00",
+    "tipo_correspondencia": "S",
+    "quantidade": 2,
+    "unidade": "UN.",
+    "mes": 6,
+    "ano": 2025
+  },
+  {
+    "id": 10571,
+    "vereador": {
+      "id": 346,
+      "nome": "Nick Schneider",
+      "ativo": true,
+      "slug": "nick-schneider",
+      "idSAPL": 342,
+      "idAutoriaSAPL": 409
+    },
+    "atualizado_em": "2025-07-04T13:37:25.979472-03:00",
+    "tipo_correspondencia": "S",
+    "quantidade": 8,
+    "unidade": "UN.",
+    "mes": 6,
+    "ano": 2025
+  },
+  {
+    "id": 10532,
+    "vereador": {
+      "id": 121,
+      "nome": "Guida Calixto",
+      "ativo": true,
+      "slug": "guida-calixto",
+      "idSAPL": 331,
+      "idAutoriaSAPL": 393
+    },
+    "atualizado_em": "2025-07-04T13:37:25.566482-03:00",
+    "tipo_correspondencia": "S",
+    "quantidade": 760,
+    "unidade": "UN.",
+    "mes": 6,
+    "ano": 2025
+  },
+  {
+    "id": 10483,
+    "vereador": {
+      "id": 361,
+      "nome": "Presidência",
+      "ativo": true,
+      "slug": "presidencia",
+      "idSAPL": null,
+      "idAutoriaSAPL": 381
+    },
+    "atualizado_em": "2025-06-06T16:56:25.859131-03:00",
+    "tipo_correspondencia": "R",
+    "quantidade": 1,
+    "unidade": "UN.",
+    "mes": 5,
+    "ano": 2025
+  },
+  {
+    "id": 10481,
+    "vereador": {
+      "id": 312,
+      "nome": "Zé Carlos",
+      "ativo": false,
+      "slug": "ze-carlos",
+      "idSAPL": 266,
+      "idAutoriaSAPL": 308
+    },
+    "atualizado_em": "2025-06-06T16:56:25.837500-03:00",
+    "tipo_correspondencia": "S",
+    "quantidade": 1,
+    "unidade": "UN.",
+    "mes": 5,
+    "ano": 2025
+  },
+  {
+    "id": 10458,
+    "vereador": {
+      "id": 243,
+      "nome": "Paolla Miguel",
+      "ativo": true,
+      "slug": "paolla-miguel",
+      "idSAPL": 338,
+      "idAutoriaSAPL": 402
+    },
+    "atualizado_em": "2025-06-06T16:56:25.589749-03:00",
+    "tipo_correspondencia": "X",
+    "quantidade": 1,
+    "unidade": "UN.",
+    "mes": 5,
+    "ano": 2025
+  },
+  {
+    "id": 10457,
+    "vereador": {
+      "id": 243,
+      "nome": "Paolla Miguel",
+      "ativo": true,
+      "slug": "paolla-miguel",
+      "idSAPL": 338,
+      "idAutoriaSAPL": 402
+    },
+    "atualizado_em": "2025-06-06T16:56:25.579814-03:00",
+    "tipo_correspondencia": "S",
+    "quantidade": 325,
+    "unidade": "UN.",
+    "mes": 5,
+    "ano": 2025
+  },
+  {
+    "id": 10451,
+    "vereador": {
+      "id": 346,
+      "nome": "Nick Schneider",
+      "ativo": true,
+      "slug": "nick-schneider",
+      "idSAPL": 342,
+      "idAutoriaSAPL": 409
+    },
+    "atualizado_em": "2025-06-06T16:56:25.513773-03:00",
+    "tipo_correspondencia": "S",
+    "quantidade": 1,
+    "unidade": "UN.",
+    "mes": 5,
+    "ano": 2025
+  },
+  {
+    "id": 10439,
+    "vereador": {
+      "id": 214,
+      "nome": "Mariana Conti",
+      "ativo": true,
+      "slug": "mariana-conti",
+      "idSAPL": 314,
+      "idAutoriaSAPL": 372
+    },
+    "atualizado_em": "2025-06-06T16:56:25.389094-03:00",
+    "tipo_correspondencia": "S",
+    "quantidade": 76,
+    "unidade": "UN.",
+    "mes": 5,
+    "ano": 2025
+  },
+  {
+    "id": 10421,
+    "vereador": {
+      "id": 345,
+      "nome": "Hebert Ganem",
+      "ativo": true,
+      "slug": "hebert-ganem",
+      "idSAPL": 346,
+      "idAutoriaSAPL": 408
+    },
+    "atualizado_em": "2025-06-06T16:56:25.204307-03:00",
+    "tipo_correspondencia": "S",
+    "quantidade": 1201,
+    "unidade": "UN.",
+    "mes": 5,
+    "ano": 2025
+  },
+  {
+    "id": 10331,
+    "vereador": {
+      "id": 346,
+      "nome": "Nick Schneider",
+      "ativo": true,
+      "slug": "nick-schneider",
+      "idSAPL": 342,
+      "idAutoriaSAPL": 409
+    },
+    "atualizado_em": "2025-05-06T17:42:50.630669-03:00",
+    "tipo_correspondencia": "S",
+    "quantidade": 4,
+    "unidade": "UN.",
+    "mes": 4,
+    "ano": 2025
+  },
+  {
+    "id": 10301,
+    "vereador": {
+      "id": 345,
+      "nome": "Hebert Ganem",
+      "ativo": true,
+      "slug": "hebert-ganem",
+      "idSAPL": 346,
+      "idAutoriaSAPL": 408
+    },
+    "atualizado_em": "2025-05-06T17:42:50.320125-03:00",
+    "tipo_correspondencia": "S",
+    "quantidade": 698,
+    "unidade": "UN.",
+    "mes": 4,
+    "ano": 2025
+  },
+  {
+    "id": 10298,
+    "vereador": {
+      "id": 123,
+      "nome": "Gustavo Petta",
+      "ativo": true,
+      "slug": "gustavo-petta",
+      "idSAPL": 299,
+      "idAutoriaSAPL": 353
+    },
+    "atualizado_em": "2025-05-06T17:42:50.289867-03:00",
+    "tipo_correspondencia": "S",
+    "quantidade": 2,
+    "unidade": "UN.",
+    "mes": 4,
+    "ano": 2025
+  },
+  {
+    "id": 10313,
+    "vereador": {
+      "id": 201,
+      "nome": "Luiz Rossini",
+      "ativo": true,
+      "slug": "luiz-rossini",
+      "idSAPL": 33,
+      "idAutoriaSAPL": 37
+    },
+    "atualizado_em": "2025-05-06T17:42:50.441366-03:00",
+    "tipo_correspondencia": "S",
+    "quantidade": 1,
+    "unidade": "UN.",
+    "mes": 4,
+    "ano": 2025
+  },
+  {
+    "id": 10211,
+    "vereador": {
+      "id": 346,
+      "nome": "Nick Schneider",
+      "ativo": true,
+      "slug": "nick-schneider",
+      "idSAPL": 342,
+      "idAutoriaSAPL": 409
+    },
+    "atualizado_em": "2025-04-04T13:04:21.938881-03:00",
+    "tipo_correspondencia": "S",
+    "quantidade": 3,
+    "unidade": "UN.",
+    "mes": 3,
+    "ano": 2025
+  },
+  {
+    "id": 10181,
+    "vereador": {
+      "id": 345,
+      "nome": "Hebert Ganem",
+      "ativo": true,
+      "slug": "hebert-ganem",
+      "idSAPL": 346,
+      "idAutoriaSAPL": 408
+    },
+    "atualizado_em": "2025-04-04T13:04:21.630840-03:00",
+    "tipo_correspondencia": "S",
+    "quantidade": 700,
+    "unidade": "UN.",
+    "mes": 3,
+    "ano": 2025
+  },
+  {
+    "id": 10178,
+    "vereador": {
+      "id": 123,
+      "nome": "Gustavo Petta",
+      "ativo": true,
+      "slug": "gustavo-petta",
+      "idSAPL": 299,
+      "idAutoriaSAPL": 353
+    },
+    "atualizado_em": "2025-04-04T13:04:21.600317-03:00",
+    "tipo_correspondencia": "S",
+    "quantidade": 1,
+    "unidade": "UN.",
+    "mes": 3,
+    "ano": 2025
+  },
+  {
+    "id": 10163,
+    "vereador": {
+      "id": 97,
+      "nome": "Eduardo Magoga",
+      "ativo": false,
+      "slug": "eduardo-magoga",
+      "idSAPL": 324,
+      "idAutoriaSAPL": 384
+    },
+    "atualizado_em": "2025-04-04T13:04:21.445353-03:00",
+    "tipo_correspondencia": "S",
+    "quantidade": 21,
+    "unidade": "UN.",
+    "mes": 3,
+    "ano": 2025
+  },
+  {
+    "id": 10227,
+    "vereador": {
+      "id": 269,
+      "nome": "Roberto Alves",
+      "ativo": true,
+      "slug": "roberto-alves",
+      "idSAPL": 306,
+      "idAutoriaSAPL": 360
+    },
+    "atualizado_em": "2025-04-04T13:04:22.106660-03:00",
+    "tipo_correspondencia": "X",
+    "quantidade": 1,
+    "unidade": "UN.",
+    "mes": 3,
+    "ano": 2025
+  },
+  {
+    "id": 10070,
+    "vereador": {
+      "id": 195,
+      "nome": "Luiz Cirilo",
+      "ativo": true,
+      "slug": "luiz-cirilo",
+      "idSAPL": 280,
+      "idAutoriaSAPL": 328
+    },
+    "atualizado_em": "2025-03-07T13:05:49.415458-03:00",
+    "tipo_correspondencia": "S",
+    "quantidade": 1,
+    "unidade": "UN.",
+    "mes": 2,
+    "ano": 2025
+  },
+  {
+    "id": 10049,
+    "vereador": {
+      "id": 110,
+      "nome": "Filipe Marchesi",
+      "ativo": true,
+      "slug": "filipe-marchesi",
+      "idSAPL": 313,
+      "idAutoriaSAPL": 369
+    },
+    "atualizado_em": "2025-03-07T13:05:49.202989-03:00",
+    "tipo_correspondencia": "S",
+    "quantidade": 1,
+    "unidade": "UN.",
+    "mes": 2,
+    "ano": 2025
+  },
+  {
+    "id": 10030,
+    "vereador": {
+      "id": 68,
+      "nome": "Carmo Luiz",
+      "ativo": true,
+      "slug": "carmo-luiz",
+      "idSAPL": 297,
+      "idAutoriaSAPL": 351
+    },
+    "atualizado_em": "2025-03-07T13:05:49.008956-03:00",
+    "tipo_correspondencia": "R",
+    "quantidade": 1,
+    "unidade": "UN.",
+    "mes": 2,
+    "ano": 2025
+  },
+  {
+    "id": 10091,
+    "vereador": {
+      "id": 346,
+      "nome": "Nick Schneider",
+      "ativo": true,
+      "slug": "nick-schneider",
+      "idSAPL": 342,
+      "idAutoriaSAPL": 409
+    },
+    "atualizado_em": "2025-03-07T13:05:49.637633-03:00",
+    "tipo_correspondencia": "S",
+    "quantidade": 3,
+    "unidade": "UN.",
+    "mes": 2,
+    "ano": 2025
+  },
+  {
+    "id": 9989,
+    "vereador": {
+      "id": 272,
+      "nome": "Rodrigo Farmadic",
+      "ativo": true,
+      "slug": "rodrigo-da-farmadic",
+      "idSAPL": 319,
+      "idAutoriaSAPL": 374
+    },
+    "atualizado_em": "2025-02-05T14:03:19.061619-03:00",
+    "tipo_correspondencia": "S",
+    "quantidade": 5,
+    "unidade": "UN.",
+    "mes": 1,
+    "ano": 2025
+  },
+  {
+    "id": 9932,
+    "vereador": {
+      "id": 121,
+      "nome": "Guida Calixto",
+      "ativo": true,
+      "slug": "guida-calixto",
+      "idSAPL": 331,
+      "idAutoriaSAPL": 393
+    },
+    "atualizado_em": "2025-02-05T14:03:18.457219-03:00",
+    "tipo_correspondencia": "S",
+    "quantidade": 4,
+    "unidade": "UN.",
+    "mes": 1,
+    "ano": 2025
+  }
+]

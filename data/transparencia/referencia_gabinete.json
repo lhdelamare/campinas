@@ -1,0 +1,226 @@
+[
+  {
+    "id": 42,
+    "cargo": {
+      "id": 372,
+      "nome": "ASSESSOR DE GABINETE",
+      "idRHonline": 372,
+      "codigoRHonline": 236,
+      "slug": ""
+    },
+    "atualizado_em": "2026-03-17T12:16:01.036883-03:00",
+    "referencia": "7281.60",
+    "vagas_existentes": 99,
+    "data_referencia": "2026-01-01"
+  },
+  {
+    "id": 22,
+    "cargo": {
+      "id": 434,
+      "nome": "ASSESSOR POLITICO",
+      "idRHonline": 437,
+      "codigoRHonline": 248,
+      "slug": ""
+    },
+    "atualizado_em": "2025-06-30T13:00:38.033787-03:00",
+    "referencia": "10240.01",
+    "vagas_existentes": 33,
+    "data_referencia": "2025-06-30"
+  },
+  {
+    "id": 23,
+    "cargo": {
+      "id": 377,
+      "nome": "CHEFE DE GABINETE DE VEREADOR",
+      "idRHonline": 377,
+      "codigoRHonline": 241,
+      "slug": ""
+    },
+    "atualizado_em": "2025-06-30T13:00:53.824490-03:00",
+    "referencia": "17885.94",
+    "vagas_existentes": 33,
+    "data_referencia": "2025-06-30"
+  },
+  {
+    "id": 21,
+    "cargo": {
+      "id": 372,
+      "nome": "ASSESSOR DE GABINETE",
+      "idRHonline": 372,
+      "codigoRHonline": 236,
+      "slug": ""
+    },
+    "atualizado_em": "2025-06-30T13:00:07.569020-03:00",
+    "referencia": "6415.51",
+    "vagas_existentes": 99,
+    "data_referencia": "2025-06-30"
+  },
+  {
+    "id": 24,
+    "cargo": {
+      "id": 372,
+      "nome": "ASSESSOR DE GABINETE",
+      "idRHonline": 372,
+      "codigoRHonline": 236,
+      "slug": ""
+    },
+    "atualizado_em": "2025-06-30T13:03:42.277632-03:00",
+    "referencia": "5858.91",
+    "vagas_existentes": 99,
+    "data_referencia": "2024-05-31"
+  },
+  {
+    "id": 25,
+    "cargo": {
+      "id": 434,
+      "nome": "ASSESSOR POLITICO",
+      "idRHonline": 437,
+      "codigoRHonline": 248,
+      "slug": ""
+    },
+    "atualizado_em": "2025-06-30T13:04:06.538133-03:00",
+    "referencia": "9351.61",
+    "vagas_existentes": 33,
+    "data_referencia": "2024-05-31"
+  },
+  {
+    "id": 26,
+    "cargo": {
+      "id": 377,
+      "nome": "CHEFE DE GABINETE DE VEREADOR",
+      "idRHonline": 377,
+      "codigoRHonline": 241,
+      "slug": ""
+    },
+    "atualizado_em": "2025-06-30T13:04:29.978174-03:00",
+    "referencia": "16334.19",
+    "vagas_existentes": 33,
+    "data_referencia": "2024-05-31"
+  },
+  {
+    "id": 27,
+    "cargo": {
+      "id": 372,
+      "nome": "ASSESSOR DE GABINETE",
+      "idRHonline": 372,
+      "codigoRHonline": 236,
+      "slug": ""
+    },
+    "atualizado_em": "2025-06-30T13:05:36.824926-03:00",
+    "referencia": "5650.41",
+    "vagas_existentes": 99,
+    "data_referencia": "2023-06-30"
+  },
+  {
+    "id": 28,
+    "cargo": {
+      "id": 434,
+      "nome": "ASSESSOR POLITICO",
+      "idRHonline": 437,
+      "codigoRHonline": 248,
+      "slug": ""
+    },
+    "atualizado_em": "2025-06-30T13:05:56.345704-03:00",
+    "referencia": "9018.82",
+    "vagas_existentes": 33,
+    "data_referencia": "2023-06-30"
+  },
+  {
+    "id": 29,
+    "cargo": {
+      "id": 377,
+      "nome": "CHEFE DE GABINETE DE VEREADOR",
+      "idRHonline": 377,
+      "codigoRHonline": 241,
+      "slug": ""
+    },
+    "atualizado_em": "2025-06-30T13:06:19.907525-03:00",
+    "referencia": "15752.91",
+    "vagas_existentes": 33,
+    "data_referencia": "2023-06-30"
+  },
+  {
+    "id": 30,
+    "cargo": {
+      "id": 372,
+      "nome": "ASSESSOR DE GABINETE",
+      "idRHonline": 372,
+      "codigoRHonline": 236,
+      "slug": ""
+    },
+    "atualizado_em": "2025-06-30T13:06:57.720052-03:00",
+    "referencia": "5045.01",
+    "vagas_existentes": 99,
+    "data_referencia": "2022-06-30"
+  },
+  {
+    "id": 31,
+    "cargo": {
+      "id": 434,
+      "nome": "ASSESSOR POLITICO",
+      "idRHonline": 437,
+      "codigoRHonline": 248,
+      "slug": ""
+    },
+    "atualizado_em": "2025-06-30T13:07:21.730766-03:00",
+    "referencia": "8052.52",
+    "vagas_existentes": 33,
+    "data_referencia": "2022-06-30"
+  },
+  {
+    "id": 32,
+    "cargo": {
+      "id": 377,
+      "nome": "CHEFE DE GABINETE DE VEREADOR",
+      "idRHonline": 377,
+      "codigoRHonline": 241,
+      "slug": ""
+    },
+    "atualizado_em": "2025-06-30T13:07:43.605866-03:00",
+    "referencia": "14065.10",
+    "vagas_existentes": 33,
+    "data_referencia": "2022-06-30"
+  },
+  {
+    "id": 41,
+    "cargo": {
+      "id": 563,
+      "nome": "ASSESSOR DE POLITICAS PUBLICAS",
+      "idRHonline": 514,
+      "codigoRHonline": 285,
+      "slug": ""
+    },
+    "atualizado_em": "2026-03-17T12:14:56.382811-03:00",
+    "referencia": "8500.00",
+    "vagas_existentes": 99,
+    "data_referencia": "2026-01-31"
+  },
+  {
+    "id": 43,
+    "cargo": {
+      "id": 377,
+      "nome": "CHEFE DE GABINETE DE VEREADOR",
+      "idRHonline": 377,
+      "codigoRHonline": 241,
+      "slug": ""
+    },
+    "atualizado_em": "2026-03-17T12:16:22.528728-03:00",
+    "referencia": "20300.54",
+    "vagas_existentes": 33,
+    "data_referencia": "2026-01-01"
+  },
+  {
+    "id": 44,
+    "cargo": {
+      "id": 434,
+      "nome": "ASSESSOR POLITICO",
+      "idRHonline": 437,
+      "codigoRHonline": 248,
+      "slug": ""
+    },
+    "atualizado_em": "2026-03-17T12:16:48.496191-03:00",
+    "referencia": "11622.41",
+    "vagas_existentes": 33,
+    "data_referencia": "2026-01-01"
+  }
+]

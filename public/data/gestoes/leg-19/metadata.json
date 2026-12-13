@@ -1,6 +1,6 @@
 {
   "gestao_id": "leg-19",
-  "atualizado_em": "2026-12-13T12:57:50-03:00",
+  "atualizado_em": "2026-12-13T19:53:20-03:00",
   "fonte_oficial": "https://sapl.campinas.sp.leg.br/api/",
   "portal_camara": "https://www.campinas.sp.leg.br/",
   "nota_metodologica": "100% dados oficiais da API REST do SAPL da Câmara Municipal de Campinas. Todas as propostas de 2025 e 2026 são classificadas com a mesma regra determinística em 5 grupos (Pedidos de melhoria nos bairros, Perguntas e cobranças, Homenagens, Propostas de lei e Outros). Votações nominais exibem o voto individual registrado no painel eletrônico do SAPL; votações simbólicas exibem o placar oficial e a lista de presença na Ordem do Dia.",
@@ -57,13 +57,41 @@
     "total_homenagens": 1742,
     "total_perguntas_cobrancas": 3463,
     "total_outros": 3358,
-    "total_votacoes": 1692,
-    "total_votacoes_divergentes": 169,
-    "divergentes_com_vereador_identificado": 124,
+    "total_votacoes": 1895,
+    "total_votacoes_divergentes": 208,
+    "divergentes_com_vereador_identificado": 154,
     "total_pares_repetidos": 3401,
     "total_pares_repetidos_3plus": 1494
   },
   "historico_sincronizacoes": [
+    {
+      "timestamp": "2026-12-13T19:53:20-03:00",
+      "sessoes": 270,
+      "materias": 31952,
+      "votacoes": 1895,
+      "divergentes_identificadas": "154/208"
+    },
+    {
+      "timestamp": "2026-12-13T19:38:58-03:00",
+      "sessoes": 270,
+      "materias": 31952,
+      "votacoes": 1895,
+      "divergentes_identificadas": "154/208"
+    },
+    {
+      "timestamp": "2026-12-13T19:30:14-03:00",
+      "sessoes": 270,
+      "materias": 31952,
+      "votacoes": 1895,
+      "divergentes_identificadas": "154/208"
+    },
+    {
+      "timestamp": "2026-12-13T19:23:54-03:00",
+      "sessoes": 270,
+      "materias": 31952,
+      "votacoes": 1895,
+      "divergentes_identificadas": "154/208"
+    },
     {
       "timestamp": "2026-12-13T12:57:50-03:00",
       "sessoes": 270,

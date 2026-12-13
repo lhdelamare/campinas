@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1459,
+    "vereador": {
+      "id": 348,
+      "nome": "Vini Oliveira",
+      "ativo": false,
+      "slug": "vini",
+      "idSAPL": 341,
+      "idAutoriaSAPL": 410
+    },
+    "honraria": {
+      "id": 50,
+      "quantidade": 37,
+      "atualizado_em": "2024-10-08T12:49:18.779355-03:00",
+      "nome": "Medalha Arautos da Paz",
+      "descricao": "<p>A Medalha Arautos da Paz será concedida a pessoas e entidades, religiosas ou não, que<br>tenham se destacado servindo ao próximo na defesa da vida e da paz no município de Campinas<br>ou fora dele.</p>",
+      "slug": "medalha-arautos-da-paz"
+    },
+    "atualizado_em": "2026-11-10T12:19:48.388084-03:00",
+    "data": "2026-10-06",
+    "quantidade": 1,
+    "valor_total": "210.74",
+    "mes": 10,
+    "ano": 2026
+  },
+  {
+    "id": 1509,
+    "vereador": {
+      "id": 348,
+      "nome": "Vini Oliveira",
+      "ativo": false,
+      "slug": "vini",
+      "idSAPL": 341,
+      "idAutoriaSAPL": 410
+    },
+    "honraria": {
+      "id": 33,
+      "quantidade": 7,
+      "atualizado_em": "2024-10-30T12:24:11.757654-03:00",
+      "nome": "Diploma de Mérito Amigo(a) da Terceira Idade",
+      "descricao": "<p>Art. 28. O Diploma de Mérito Amigo(a) da Terceira Idade será concedido a pessoas e entidades que tenham se destacado pelos relevantes serviços e atividades ligados ao segmento da terceira idade no município de Campinas.</p>",
+      "slug": "diploma-de-merito-amigoa-da-terceira-idade"
+    },
+    "atualizado_em": "2026-12-03T13:00:02.023463-03:00",
+    "data": "2026-11-14",
+    "quantidade": 1,
+    "valor_total": "16.56",
+    "mes": 11,
+    "ano": 2026
+  }
+]

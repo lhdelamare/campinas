@@ -98,8 +98,8 @@ export function HomenagemOuTrabalho({ grupos, totalMaterias }: HomenagemOuTrabal
                   </div>
                   <div className="min-w-0 flex flex-col">
                     <SourceNumber
-                      href={g.url_sapl}
-                      title={`Conferir ${g.titulo.toLowerCase()} na fonte oficial (SAPL)`}
+                      to={`/projetos?grupo=${g.slug}`}
+                      title={`Ver todas as propostas em ${g.titulo.toLowerCase()}`}
                       className="font-headline text-[30px] leading-none font-bold tracking-tight"
                       iconClassName="w-4 h-4"
                     >

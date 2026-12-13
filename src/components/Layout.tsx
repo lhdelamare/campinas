@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { Link, NavLink, useNavigate } from 'react-router-dom';
 import {
+  Calendar,
   Database,
   ExternalLink,
   FileText,
@@ -9,6 +10,7 @@ import {
   Scale,
   Search,
   Users,
+  Wallet,
 } from 'lucide-react';
 import { loadResumo, loadVereadores } from '../lib/dataLoader';
 import { formatDateTime, normalizeText } from '../lib/format';
@@ -22,9 +24,11 @@ interface LayoutProps {
 const NAV_ITEMS = [
   { to: '/', label: 'Início', icon: Home, end: true },
   { to: '/vereadores', label: 'Vereadores', icon: Users, end: false },
+  { to: '/gastos', label: 'Gastos', icon: Wallet, end: false },
   { to: '/bairros', label: 'Bairros', icon: MapPin, end: false },
   { to: '/projetos', label: 'Propostas', icon: FileText, end: false },
   { to: '/votacoes', label: 'Votações', icon: Scale, end: false },
+  { to: '/sessoes', label: 'Reuniões', icon: Calendar, end: false },
 ];
 
 export function Layout({ children, updatedAt }: LayoutProps) {
@@ -99,17 +103,15 @@ export function Layout({ children, updatedAt }: LayoutProps) {
             </div>
           </Link>
 
-          {/* Mobile SAPL Quick Link */}
+          {/* Mobile Reuniões Quick Link */}
           <div className="flex items-center gap-2 lg:hidden">
-            <a
-              href="https://sapl.campinas.sp.leg.br/"
-              target="_blank"
-              rel="noreferrer"
-              className="inline-flex items-center gap-1 px-3 py-1.5 rounded-full bg-slate-100 hover:bg-slate-200/80 font-label text-label-sm text-slate-700 transition-colors"
+            <Link
+              to="/sessoes"
+              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-slate-100 hover:bg-slate-200/80 font-label text-label-sm text-slate-700 transition-colors"
             >
-              <span>SAPL</span>
-              <ExternalLink className="w-3.5 h-3.5" />
-            </a>
+              <Calendar className="w-3.5 h-3.5" />
+              <span>Reuniões</span>
+            </Link>
           </div>
 
           {/* Rounded Pill Searchbar */}
@@ -244,8 +246,12 @@ export function Layout({ children, updatedAt }: LayoutProps) {
               Radar Político Campinas · Somente dados oficiais da Câmara Municipal de Campinas
             </p>
             <p className="font-mono text-mono-sm text-slate-500 tabular-nums">
-              Sem notas, rankings subjetivos ou opiniões · Toque em qualquer número para abrir a fonte no SAPL
+              Sem notas, rankings subjetivos ou opiniões · Navegue por todos os dados aqui ou consulte a fonte oficial
               {updatedAt ? ` · Atualizado em ${formatDateTime(updatedAt)}` : ''}
+            </p>
+            <p className="font-body text-[13px] text-slate-600 pt-1">
+              Desenvolvido por um cidadão de Campinas baseado no projeto de Gabriel Damasceno{' '}
+              <span className="font-semibold text-slate-800">@eugabrieldamasceno</span>
             </p>
           </div>
 
@@ -257,7 +263,16 @@ export function Layout({ children, updatedAt }: LayoutProps) {
               className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-white text-slate-800 border border-slate-200 hover:border-slate-400 font-label text-label-sm transition-colors"
             >
               <ExternalLink className="w-3.5 h-3.5" />
-              <span>Fonte oficial (SAPL)</span>
+              <span>SAPL oficial</span>
+            </a>
+            <a
+              href="https://transparencia.campinas.sp.leg.br/"
+              target="_blank"
+              rel="noreferrer"
+              className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-white text-slate-800 border border-slate-200 hover:border-slate-400 font-label text-label-sm transition-colors"
+            >
+              <ExternalLink className="w-3.5 h-3.5" />
+              <span>Transparência</span>
             </a>
           </div>
         </div>
@@ -268,7 +283,7 @@ export function Layout({ children, updatedAt }: LayoutProps) {
         aria-label="Navegação inferior"
         className="md:hidden fixed bottom-0 inset-x-0 z-40 bg-white/95 backdrop-blur-md border-t border-slate-200/80 grid grid-cols-5 px-1 py-1"
       >
-        {NAV_ITEMS.map((item) => {
+        {NAV_ITEMS.slice(0, 5).map((item) => {
           const Icon = item.icon;
           return (
             <NavLink

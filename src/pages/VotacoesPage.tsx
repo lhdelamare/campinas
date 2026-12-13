@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
 import { useSearchParams } from 'react-router-dom';
-import { ChevronLeft, ChevronRight, Info, RotateCcw, Search } from 'lucide-react';
+import { ChevronLeft, ChevronRight, ExternalLink, Info, RotateCcw, Search } from 'lucide-react';
 import { loadVereadores, loadVotacoes } from '../lib/dataLoader';
 import { formatNumber, normalizeText } from '../lib/format';
 import { saplLinks } from '../lib/saplLinks';
@@ -115,14 +115,25 @@ export function VotacoesPage() {
             presentes na hora da votação.
           </p>
         </div>
-        <SourceNumber
-          href={saplLinks.sessoesGestao}
-          title="Conferir sessões e votações no SAPL oficial"
-          className="font-mono text-mono-sm text-slate-500 shrink-0"
-          iconClassName="w-3.5 h-3.5"
-        >
-          {formatNumber(filtradas.length)} votações
-        </SourceNumber>
+        <div className="flex flex-wrap items-center gap-3 shrink-0">
+          <SourceNumber
+            to="/sessoes"
+            title="Ver todas as reuniões plenárias"
+            className="font-mono text-mono-sm text-slate-600"
+            iconClassName="w-3.5 h-3.5"
+          >
+            {formatNumber(filtradas.length)} votações
+          </SourceNumber>
+          <a
+            href={saplLinks.sessoesGestao}
+            target="_blank"
+            rel="noreferrer"
+            className="inline-flex items-center gap-1 px-3 py-1.5 rounded-full border border-slate-200 bg-white hover:border-slate-400 font-label text-label-sm text-slate-600 transition-colors"
+          >
+            <ExternalLink className="w-3.5 h-3.5" />
+            <span>Fonte oficial (SAPL)</span>
+          </a>
+        </div>
       </div>
 
       {/* Explicação simples e neutra */}

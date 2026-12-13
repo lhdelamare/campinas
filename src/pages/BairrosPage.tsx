@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import {
+  ArrowRight,
   ChevronLeft,
   ChevronRight,
   ExternalLink,
@@ -17,7 +18,7 @@ import {
   loadResumo,
   loadVereadores,
 } from '../lib/dataLoader';
-import { formatDate, formatNumber, normalizeText } from '../lib/format';
+import { formatDate, formatNumber, normalizeText, situacaoMeta } from '../lib/format';
 import { SAPL_TIPO, saplLinks } from '../lib/saplLinks';
 import type { PedidoRepetidoGrupo, PropostaItem, ResumoData, Vereador } from '../types/dados';
 import { AvisoPedidoRepetido } from '../components/AvisoPedidoRepetido';
@@ -291,8 +292,8 @@ export function BairrosPage() {
               </div>
               {!loadingPedidos && (
                 <SourceNumber
-                  href={saplLinks.materiasPorEmenta(qParam, SAPL_TIPO.IND)}
-                  title={`Conferir busca por "${qParam}" no SAPL oficial`}
+                  href="#todos-pedidos-local"
+                  title={`Ir para a lista de pedidos para "${qParam}"`}
                   className="font-headline text-headline-md font-bold text-blue-700 shrink-0"
                 >
                   {formatNumber(pedidosDoLocal.length)} pedidos
@@ -411,14 +412,20 @@ export function BairrosPage() {
               <strong className="text-slate-900">mesma rua</strong>, mostrando a contagem e todas as datas.
             </p>
           </div>
-          <SourceNumber
-            href={qParam ? saplLinks.materiasPorEmenta(qParam, SAPL_TIPO.IND) : saplLinks.materiasPorTipo(SAPL_TIPO.IND)}
-            title="Conferir pedidos no SAPL oficial"
-            className="font-mono text-mono-sm text-slate-500 shrink-0"
-            iconClassName="w-3.5 h-3.5"
-          >
-            {formatNumber(repetidosFiltrados.length)} combinações rua + tipo
-          </SourceNumber>
+          <div className="flex flex-wrap items-center gap-3 shrink-0">
+            <span className="font-mono text-mono-sm text-slate-500">
+              {formatNumber(repetidosFiltrados.length)} combinações rua + tipo
+            </span>
+            <a
+              href={qParam ? saplLinks.materiasPorEmenta(qParam, SAPL_TIPO.IND) : saplLinks.materiasPorTipo(SAPL_TIPO.IND)}
+              target="_blank"
+              rel="noreferrer"
+              className="inline-flex items-center gap-1 px-3 py-1.5 rounded-full border border-slate-200 bg-white hover:border-slate-400 font-label text-label-sm text-slate-600 transition-colors"
+            >
+              <ExternalLink className="w-3.5 h-3.5" />
+              <span>Fonte oficial (SAPL)</span>
+            </a>
+          </div>
         </div>
 
         <AvisoPedidoRepetido />
@@ -503,7 +510,7 @@ export function BairrosPage() {
 
       {/* QUANDO HÁ BUSCA POR BAIRRO OU RUA: LISTA COMPLETA PEDIDO POR PEDIDO */}
       {qParam.trim().length > 0 && !loadingPedidos && pedidosDoLocalFiltrados.length > 0 && (
-        <section className="flex flex-col gap-4 pt-6 border-t border-slate-200/80">
+        <section id="todos-pedidos-local" className="flex flex-col gap-4 pt-6 border-t border-slate-200/80">
           <div className="flex flex-wrap items-baseline justify-between gap-2">
             <div>
               <h2 className="font-headline text-headline-md font-bold text-slate-950 flex items-center gap-2">
@@ -518,38 +525,41 @@ export function BairrosPage() {
           </div>
 
           <div className="bg-white border border-slate-200/90 rounded-3xl divide-y divide-slate-100 overflow-hidden shadow-[0_2px_12px_rgba(15,23,42,0.03)]">
-            {pedPageItems.map((item) => (
+            {pedPageItems.map((item) => {
+              const sit = situacaoMeta(item.situacao);
+              return (
               <article
                 key={item.id}
                 className="p-4 sm:p-5 flex flex-col gap-1.5 hover:bg-slate-50/70 transition-colors"
               >
-                <div className="flex flex-wrap items-center gap-2 text-mono-sm font-mono text-slate-500">
-                  <span>{formatDate(item.data)}</span>
-                  {item.tipo_pedido_label && (
-                    <>
-                      <span className="text-slate-300">·</span>
-                      <Badge variant="neutral" dot={false}>
-                        {item.tipo_pedido_label}
-                      </Badge>
-                    </>
-                  )}
-                  {item.bairro && (
-                    <>
-                      <span className="text-slate-300">·</span>
-                      <span className="font-label text-blue-700 font-semibold">{item.bairro}</span>
-                    </>
-                  )}
+                <div className="flex flex-wrap items-center justify-between gap-2">
+                  <div className="flex flex-wrap items-center gap-2 text-mono-sm font-mono text-slate-500">
+                    <span>{formatDate(item.data)}</span>
+                    {item.tipo_pedido_label && (
+                      <>
+                        <span className="text-slate-300">·</span>
+                        <Badge variant="neutral" dot={false}>
+                          {item.tipo_pedido_label}
+                        </Badge>
+                      </>
+                    )}
+                    {item.bairro && (
+                      <>
+                        <span className="text-slate-300">·</span>
+                        <span className="font-label text-blue-700 font-semibold">{item.bairro}</span>
+                      </>
+                    )}
+                  </div>
+                  <Badge variant={sit.variant}>{sit.label}</Badge>
                 </div>
 
                 <h3 className="font-headline text-title-md font-semibold text-slate-900">
-                  <a
-                    href={item.url_sapl}
-                    target="_blank"
-                    rel="noreferrer"
+                  <Link
+                    to={`/propostas/${item.id}?grupo=melhorias_bairros`}
                     className="hover:text-blue-700 hover:underline"
                   >
                     {item.titulo}
-                  </a>
+                  </Link>
                 </h3>
 
                 <p className="font-body text-body-sm text-slate-600 max-w-prose leading-relaxed">{item.ementa}</p>
@@ -583,15 +593,13 @@ export function BairrosPage() {
                     </span>
                   )}
 
-                  <a
-                    href={item.url_sapl}
-                    target="_blank"
-                    rel="noreferrer"
+                  <Link
+                    to={`/propostas/${item.id}?grupo=melhorias_bairros`}
                     className="inline-flex items-center gap-1 font-label text-label-sm font-semibold text-blue-700 hover:underline"
                   >
-                    <ExternalLink className="w-3 h-3" />
-                    Fonte oficial (SAPL)
-                  </a>
+                    <span>Ver detalhes</span>
+                    <ArrowRight className="w-3 h-3" />
+                  </Link>
                   {item.pdf && (
                     <a
                       href={item.pdf}
@@ -605,7 +613,8 @@ export function BairrosPage() {
                   )}
                 </div>
               </article>
-            ))}
+              );
+            })}
           </div>
 
           {pedidosDoLocalFiltrados.length > PED_PAGE_SIZE && (
