@@ -68,7 +68,9 @@ export function VotacoesPage() {
         if (apenasDivergentes) {
           if (!declarou) return false;
         } else {
-          if (!declarou && !v.presentes_ordem_dia_ids.includes(pid)) return false;
+          if (!declarou && !(v.votos_sim_ids ?? []).includes(pid) && !v.presentes_ordem_dia_ids.includes(pid)) {
+            return false;
+          }
         }
       }
       if (q) {
@@ -129,11 +131,10 @@ export function VotacoesPage() {
           <Info className="w-4 h-4" />
         </div>
         <p className="font-body text-body-sm text-slate-600 leading-relaxed">
-          <strong className="text-slate-900">Como a Câmara de Natal registra os votos:</strong> em 2025 e 2026 as
-          votações são registradas no SAPL sem painel individual para o voto “Sim” (votação simbólica). Por isso,
-          exibimos exatamente o que existe no registro oficial: o placar (Sim / Não / Abstenções), os nomes registrados
-          pela Câmara quando houve voto contrário ou abstenção ({totalDivergentes} votações) e quem assinou presença na
-          hora da votação.
+          <strong className="text-slate-900">Como a Câmara de Campinas registra os votos:</strong> nas votações
+          nominais, o SAPL registra o voto individual de cada vereador no painel eletrônico (Sim, Não ou Abstenção). Nas
+          votações simbólicas, exibimos o placar oficial ({totalDivergentes} votações com voto contrário ou abstenção) e
+          a lista oficial de presentes na Ordem do Dia.
         </p>
       </div>
 

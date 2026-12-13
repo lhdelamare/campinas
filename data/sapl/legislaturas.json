@@ -1,57 +1,192 @@
 [
   {
-    "id": 5,
-    "__str__": "20ª (2025 - 2028) (Atual)",
-    "link_detail_backend": "/sistema/parlamentar/legislatura/5",
+    "id": 19,
+    "__str__": "19ª (2025 - 2028) (Atual)",
     "metadata": {},
-    "numero": 20,
+    "numero": 19,
     "data_inicio": "2025-01-01",
     "data_fim": "2028-12-31",
     "data_eleicao": "2024-10-06",
     "observacao": ""
   },
   {
-    "id": 4,
-    "__str__": "19ª (2021 - 2024) ",
-    "link_detail_backend": "/sistema/parlamentar/legislatura/4",
+    "id": 18,
+    "__str__": "18ª (2021 - 2024) ",
     "metadata": {},
-    "numero": 19,
+    "numero": 18,
     "data_inicio": "2021-01-01",
     "data_fim": "2024-12-31",
     "data_eleicao": "2020-11-15",
     "observacao": ""
   },
   {
-    "id": 1,
-    "__str__": "18ª (2017 - 2020) ",
-    "link_detail_backend": "/sistema/parlamentar/legislatura/1",
+    "id": 17,
+    "__str__": "17ª (2017 - 2020) ",
     "metadata": {},
-    "numero": 18,
+    "numero": 17,
     "data_inicio": "2017-01-01",
     "data_fim": "2020-12-31",
     "data_eleicao": "2016-10-02",
     "observacao": ""
   },
   {
-    "id": 2,
-    "__str__": "17ª (2013 - 2016) ",
-    "link_detail_backend": "/sistema/parlamentar/legislatura/2",
+    "id": 16,
+    "__str__": "16ª (2013 - 2016) ",
     "metadata": {},
-    "numero": 17,
+    "numero": 16,
     "data_inicio": "2013-01-01",
     "data_fim": "2016-12-31",
     "data_eleicao": "2012-10-07",
     "observacao": ""
   },
   {
-    "id": 3,
-    "__str__": "16ª (2009 - 2012) ",
-    "link_detail_backend": "/sistema/parlamentar/legislatura/3",
+    "id": 15,
+    "__str__": "15ª (2009 - 2012) ",
     "metadata": {},
-    "numero": 16,
+    "numero": 15,
     "data_inicio": "2009-01-01",
     "data_fim": "2012-12-31",
-    "data_eleicao": "2008-10-26",
+    "data_eleicao": "2008-10-05",
+    "observacao": ""
+  },
+  {
+    "id": 14,
+    "__str__": "14ª (2005 - 2008) ",
+    "metadata": {},
+    "numero": 14,
+    "data_inicio": "2005-01-01",
+    "data_fim": "2008-12-31",
+    "data_eleicao": "2004-11-10",
+    "observacao": ""
+  },
+  {
+    "id": 13,
+    "__str__": "13ª (2001 - 2004) ",
+    "metadata": {},
+    "numero": 13,
+    "data_inicio": "2001-01-01",
+    "data_fim": "2004-12-31",
+    "data_eleicao": "2000-10-03",
+    "observacao": ""
+  },
+  {
+    "id": 12,
+    "__str__": "12ª (1997 - 2000) ",
+    "metadata": {},
+    "numero": 12,
+    "data_inicio": "1997-01-01",
+    "data_fim": "2000-12-31",
+    "data_eleicao": "1996-10-10",
+    "observacao": ""
+  },
+  {
+    "id": 11,
+    "__str__": "11ª (1993 - 1996) ",
+    "metadata": {},
+    "numero": 11,
+    "data_inicio": "1993-01-01",
+    "data_fim": "1996-12-31",
+    "data_eleicao": "1995-11-15",
+    "observacao": ""
+  },
+  {
+    "id": 10,
+    "__str__": "10ª (1989 - 1992) ",
+    "metadata": {},
+    "numero": 10,
+    "data_inicio": "1989-01-01",
+    "data_fim": "1992-12-31",
+    "data_eleicao": "1988-11-15",
+    "observacao": ""
+  },
+  {
+    "id": 9,
+    "__str__": "9ª (1983 - 1988) ",
+    "metadata": {},
+    "numero": 9,
+    "data_inicio": "1983-01-01",
+    "data_fim": "1988-12-31",
+    "data_eleicao": "1982-11-15",
+    "observacao": ""
+  },
+  {
+    "id": 8,
+    "__str__": "8ª (1977 - 1982) ",
+    "metadata": {},
+    "numero": 8,
+    "data_inicio": "1977-01-01",
+    "data_fim": "1982-12-31",
+    "data_eleicao": "1976-11-15",
+    "observacao": ""
+  },
+  {
+    "id": 7,
+    "__str__": "7ª (1973 - 1976) ",
+    "metadata": {},
+    "numero": 7,
+    "data_inicio": "1973-02-01",
+    "data_fim": "1976-12-31",
+    "data_eleicao": "1972-11-15",
+    "observacao": ""
+  },
+  {
+    "id": 6,
+    "__str__": "6ª (1969 - 1973) ",
+    "metadata": {},
+    "numero": 6,
+    "data_inicio": "1969-01-01",
+    "data_fim": "1973-01-31",
+    "data_eleicao": "1968-11-15",
+    "observacao": ""
+  },
+  {
+    "id": 5,
+    "__str__": "5ª (1964 - 1968) ",
+    "metadata": {},
+    "numero": 5,
+    "data_inicio": "1964-01-01",
+    "data_fim": "1968-12-31",
+    "data_eleicao": "1963-11-15",
+    "observacao": ""
+  },
+  {
+    "id": 4,
+    "__str__": "4ª (1960 - 1963) ",
+    "metadata": {},
+    "numero": 4,
+    "data_inicio": "1960-01-01",
+    "data_fim": "1963-12-31",
+    "data_eleicao": "1959-11-15",
+    "observacao": ""
+  },
+  {
+    "id": 3,
+    "__str__": "3ª (1956 - 1959) ",
+    "metadata": {},
+    "numero": 3,
+    "data_inicio": "1956-01-01",
+    "data_fim": "1959-12-31",
+    "data_eleicao": "1955-11-15",
+    "observacao": ""
+  },
+  {
+    "id": 2,
+    "__str__": "2ª (1952 - 1955) ",
+    "metadata": {},
+    "numero": 2,
+    "data_inicio": "1952-01-01",
+    "data_fim": "1955-12-31",
+    "data_eleicao": "1951-11-15",
+    "observacao": ""
+  },
+  {
+    "id": 1,
+    "__str__": "1ª (1948 - 1951) ",
+    "metadata": {},
+    "numero": 1,
+    "data_inicio": "1948-01-02",
+    "data_fim": "1951-12-31",
+    "data_eleicao": "1947-11-15",
     "observacao": ""
   }
 ]

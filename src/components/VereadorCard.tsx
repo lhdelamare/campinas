@@ -75,7 +75,7 @@ function PresenceRing({
 
 export function VereadorCard({ vereador: v }: VereadorCardProps) {
   const headerBg = partyHeaderBg(v.partido);
-  const totalOrdOd = v.presenca.sessoes_ordem_dia_total ?? 211;
+  const totalOrdOd = v.presenca.sessoes_ordem_dia_total ?? v.presenca.sessoes_total;
   const justPct = totalOrdOd > 0 ? (v.presenca.justificativas_registradas / totalOrdOd) * 100 : 0;
   const semReg = Math.max(0, totalOrdOd - v.presenca.presente_ordem_dia - v.presenca.justificativas_registradas);
 
@@ -264,7 +264,7 @@ export function VereadorCard({ vereador: v }: VereadorCardProps) {
             </div>
           </div>
 
-          {/* 4. COMO VOTOU ATÉ AGORA (100% fiel ao dado oficial de Natal) */}
+          {/* 4. COMO VOTOU ATÉ AGORA (100% fiel ao dado oficial de Campinas) */}
           <div className="flex flex-col gap-2 pt-1">
             <span className="font-label text-[10.5px] font-bold uppercase tracking-wider text-slate-500">
               Como votou até agora
@@ -298,7 +298,7 @@ export function VereadorCard({ vereador: v }: VereadorCardProps) {
                   </span>
                 </SourceNumber>
                 <span className="font-body text-[11.5px] text-slate-600 leading-tight">
-                  registrados em ata
+                  votos contra / abst.
                 </span>
               </div>
             </div>

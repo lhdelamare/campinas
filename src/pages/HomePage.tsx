@@ -12,7 +12,7 @@ import {
 } from 'lucide-react';
 import { loadIndex, loadResumo, loadVereadores } from '../lib/dataLoader';
 import { formatDate, formatDateTime, formatNumber, formatPercent, normalizeText, temaLabel } from '../lib/format';
-import { saplLinks } from '../lib/saplLinks';
+import { SAPL_TIPO, saplLinks } from '../lib/saplLinks';
 import type { IndexData, ResumoData, Vereador } from '../types/dados';
 import { AvisoPedidoRepetido } from '../components/AvisoPedidoRepetido';
 import { HomenagemOuTrabalho } from '../components/HomenagemOuTrabalho';
@@ -59,9 +59,9 @@ export function HomePage() {
     if (!resumo) return null;
     if (bairroSelecionado === 'todos') {
       return {
-        titulo: 'Natal inteira',
+        titulo: 'Campinas inteira',
         totalPedidos: resumo.kpis.total_requerimentos,
-        sourceUrl: saplLinks.materiasPorTipo(5),
+        sourceUrl: saplLinks.materiasPorTipo(SAPL_TIPO.IND),
         topVereadores: resumo.top_propositores.slice(0, 5).map((p) => {
           const full = vereadoresMap.get(p.id);
           return {
@@ -84,7 +84,7 @@ export function HomePage() {
     return {
       titulo: found.bairro,
       totalPedidos: found.total_pedidos,
-      sourceUrl: saplLinks.materiasPorEmenta(found.bairro, 5),
+      sourceUrl: saplLinks.materiasPorEmenta(found.bairro, SAPL_TIPO.IND),
       topVereadores: found.top_vereadores.map((tv) => ({
         ...tv,
         autor_id: vereadoresMap.get(tv.id)?.autor_id ?? null,
@@ -147,7 +147,7 @@ export function HomePage() {
         <div className="w-full rounded-[28px] bg-gradient-to-r from-white via-slate-50/70 to-emerald-50/40 border border-slate-200/80 px-5 py-5 sm:px-10 sm:py-7 shadow-[0_2px_16px_rgba(15,23,42,0.04)] flex items-center justify-center">
           <img
             src="/logo.png"
-            alt="Radar Político Natal"
+            alt="Radar Político Campinas"
             className="h-24 sm:h-32 md:h-36 w-auto max-w-full object-contain select-none"
           />
         </div>
@@ -162,7 +162,7 @@ export function HomePage() {
             >
               <span className="inline-block w-2 h-2 rounded-full bg-emerald-600" />
               <span className="font-label text-[12.5px] font-semibold text-emerald-950">
-                Somente dados oficiais · SAPL Natal ↗
+                Somente dados oficiais · SAPL Campinas ↗
               </span>
             </a>
             {indexData?.atualizado_em && (
@@ -176,7 +176,7 @@ export function HomePage() {
             id="hero-title"
             className="font-headline text-[34px] sm:text-[44px] lg:text-[48px] leading-[1.08] font-bold tracking-tight text-slate-950 text-balance max-w-4xl"
           >
-            O que os vereadores de Natal fazem na Câmara
+            O que os vereadores de Campinas fazem na Câmara
           </h1>
           <p className="font-body text-[16px] sm:text-[17px] leading-relaxed text-slate-600 text-pretty max-w-3xl">
             Presença nas reuniões, propostas organizadas em linguagem simples, pedidos nos bairros e votos registrados no mandato atual (2025–2028).{' '}
@@ -218,7 +218,7 @@ export function HomePage() {
               >
                 {formatNumber(kpis.sessoes_total)} reuniões oficiais
               </SourceNumber>{' '}
-              da Câmara Municipal de Natal.
+              da Câmara Municipal de Campinas.
             </p>
           </div>
 
@@ -280,7 +280,7 @@ export function HomePage() {
         <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-3">
           <div className="flex flex-col gap-1">
             <span className="font-label text-[11px] font-bold uppercase tracking-[0.12em] text-slate-500">
-              Câmara Municipal de Natal
+              Câmara Municipal de Campinas
             </span>
             <h2 id="vereadores-heading" className="font-headline text-[28px] sm:text-[34px] leading-tight font-bold text-slate-950 flex items-center gap-2.5">
               <Users className="w-6 h-6 text-[#1D63DC] shrink-0" />
@@ -376,7 +376,7 @@ export function HomePage() {
               O que pediram pelo seu bairro ou rua?
             </h2>
             <p className="font-body text-[15px] text-slate-600 max-w-2xl">
-              Pedidos oficiais de obra e manutenção enviados à Prefeitura em 2025 e 2026 citando bairros e ruas de Natal.
+              Pedidos oficiais de obra e manutenção enviados à Prefeitura em 2025 e 2026 citando bairros e ruas de Campinas.
             </p>
           </div>
           {bairroSelecionado !== 'todos' ? (
@@ -415,7 +415,7 @@ export function HomePage() {
               type="search"
               value={bairroBusca}
               onChange={(e) => setBairroBusca(e.target.value)}
-              placeholder="Digite seu bairro ou rua (ex: Ponta Negra, Alecrim, Avenida das Alagoas)..."
+              placeholder="Digite seu bairro ou rua (ex: Cambuí, Ouro Verde, Barão Geraldo, Av. John Boyd Dunlop)..."
               className="w-full bg-transparent border-0 py-2 px-2.5 font-body text-[14.5px] focus:outline-none"
             />
             <button
@@ -438,7 +438,7 @@ export function HomePage() {
                   : 'border-slate-200 bg-white text-slate-600 hover:border-[#1D63DC]'
               }`}
             >
-              Natal inteira
+              Campinas inteira
             </button>
             {bairrosFiltrados.map((b) => (
               <button
@@ -488,7 +488,7 @@ export function HomePage() {
                         <span className="font-mono text-[11.5px] text-slate-500">({item.partido})</span>
                       </Link>
                       <SourceNumber
-                        href={saplLinks.parlamentarPorTipo(item.autor_id, item.id, 5)}
+                        href={saplLinks.parlamentarPorTipo(item.autor_id, item.id, SAPL_TIPO.IND)}
                         title={`Ver pedidos de ${item.nome} no SAPL`}
                         className="font-mono text-[13px] text-[#1D63DC] font-bold"
                         iconClassName="w-3 h-3"
@@ -628,7 +628,7 @@ export function HomePage() {
           <div className="flex flex-col gap-1">
             <h3 className="font-title text-[16px] font-bold text-slate-900">De onde vêm estes números</h3>
             <p className="font-body text-[13.5px] text-slate-600 max-w-3xl leading-relaxed">
-              Todos os dados desta página vêm da API pública do SAPL da Câmara Municipal de Natal. Este site não dá notas, não faz ranking subjetivo e não publica opiniões: apenas organiza os registros oficiais em linguagem simples, com link direto para a fonte em cada número.
+              Todos os dados desta página vêm da API pública do SAPL da Câmara Municipal de Campinas. Este site não dá notas, não faz ranking subjetivo e não publica opiniões: apenas organiza os registros oficiais em linguagem simples, com link direto para a fonte em cada número.
             </p>
           </div>
         </div>

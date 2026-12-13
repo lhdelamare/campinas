@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
 """
-Processador oficial de dados do Radar Natal (Observatório Cívico de Natal-RN).
+Processador oficial de dados do Radar Campinas (Observatório Cívico de Campinas-SP).
 Transforma os arquivos brutos baixados do SAPL (data/sapl/) em JSONs leves,
-estruturados e 100% fiéis aos dados oficiais em public/data/gestoes/leg-20/.
+estruturados e 100% fiéis aos dados oficiais em public/data/gestoes/leg-19/.
 Classifica TODAS as propostas em 5 grupos simples com a mesma regra para todos os vereadores.
 """
 
+import html
 import json
 import re
 import unicodedata
@@ -16,7 +17,12 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 RAW_DIR = ROOT / "data" / "sapl"
 PUBLIC_DATA_DIR = ROOT / "public" / "data"
-GESTAO_ID = "leg-20"
+GESTAO_ID = "leg-19"
+LEGISLATURA_ID = 19
+LEGISLATURA_NUM = 19
+SAPL_BASE = "https://sapl.campinas.sp.leg.br"
+PORTAL_CAMARA = "https://www.campinas.sp.leg.br/"
+
 OUT_DIR = PUBLIC_DATA_DIR / "gestoes" / GESTAO_ID
 GRUPOS_DIR = OUT_DIR / "grupos"
 OUT_DIR.mkdir(parents=True, exist_ok=True)
@@ -27,93 +33,180 @@ GRUPOS_DEFINICAO = [
     {
         "slug": "melhorias_bairros",
         "titulo": "Pedidos de melhoria nos bairros",
-        "resumo": "Pedidos enviados à Prefeitura para obras, manutenção e serviços em ruas, praças, escolas e postos de saúde.",
-        "regra": "Requerimentos e indicações que solicitam serviços físicos ou manutenção urbana (asfalto, tapa-buraco, iluminação/LED, limpeza, poda, drenagem, bueiros, lombadas, sinalização, ônibus, água/esgoto, praças, quadras, escolas, creches, UBS ou ofícios a SEINFRA, SEMSUR, URBANA, STTU, CAERN, SMS, SME, SEMDES e SEL).",
-        "url_sapl": "https://sapl.natal.rn.leg.br/materia/pesquisar-materia?tipo=5",
+        "resumo": "Pedidos enviados à Prefeitura para obras, manutenção e serviços em ruas, praças, escolas e centros de saúde.",
+        "regra": "Indicações (IND) e requerimentos que solicitam serviços físicos ou manutenção urbana (asfalto, tapa-buraco, iluminação/LED, limpeza, poda, roçagem, drenagem, bueiros, lombadas, sinalização, ônibus, água/esgoto, praças, quadras, escolas, creches, centros de saúde ou serviços junto a EMDEC, SANASA, CPFL, SETEC, SEINFRA, SMS, SME e Guarda Municipal).",
+        "url_sapl": f"{SAPL_BASE}/materia/pesquisar-materia?tipo=9",
     },
     {
         "slug": "perguntas_cobrancas",
         "titulo": "Perguntas e cobranças",
-        "resumo": "Pedidos de informação, esclarecimentos, audiências públicas, fiscalização, cobranças administrativas e moções de repúdio.",
-        "regra": "Moções de repúdio ou protesto; requerimentos que pedem informações, esclarecimentos, cópias de documentos, relatórios, prestação de contas, cronogramas, audiências públicas, sessões populares, concursos públicos, convocação ou fiscalização; e indicações gerais ao Executivo sem endereço físico de obra.",
-        "url_sapl": "https://sapl.natal.rn.leg.br/materia/pesquisar-materia?tipo=5",
+        "resumo": "Pedidos de informação, esclarecimentos, audiências públicas, fiscalização, cobranças administrativas e moções de repúdio ou apelo.",
+        "regra": "Moções de repúdio, protesto ou apelo; requerimentos que pedem informações, esclarecimentos, cópias de documentos, relatórios, prestação de contas, cronogramas, audiências públicas, concursos públicos, convocação ou fiscalização; e indicações gerais ao Executivo sem serviço físico em endereço específico.",
+        "url_sapl": f"{SAPL_BASE}/materia/pesquisar-materia?tipo=4",
     },
     {
         "slug": "homenagens",
         "titulo": "Homenagens",
-        "resumo": "Parabéns, aplausos, pesar, títulos de cidadão, comendas, nomes de rua ou prédio público e datas comemorativas.",
-        "regra": "Verificado primeiro para todos os tipos (inclusive Projetos de Lei e Requerimentos): inclui moções de aplauso, congratulações, louvor ou pesar; títulos de cidadão natalense; comendas e medalhas; sessões solenes; textos que dão nome a rua, praça, escola ou prédio público; e textos que criam dia, semana ou mês comemorativo no calendário oficial.",
-        "url_sapl": "https://sapl.natal.rn.leg.br/materia/pesquisar-materia?tipo=8",
+        "resumo": "Parabéns, aplausos, pesar, títulos de cidadão campineiro, diplomas de mérito, medalhas, nomes de rua ou praça e datas comemorativas.",
+        "regra": "Verificado primeiro para todos os tipos (inclusive Projetos de Lei, Decretos Legislativos e Requerimentos): inclui moções e votos de aplauso, congratulações, louvor ou pesar; títulos de cidadão campineiro; diplomas de mérito e medalhas; sessões solenes; textos que dão nome a rua, praça, sistema de lazer, escola ou prédio público; e textos que criam dia, semana ou mês comemorativo no calendário oficial.",
+        "url_sapl": f"{SAPL_BASE}/materia/pesquisar-materia?tipo=8",
     },
     {
         "slug": "propostas_lei",
         "titulo": "Propostas de lei",
         "resumo": "Projetos que criam ou alteram leis e regras oficiais para a cidade (já descontadas as homenagens).",
-        "regra": "Projetos de Lei (PL), Projetos de Lei Complementar (PLC), Propostas de Emenda à Lei Orgânica (PELO), Substitutivos (PLSUB), Projetos de Decreto Legislativo (PDL) e Projetos de Resolução (PR) que não foram enquadrados como homenagem na etapa anterior.",
-        "url_sapl": "https://sapl.natal.rn.leg.br/materia/pesquisar-materia?tipo=1",
+        "regra": "Projetos de Lei Ordinária (PLO), Projetos de Lei Complementar (PLC), Propostas de Emenda à Lei Orgânica (PELOM), Substitutivos (SUBST), Projetos de Decreto Legislativo (PDL) e Projetos de Resolução (PRE) que não foram enquadrados como homenagem na etapa anterior.",
+        "url_sapl": f"{SAPL_BASE}/materia/pesquisar-materia?tipo=1",
     },
     {
         "slug": "outros",
         "titulo": "Outros",
-        "resumo": "Emendas ao orçamento ou a projetos, pareceres de comissões, processos/vetos, frentes parlamentares e atos internos.",
-        "regra": "Todo registro oficial que não entra nos 4 grupos acima: emendas orçamentárias, impositivas, ao PPA e a projetos de lei; pareceres técnicos de comissões (PRC); processos e vetos (PROC); recursos (REC); e pedidos internos de criação ou reabertura de frentes parlamentares.",
-        "url_sapl": "https://sapl.natal.rn.leg.br/materia/pesquisar-materia",
+        "resumo": "Emendas ao orçamento ou a projetos, atas de reuniões, protocolados, recursos, frentes parlamentares e atos internos.",
+        "regra": "Todo registro oficial que não entra nos 4 grupos acima: emendas parlamentares e impositivas (EMEND, EMIMP e variações), atas de reuniões, protocolados (PPREF/PRTCM), ofícios, recursos, requerimentos regimentais internos e criação de frentes ou comissões especiais.",
+        "url_sapl": f"{SAPL_BASE}/materia/pesquisar-materia",
     },
 ]
 
-# Bairros oficiais de Natal-RN (36 bairros oficiais + conjuntos muito citados)
-BAIRROS_NATAL = [
-    "Ponta Negra", "Alecrim", "Lagoa Nova", "Tirol", "Petrópolis", "Ribeira",
-    "Rocas", "Santos Reis", "Praia do Meio", "Areia Preta", "Mãe Luíza",
-    "Cidade Alta", "Barro Vermelho", "Lagoa Seca", "Quintas", "Dix-Sept Rosado",
-    "Bom Pastor", "Nossa Senhora de Nazaré", "Nordeste", "Cidade Nova",
-    "Felipe Camarão", "Guarapes", "Planalto", "Cidade da Esperança",
-    "Candelária", "Capim Macio", "Neópolis", "Pitimbu", "Nova Descoberta",
-    "Igapó", "Potengi", "Nossa Senhora da Apresentação", "Pajuçara",
-    "Lagoa Azul", "Redinha", "Salinas",
-    "Parque dos Coqueiros", "Soledade", "Panatis", "Gramoré", "Cidade Satélite",
-    "Nova Natal", "Santarem", "Santarém", "Vila de Ponta Negra", "Pirangi",
-    "Mirassol", "Morro Branco", "Jiqui", "San Vale",
+# Principais bairros, distritos e regiões de Campinas-SP
+BAIRROS_CAMPINAS = [
+    # Distritos e grandes regiões
+    "Barão Geraldo", "Sousas", "Joaquim Egídio", "Nova Aparecida", "Campo Grande", "Ouro Verde",
+    "Distrito Industrial", "Cidade Universitária",
+    # Região Central e entorno
+    "Centro", "Cambuí", "Guanabara", "Jardim Guanabara", "Taquaral", "Parque Taquaral",
+    "Castelo", "Jardim Chapadão", "Botafogo", "Bonfim", "Bosque", "Ponte Preta", "Proença",
+    "Jardim Proença", "Nova Campinas", "Alto da Nova Campinas", "Vila Itapura", "Vila Industrial",
+    "Vila Nova", "Vila Marieta", "Vila João Jorge", "Vila Lemos", "Vila Teixeira", "Vila Brandina",
+    "Vila Georgina", "Vila Orozimbo Maia", "Vila Nogueira", "Vila Costa e Silva", "Vila São Bento",
+    "Vila Castelo Branco", "Vila Pompeia", "Vila Rica", "Vila Perseu Leite de Barros",
+    "Vila Padre Anchieta", "Vila Aeroporto", "Vila União", "Parque Residencial Vila União",
+    "Vila Mimosa", "Vila Real", "Vila Boa Vista", "Vila 31 de Março", "Vila Renascença",
+    "Vila Santana", "Vila Nova Teixeira", "Vila José Iório", "Vila Campos Sales", "Vila Padre Manoel da Nóbrega",
+    # Jardins muito citados
+    "Jardim Florence", "Jardim Florence I", "Jardim Florence II",
+    "Jardim Novo Campos Elíseos", "Jardim Novo Campos Eliseos", "Jardim Campos Elíseos", "Jardim Campos Eliseos",
+    "Jardim Santa Genebra", "Jardim Santa Lúcia", "Jardim Santa Mônica", "Jardim Santa Amália",
+    "Jardim Santa Terezinha", "Jardim Santa Rosa", "Jardim Santa Cândida", "Jardim Santa Eudóxia",
+    "Jardim Santa Marcelina", "Jardim Santa Odila",
+    "Jardim Paraíso de Viracopos", "Jardim Paraiso de Viracopos", "Jardim Planalto de Viracopos",
+    "Jardim Aeronave de Viracopos", "Jardim Aeroporto",
+    "Jardim Yeda", "Jardim Capivari", "Jardim Rossin", "Jardim Carlos Lourenço",
+    "Jardim Nova Europa", "Jardim Maria Rosa", "Jardim do Lago", "Jardim do Lago Continuação",
+    "Jardim dos Oliveiras", "Jardim Brasil", "Jardim Eulina", "Jardim Santana",
+    "Jardim Morumbi", "Jardim Tamoio", "Jardim Petrópolis", "Jardim Santo Antônio",
+    "Jardim Andorinhas", "Jardim Ipaussurama", "Jardim Amoreiras", "Jardim do Trevo",
+    "Jardim São Gabriel", "Jardim Esmeraldina", "Jardim São Vicente", "Jardim São Pedro",
+    "Jardim Itatinga", "Jardim Londres", "Jardim Garcia", "Jardim Aurélia", "Jardim Miranda",
+    "Jardim Bela Vista", "Jardim Nossa Senhora Auxiliadora", "Jardim Conceição",
+    "Jardim Boa Esperança", "Jardim Campineiro", "Jardim São Marcos", "Jardim Marisa",
+    "Jardim Fernanda", "Jardim São José", "Jardim São Cristóvão", "Jardim Profilurb",
+    "Jardim Nova Mercedes", "Jardim Bassoli", "Jardim Lisa", "Jardim Maracanã",
+    "Jardim Novo Maracanã", "Jardim das Bandeiras", "Jardim Primavera", "Jardim Paulicéia",
+    "Jardim Pacaembu", "Jardim Paranapanema", "Jardim das Paineiras", "Jardim Flamboyant",
+    "Jardim Guarani", "Jardim Madalena", "Jardim Magnólia", "Jardim San Diego",
+    "Jardim São Fernando", "Jardim São Quirino", "Jardim Amazonas", "Jardim América",
+    "Jardim Nova América", "Jardim Itatiaia", "Jardim Leonor", "Jardim Miriam",
+    "Jardim Nilópolis", "Jardim Nova Espírito Santo", "Jardim Ouro Branco",
+    "Jardim Palmeiras", "Jardim Paraíso", "Jardim Planalto", "Jardim Regina",
+    "Jardim São Domingos", "Jardim São Gonçalo", "Jardim São Paulo", "Jardim Sul",
+    "Jardim Vista Alegre", "Jardim Shangai", "Jardim Baronesa", "Jardim Monte Cristo",
+    "Jardim Metonópolis", "Jardim Liliza", "Jardim das Oliveiras", "Jardim Melina",
+    "Jardim Adhemar de Barros", "Jardim Myrian Moreira da Costa", "Jardim Itaiú",
+    # Parques e Conjuntos
+    "Parque Valença", "Parque Valença I", "Parque Valença II", "Parque Valenca", "Parque Valenca I", "Parque Valenca II",
+    "Parque da Figueira", "Parque São Quirino", "Parque Via Norte", "Parque Montreal",
+    "Parque Industrial", "Parque Universitário de Viracopos", "Parque Vista Alegre",
+    "Parque Prado", "Parque Oziel", "Parque das Universidades", "Parque Brasília",
+    "Parque Fazendinha", "Parque Itália", "Parque Jambeiro", "Parque Tropical",
+    "Parque Xangrilá", "Parque Dom Pedro II", "Parque Santa Bárbara", "Parque Shalon",
+    "Parque Telesp", "Parque Anhumas", "Parque Imperador", "Parque das Flores",
+    "Parque Floresta", "Parque São Jorge", "Parque Cidade de Campinas", "Parque dos Jacarandás",
+    "Parque dos Pomares", "Parque Ceasa", "Parque Ecológico", "Parque das Indústrias",
+    "Parque Itajaí", "Parque Itajai", "Parque Jatibaia",
+    # DICs, Satélite Íris, Residenciais e Chácaras
+    "DIC I", "DIC II", "DIC III", "DIC IV", "DIC V", "DIC VI",
+    "Cidade Satélite Íris", "Satélite Íris", "Satélite Íris I", "Satélite Íris II", "Satélite Íris III", "Satélite Íris IV",
+    "Chácara da Barra", "Chácara Primavera", "Chácaras Campos dos Amarais", "Campos dos Amarais",
+    "Mansões Santo Antônio", "Swiss Park", "Real Parque", "San Martin", "Vida Nova",
+    "Residencial Cosmos", "Residencial Sirius", "Residencial São José", "Residencial Parque São Bento",
+    "Residencial Novo Mundo", "Residencial Parque da Fazenda", "Residencial Shangrilá",
+    "Recanto do Sol", "Gramado", "Alphaville", "Guará", "Recanto dos Dourados",
+    "Conjunto Habitacional Padre Anchieta", "Conjunto Habitacional Vida Nova",
+    "Conjunto Habitacional Edivaldo Orsi", "Conjunto Mauro Marcondes",
+    "Costa e Silva", "Flamboyant", "Cura D'Ars", "São Bernardo", "Swift",
 ]
+
+BAIRRO_CANON = {
+    "Jardim Guanabara": "Guanabara",
+    "Jardim Proença": "Proença",
+    "Parque Residencial Vila União": "Vila União",
+    "Jardim Florence I": "Jardim Florence",
+    "Jardim Florence II": "Jardim Florence",
+    "Jardim Novo Campos Eliseos": "Jardim Novo Campos Elíseos",
+    "Jardim Campos Eliseos": "Jardim Campos Elíseos",
+    "Jardim Paraiso de Viracopos": "Jardim Paraíso de Viracopos",
+    "Jardim do Lago Continuação": "Jardim do Lago",
+    "Jardim das Oliveiras": "Jardim dos Oliveiras",
+    "Parque Valença I": "Parque Valença",
+    "Parque Valença II": "Parque Valença",
+    "Parque Valenca": "Parque Valença",
+    "Parque Valenca I": "Parque Valença",
+    "Parque Valenca II": "Parque Valença",
+    "Parque Itajai": "Parque Itajaí",
+    "Satélite Íris": "Cidade Satélite Íris",
+    "Satélite Íris I": "Cidade Satélite Íris",
+    "Satélite Íris II": "Cidade Satélite Íris",
+    "Satélite Íris III": "Cidade Satélite Íris",
+    "Satélite Íris IV": "Cidade Satélite Íris",
+    "Conjunto Habitacional Padre Anchieta": "Vila Padre Anchieta",
+    "Conjunto Habitacional Vida Nova": "Vida Nova",
+    "Chácaras Campos dos Amarais": "Campos dos Amarais",
+    "Flamboyant": "Jardim Flamboyant",
+    "Costa e Silva": "Vila Costa e Silva",
+}
 
 TEMAS_REGRAS = [
     ("infraestrutura", "Ruas, asfalto e bueiros", [
         "asfalto", "paviment", "tapa-buraco", "tapa buraco", "buraco", "calçamento",
         "calcamento", "drenagem", "bueiro", "galeria", "boca de lobo", "recapeamento",
-        "seinfra", "alagamento", "meio-fio", "sarjeta", "lagoa de captação", "lagoa de captacao",
+        "seinfra", "alagamento", "meio-fio", "sarjeta", "motoniveladora", "cascalhamento",
+        "guia e sarjeta", "ponte", "viaduto", "passarela",
     ]),
     ("limpeza", "Limpeza, lixo e poda", [
-        "urbana", "limpeza", "varrição", "varricao", "capinação", "capinacao",
-        "entulho", "lixo", "poda", "árvore", "arvore", "terreno baldio", "meio ambiente",
-        "ambiental", "coleta", "reciclagem", "descarte", "roçagem", "rocagem",
+        "limpeza", "varrição", "varricao", "capinação", "capinacao", "roçagem", "rocagem",
+        "entulho", "lixo", "lixeira", "poda", "árvore", "arvore", "galho", "terreno baldio",
+        "meio ambiente", "ambiental", "coleta", "reciclagem", "descarte", "ecoponto", "mato",
     ]),
     ("iluminacao", "Iluminação e praças", [
-        "semsur", "iluminação", "iluminacao", "luminária", "luminaria", "poste",
+        "iluminação", "iluminacao", "luminária", "luminaria", "poste", "cpfl",
         "lâmpada", "lampada", "led", "praça", "praca", "quadra", "academia ao ar livre",
-        "parque", "cemitério", "cemiterio", "mercado público",
+        "parque", "cemitério", "cemiterio", "setec", "sistema de lazer", "playground",
     ]),
     ("transito", "Trânsito e ônibus", [
-        "sttu", "trânsito", "transito", "lombada", "faixa de pedestre", "semáforo",
-        "semaforo", "sinalização", "sinalizacao", "ônibus", "onibus", "transporte",
-        "ciclovia", "estacionamento", "mobilidade", "abrigo de passageiro", "parada de ônibus",
+        "emdec", "transurc", "brt", "trânsito", "transito", "lombada", "faixa de pedestre",
+        "semáforo", "semaforo", "sinalização", "sinalizacao", "ônibus", "onibus", "transporte",
+        "ciclovia", "estacionamento", "mobilidade", "abrigo", "ponto de parada", "ponto de onibus",
+        "redutor de velocidade", "faixa elevada", "rotatória", "rotatoria",
     ]),
     ("saude", "Saúde", [
-        "saúde", "saude", "ubs", "upa", "hospital", "médico", "medico", "medicamento",
+        "saúde", "saude", "centro de saude", "centro de saúde", "ubs", "upa", "hospital",
+        "mário gatti", "mario gatti", "médico", "medico", "medicamento", "farmácia", "farmacia",
         "vacina", "enferm", "sus", "sms", "caps", "posto de saúde", "exame", "autis",
-        "tea", "saúde mental", "odontol", "dengue",
+        "tea", "saúde mental", "odontol", "dengue", "zoonoses",
     ]),
     ("educacao", "Escolas e creches", [
-        "educação", "educacao", "escola", "creche", "cmei", "professor", "aluno",
-        "estudante", "ensino", "sme", "merenda", "alfabetiz", "universit", "bibliotec",
+        "educação", "educacao", "escola", "creche", "cei ", "cemei", "emei", "emef",
+        "nave-mãe", "nave mae", "professor", "aluno", "estudante", "ensino", "sme",
+        "merenda", "alfabetiz", "universit", "bibliotec",
     ]),
     ("saneamento", "Água e esgoto", [
-        "caern", "água", "agua", "esgoto", "vazamento", "saneamento", "abastecimento",
-        "adutora", "poço", "poco",
+        "sanasa", "água", "agua", "esgoto", "vazamento", "saneamento", "abastecimento",
+        "adutora", "poço", "poco", "córrego", "corrego", "hídrica", "hidrica",
     ]),
     ("seguranca", "Segurança", [
         "guarda municipal", "segurança", "seguranca", "policiamento", "ronda",
         "violência", "violencia", "patrulha", "câmera", "camera", "monitoramento",
-        "defesa civil", "semdes",
+        "defesa civil", "cimcamp",
     ]),
     ("orcamento", "Dinheiro público e impostos", [
         "orçamento", "orcamento", "loa", "ldo", "ppa", "iptu", "iss", "imposto",
@@ -126,29 +219,36 @@ TEMAS_REGRAS = [
         "animal", "animais", "pet", "assistência social", "assistencia social", "habitação",
     ]),
     ("homenagens", "Homenagens e datas", [
-        "título de cidad", "titulo de cidad", "comenda", "medalha", "moção", "mocao",
-        "aplausos", "congratula", "pesar", "dia municipal", "semana municipal",
-        "denominação", "denominacao", "denomina", "homenagem", "honra ao mérito",
+        "título de cidad", "titulo de cidad", "diploma de mérito", "diploma de merito",
+        "comenda", "medalha", "moção", "mocao", "aplausos", "aplauso", "congratula",
+        "pesar", "dia municipal", "semana municipal", "denominação", "denominacao",
+        "denomina", "homenagem", "honra ao mérito",
     ]),
 ]
 
 # Regras determinísticas de classificação dos 5 grupos
 RE_NOME_LOCAL = re.compile(
-    r"\b(denominacao|denomina|passa a denominar|passa a chamar|da o nome|da nome|altera o nome|altera a denominacao)\b.{0,55}\b(rua|avenida|av\.|travessa|praca|quadra|escola|creche|cmei|ubs|unidade|posto|ginasio|estadio|parque|largo|viaduto|ponte|espaco|logradouro|via publica|centro|mercado|complexo|arena|alameda|estrada|conjunto|loteamento|hospital|upa|auditorio|teatro|biblioteca|cemiterio)\b"
+    r"\b(denominacao|denomina|passa a denominar|passa a chamar|da o nome|da nome|altera o nome|altera a denominacao)\b.{0,80}\b(rua|avenida|av\.|travessa|praca|quadra|escola|creche|cmei|cemei|emei|emef|nave-mae|nave mae|ubs|unidade|posto|centro de saude|ginasio|estadio|parque|largo|viaduto|ponte|espaco|logradouro|via publica|sistema de lazer|centro|mercado|complexo|arena|alameda|estrada|conjunto|loteamento|hospital|upa|auditorio|teatro|biblioteca|cemiterio|rotatoria|ciclovia|proprio publico|bem publico)\b"
 )
 RE_NOME_LOCAL_INV = re.compile(
-    r"\b(rua|avenida|travessa|praca|quadra|escola|creche|cmei|ubs|ginasio|parque|viaduto|espaco|logradouro|via publica)\b.{0,45}\b(denominacao|passa a denominar|passa a chamar|recebe o nome|tera o nome)\b"
+    r"\b(rua|avenida|travessa|praca|quadra|escola|creche|cemei|emei|emef|ubs|centro de saude|ginasio|parque|viaduto|espaco|logradouro|via publica|sistema de lazer)\b.{0,50}\b(denominacao|passa a denominar|passa a chamar|recebe o nome|tera o nome)\b"
 )
 RE_DATA_COMEM = re.compile(
     r"\b(dia municipal|semana municipal|mes municipal|ano municipal|calendario oficial|calendario de eventos|inclui no calendario|incluir no calendario|institui o dia|cria o dia|institui a semana|cria a semana|institui o mes|comemorad[oa] anualmente)\b"
 )
 HOMENAGEM_KWS = [
-    "titulo de cidadao", "titulo de cidada", "titulo honorifico", "cidadao natalense", "cidada natalense",
-    "mocao de aplauso", "mocao de congratula", "mocao de louvor", "mocao de pesar", "voto de aplauso",
-    "voto de congratula", "voto de louvor", "voto de pesar", "congratulacoes e aplausos",
-    "aplausos e congratulacoes", "congratulacoes", "pesar pelo falecimento", "condolencias",
+    "titulo de cidadao", "titulo de cidada", "titulo honorifico",
+    "cidadao campineiro", "cidada campineira",
+    "diploma de merito", "diploma de honra", "diploma de ativismo", "concede diploma",
+    "concede medalha", "concede titulo", "concede comenda", "outorga ",
+    "mocao de aplauso", "mocao de congratula", "mocao de louvor", "mocao de pesar",
+    "voto de aplauso", "votos de aplauso", "voto de congratula", "votos de congratula",
+    "voto de louvor", "votos de louvor", "voto de pesar", "votos de pesar",
+    "manifestacao de pesar", "manifestacao de aplauso", "pesar pelo falecimento", "condolencias",
+    "congratulacoes e aplausos", "aplausos e congratulacoes", "congratulacoes",
     "comenda ", "medalha ", "honra ao merito", "homenagem ", "homenagear", "sessao solene",
-    "solenidade em homenagem", "solenidade alusiva", "solenidade do dia", "parabeniza", "felicitacoes",
+    "reuniao solene", "solenidade em homenagem", "solenidade alusiva", "solenidade do dia",
+    "parabeniza", "felicitacoes",
 ]
 PERGUNTA_FORTE_KWS = [
     "informacoes", "informacao sobre", "esclarecimentos", "esclarecimento", "explicacoes",
@@ -157,22 +257,30 @@ PERGUNTA_FORTE_KWS = [
     "cumprimento da lei", "regulamentacao da lei", "concurso publico", "processo seletivo",
     "prorrogacao do concurso", "pagamento de ", "repasse de ", "reajuste ", "justificativa ",
     "motivo pelo qual", "reuniao tecnica", "reuniao para tratar", "licitacao", "quadro de servidores",
-    "repudio", "protesto",
+    "repudio", "repudia", "protesto", "protesta", "apela ", "apelo ",
 ]
 BAIRRO_MELHORIA_KWS = [
     "asfalto", "asfaltica", "paviment", "tapa-buraco", "tapa buraco", "buraco", "calcamento",
     "drenagem", "bueiro", "galeria", "boca de lobo", "recapeamento", "meio-fio", "sarjeta",
-    "limpeza", "varricao", "capinacao", "entulho", "lixo", "poda", "rocagem", "arvore",
-    "iluminacao", "luminaria", "poste", "lampada", "led", "praca", "quadra", "academia ao ar livre",
-    "lombada", "faixa de pedestre", "semaforo", "sinalizacao", "onibus", "abrigo", "parada de onibus",
-    "ciclovia", "transito", "esgoto", "vazamento", "agua potavel", "saneamento", "adutora",
+    "motoniveladora", "cascalhamento", "limpeza", "varricao", "capinacao", "entulho", "lixo",
+    "lixeira", "poda", "rocagem", "arvore", "galho", "mato", "terreno baldio", "ecoponto",
+    "iluminacao", "luminaria", "poste", "lampada", "led", "cpfl", "praca", "quadra",
+    "academia ao ar livre", "playground", "lombada", "faixa de pedestre", "faixa elevada",
+    "semaforo", "sinalizacao", "redutor de velocidade", "rotatoria", "onibus", "abrigo",
+    "parada de onibus", "ponto de parada", "ponto de onibus", "ciclovia", "transito", "emdec",
+    "esgoto", "vazamento", "agua potavel", "saneamento", "adutora", "sanasa", "corrego",
     "reforma", "construcao", "manutencao", "revitalizacao", "recuperacao", "instalacao",
     "implantacao", "substituicao", "reparo", "desobstrucao", "patrolamento", "terraplanagem",
-    "lagoa de captacao", "ronda", "policiamento", "guarda municipal", "camera de seguranca",
-    "ubs", "posto de saude", "escola", "creche", "cmei", "medicamento", "seinfra", "semsur",
-    "urbana", "sttu", "caern", "sel", "sms", "sme", "semdes",
+    "vistoria tecnica", "ronda", "policiamento", "guarda municipal", "camera",
+    "centro de saude", "ubs", "upa", "posto de saude", "escola", "creche", "cemei", "emei",
+    "emef", "nave-mae", "nave mae", "medicamento", "seinfra", "setec", "sms", "sme",
+    "rua ", "avenida ", "av. ", "bairro ", "jardim ", "parque ", "vila ", "dic ",
 ]
-PL_SIGLAS = {"PL", "PLC", "PELO", "PLSUB", "PDL", "PR"}
+PL_SIGLAS = {"PLO", "PL", "PLC", "PELOM", "PELO", "SUBST", "PLSUB", "PDL", "PRE", "PR"}
+EMENDA_SIGLAS = {
+    "EMEND", "EMADI", "EMIMP", "EMMEN", "EMMOD", "EMSUB", "EMSUP", "EIEXE",
+    "EMEMD", "EMPPA", "EImp", "EMDF", "EMDA", "EMSU", "EMDS",
+}
 
 
 def strip_accents(text: str) -> str:
@@ -189,11 +297,16 @@ def norm(text: str) -> str:
 def https_url(url):
     if not url:
         return None
-    return url.replace("http://sapl.natal.rn.leg.br", "https://sapl.natal.rn.leg.br")
+    if url.startswith("/"):
+        return f"{SAPL_BASE}{url}"
+    return url.replace("http://sapl.campinas.sp.leg.br", SAPL_BASE)
 
 
-def load_raw(name: str):
-    with open(RAW_DIR / name, encoding="utf-8") as f:
+def load_raw(name: str, optional: bool = False):
+    path = RAW_DIR / name
+    if optional and not path.exists():
+        return []
+    with open(path, encoding="utf-8") as f:
         return json.load(f)
 
 
@@ -203,73 +316,74 @@ def classificar_grupo(sigla: str, ementa: str) -> str:
     Ordem de prioridade:
       1. homenagens
       2. propostas_lei
-      3. perguntas_cobrancas / melhorias_bairros (para REQ e ID)
+      3. perguntas_cobrancas / melhorias_bairros (para IND, SIGAI e REQ)
       4. outros
     """
     e = norm(ementa)
 
-    # 1. Homenagens (checado antes de PL/REQ porque homenagens aparecem em vários tipos)
-    if sigla == "Moção":
-        return "perguntas_cobrancas" if ("repudio" in e or "protesto" in e) else "homenagens"
+    # 1. Homenagens (checado antes de PL/PDL/REQ porque homenagens aparecem em vários tipos)
+    if sigla in ("MOC", "Moção"):
+        if any(k in e for k in ("repudio", "repudia", "protesto", "protesta", "apela ", "apelo ", "audiencia publica")):
+            return "perguntas_cobrancas"
+        return "homenagens"
 
-    if sigla in ("PL", "PLC", "PDL", "PR", "REQ", "ID", "PLSUB"):
+    if sigla in ("PLO", "PL", "PLC", "PDL", "PRE", "PR", "REQ", "IND", "ID", "SIGAI", "SUBST", "PLSUB"):
         is_hom = (
             any(k in e for k in HOMENAGEM_KWS)
             or bool(RE_NOME_LOCAL.search(e))
             or bool(RE_NOME_LOCAL_INV.search(e))
             or bool(RE_DATA_COMEM.search(e))
         )
-        if is_hom and "repudio" not in e and "protesto" not in e:
+        if is_hom and not any(k in e for k in ("repudio", "repudia", "protesto", "protesta")):
             return "homenagens"
 
     # 2. Propostas de lei (textos com força de lei ou norma municipal, descontadas homenagens)
     if sigla in PL_SIGLAS:
         return "propostas_lei"
 
-    # 3. Requerimentos e Indicações -> Perguntas/cobranças vs Pedidos de melhoria nos bairros
+    # 3. Indicações e Requerimentos -> Pedidos de melhoria nos bairros vs Perguntas/cobranças
+    if sigla in ("IND", "ID", "SIGAI"):
+        if any(k in e for k in BAIRRO_MELHORIA_KWS):
+            return "melhorias_bairros"
+        return "perguntas_cobrancas"
+
     if sigla == "REQ":
-        if "frente parlamentar" in e or "comissao especial" in e:
+        if any(k in e for k in ("frente parlamentar", "comissao especial", "comissao processante", "regime de urgencia", "retirada da tramitacao", "retirada de pauta", "adiamento", "prorrogacao de prazo", "licenca ")):
             return "outros"
         if any(k in e for k in PERGUNTA_FORTE_KWS):
             return "perguntas_cobrancas"
         if any(k in e for k in BAIRRO_MELHORIA_KWS):
             return "melhorias_bairros"
-        if any(k in e for k in ("fiscaliz", "providenc", "cobr", "solicitando", "solicita")):
+        if any(k in e for k in ("fiscaliz", "providenc", "cobr", "solicitando", "solicita", "requer ")):
             return "perguntas_cobrancas"
         return "outros"
 
-    if sigla == "ID":
-        if any(k in e for k in ("rua ", "avenida ", "bairro ", "tapa-buraco", "asfalto", "iluminacao", "lombada", "praca ", "quadra ")):
-            return "melhorias_bairros"
-        return "perguntas_cobrancas"
-
-    # 4. Outros (Emendas, Pareceres de comissões, Processos/Vetos, Recursos)
+    # 4. Outros (Emendas, Atas, Protocolados, Ofícios, Recursos)
     return "outros"
 
 
 BAIRROS_NORM = sorted(
-    [(b, re.compile(r"(?<![a-z0-9])" + re.escape(norm(b)) + r"(?![a-z0-9])")) for b in BAIRROS_NATAL],
+    [(b, re.compile(r"(?<![a-z0-9])" + re.escape(norm(b)) + r"(?![a-z0-9])")) for b in BAIRROS_CAMPINAS],
     key=lambda x: len(x[0]),
     reverse=True,
 )
-BAIRRO_CANON = {"Santarem": "Santarém", "Vila de Ponta Negra": "Ponta Negra"}
 
 STREET_RE = re.compile(
-    r"\b((?:Rua|Avenida|Av\.|Travessa|Tv\.|Alameda|Estrada)\s+[A-ZÁÉÍÓÚÂÊÔÃÕÇ][A-Za-zÁÉÍÓÚÂÊÔÃÕÇáéíóúâêôãõç0-9\.\-\s]{3,52}?)(?=\s*(?:,|\bn[º°\.]|\bno\s+bairro|\bna\s+altura|\bbairro\b|\bconjunto\b|\bconj\.|\bcep\b|\(|\bem\s+frente|\besquina|\bentre\b|\baté\b|\bpróximo|\bproximo|\blocalizad|\bsituad|\bnatal\b|\.|;|$))",
+    r"\b((?:Rua|Avenida|Av\.|Travessa|Tv\.|Alameda|Estrada|Rodovia|Rod\.)\s+[A-ZÁÉÍÓÚÂÊÔÃÕÇ][A-Za-zÁÉÍÓÚÂÊÔÃÕÇáéíóúâêôãõç0-9\.\-\s]{3,55}?)(?=\s*(?:,|–|\s-\s|\bn[º°\.]|\bn[uú]mero|\bno\s+bairro|\bna\s+altura|\bem\s+toda|\bbairro\b|\bconjunto\b|\bconj\.|\bcep\b|\(|\bem\s+frente|\bfrente\s+ao|\besquina|\bentre\b|\baté\b|\bpróximo|\bproximo|\bao\s+lado|\blocalizad|\bsituad|\bcampinas\b|\.|;|$))",
     re.IGNORECASE,
 )
 
 TIPO_PEDIDO_REGRAS = [
-    ("drenagem_bueiro", "Bueiro, boca de lobo e drenagem", ["bueiro", "boca de lobo", "galeria", "drenagem", "alagamento", "lagoa de captacao", "desobstrucao", "sarjeta"]),
-    ("tapa_buraco_asfalto", "Asfalto, calçamento e tapa-buraco", ["tapa-buraco", "tapa buraco", "buraco", "asfalto", "asfaltica", "paviment", "calcamento", "recapeamento", "patrolamento", "terraplanagem", "meio-fio"]),
-    ("limpeza_capinacao", "Limpeza, capinação, lixo e poda", ["limpeza", "varricao", "capinacao", "rocagem", "entulho", "lixo", "poda", "arvore", "urbana", "terreno baldio"]),
-    ("iluminacao", "Iluminação pública e postes", ["iluminacao", "luminaria", "poste", "lampada", "led", "luz ", "semsur"]),
-    ("transito_lombada", "Lombada, faixa e sinalização de trânsito", ["lombada", "faixa de pedestre", "semaforo", "sinalizacao", "transito", "redutor de velocidade", "sttu", "estacionamento"]),
-    ("transporte_onibus", "Ônibus e paradas", ["onibus", "parada de onibus", "abrigo de passageiro", "linha de onibus", "transporte coletivo"]),
-    ("agua_esgoto", "Água, esgoto e vazamento", ["caern", "esgoto", "vazamento", "agua potavel", "saneamento", "adutora"]),
-    ("praca_quadra", "Praças, quadras e áreas de lazer", ["praca", "quadra", "academia ao ar livre", "parque", "campo de futebol", "areninha", "parquinho"]),
-    ("saude_ubs", "Posto de saúde e atendimento", ["ubs", "upa", "posto de saude", "unidade de saude", "medicamento", "hospital", "medico", "dentista"]),
-    ("escola_creche", "Escolas e creches", ["escola", "creche", "cmei", "sala de aula", "merenda"]),
+    ("drenagem_bueiro", "Bueiro, boca de lobo e drenagem", ["bueiro", "boca de lobo", "galeria", "drenagem", "alagamento", "desobstrucao", "sarjeta", "corrego"]),
+    ("tapa_buraco_asfalto", "Asfalto, calçamento e tapa-buraco", ["tapa-buraco", "tapa buraco", "buraco", "asfalto", "asfaltica", "paviment", "calcamento", "recapeamento", "patrolamento", "terraplanagem", "motoniveladora", "cascalhamento", "meio-fio"]),
+    ("limpeza_capinacao", "Limpeza, capinação, lixo e poda", ["limpeza", "varricao", "capinacao", "rocagem", "entulho", "lixo", "lixeira", "poda", "arvore", "galho", "mato", "terreno baldio", "ecoponto"]),
+    ("iluminacao", "Iluminação pública e postes", ["iluminacao", "luminaria", "poste", "lampada", "led", "luz ", "cpfl"]),
+    ("transito_lombada", "Lombada, faixa e sinalização de trânsito", ["lombada", "faixa de pedestre", "faixa elevada", "semaforo", "sinalizacao", "transito", "redutor de velocidade", "emdec", "estacionamento", "rotatoria"]),
+    ("transporte_onibus", "Ônibus e paradas", ["onibus", "parada de onibus", "ponto de parada", "ponto de onibus", "abrigo", "linha de onibus", "transporte coletivo", "transporte publico", "brt"]),
+    ("agua_esgoto", "Água, esgoto e vazamento", ["sanasa", "esgoto", "vazamento", "agua potavel", "saneamento", "adutora"]),
+    ("praca_quadra", "Praças, quadras e áreas de lazer", ["praca", "quadra", "academia ao ar livre", "parque", "campo de futebol", "playground", "parquinho", "sistema de lazer"]),
+    ("saude_ubs", "Centro de saúde e atendimento", ["centro de saude", "ubs", "upa", "posto de saude", "unidade de saude", "medicamento", "hospital", "mario gatti", "medico", "dentista"]),
+    ("escola_creche", "Escolas e creches", ["escola", "creche", "cemei", "emei", "emef", "nave-mae", "nave mae", "sala de aula", "merenda"]),
     ("seguranca_ronda", "Ronda e segurança", ["ronda", "policiamento", "guarda municipal", "camera", "monitoramento"]),
 ]
 
@@ -284,11 +398,26 @@ def detect_tipo_pedido(ementa: str):
 
 def pick_best_street_display(names: list):
     counts = Counter(names)
-    # Prefere a grafia mais frequente; em empate, prefere a que tem acentuação (ex: Caicós > Caicos)
-    return max(
+    best = max(
         counts.keys(),
         key=lambda s: (counts[s], any(ord(c) > 127 for c in s), len(s)),
     )
+    # Converte strings em MAIÚSCULAS (inclusive após "Avenida "/"Travessa ") para Title Case legível
+    parts = best.split()
+    rest = " ".join(parts[1:]) if len(parts) > 1 else best
+    if best.isupper() or (rest and rest.isupper()):
+        minor = {"da", "de", "do", "das", "dos", "e", "em", "na", "no", "a", "o"}
+        words = best.lower().split()
+        titled = []
+        for idx, w in enumerate(words):
+            if idx > 0 and w in minor:
+                titled.append(w)
+            elif re.match(r"^[ivx]+$", w) and idx > 0:
+                titled.append(w.upper())
+            else:
+                titled.append(w.capitalize())
+        return " ".join(titled)
+    return best
 
 
 def detect_bairro(ementa: str):
@@ -303,19 +432,20 @@ def detect_rua(ementa: str):
     m = STREET_RE.search(ementa or "")
     if not m:
         return None
-    rua = re.sub(r"\s+", " ", m.group(1)).strip(" ,.-;:")
+    rua = re.sub(r"\s+", " ", m.group(1)).strip(" ,.-;:–")
     rua = re.sub(r"^Av\.?\s+", "Avenida ", rua, flags=re.IGNORECASE)
     rua = re.sub(r"^Tv\.?\s+", "Travessa ", rua, flags=re.IGNORECASE)
-    if len(rua) < 7 or len(rua) > 55:
+    rua = re.sub(r"^Rod\.?\s+", "Rodovia ", rua, flags=re.IGNORECASE)
+    if len(rua) < 7 or len(rua) > 58:
         return None
-    if norm(rua) in ("rua principal", "avenida principal", "rua publica", "rua projetada"):
+    if norm(rua) in ("rua principal", "avenida principal", "rua publica", "rua projetada", "rua sem nome"):
         return None
     return rua
 
 
 def detect_tema(ementa: str, tipo_sigla: str):
     n = norm(ementa)
-    if tipo_sigla in ("Moção", "PDL"):
+    if tipo_sigla in ("MOC", "Moção", "PDL") and any(k in n for k in ("diploma", "medalha", "cidadao", "aplauso", "pesar", "congratula", "homenagem")):
         return "homenagens"
     scores = {}
     for slug, _label, kws in TEMAS_REGRAS:
@@ -328,9 +458,9 @@ def detect_tema(ementa: str, tipo_sigla: str):
     return best[0]
 
 
-def build_councilor_aliases(parlamentares_leg20):
+def build_councilor_aliases(parlamentares_leg):
     aliases = {}
-    for p in parlamentares_leg20:
+    for p in parlamentares_leg:
         pid = p["id"]
         np_norm = norm(p["nome_parlamentar"])
         nc_norm = norm(p.get("nome_completo") or "")
@@ -340,97 +470,10 @@ def build_councilor_aliases(parlamentares_leg20):
         parts = np_norm.split()
         if len(parts) >= 2:
             aliases[" ".join(parts[:2])] = pid
-        if "faustino" in np_norm:
-            for a in ["faustino", "matheus faustino", "mateus faustino"]:
-                aliases[a] = pid
-        elif "brisa" in np_norm:
-            for a in ["brisa", "brisa bracchi", "brisa bracci", "brisa brachi"]:
-                aliases[a] = pid
-        elif "samanda" in np_norm:
-            for a in ["samanda", "samanda alves"]:
-                aliases[a] = pid
-        elif "thabatta" in np_norm:
-            for a in ["thabatta", "thabata", "thabataa", "tabatha", "thabatha", "tabata", "thabatta pimenta", "thabata pimenta", "thabatha pimenta", "thabataa pimennta"]:
-                aliases[a] = pid
-        elif "daniel valenca" in np_norm:
-            aliases["daniel valenca"] = pid
-        elif "daniell rendall" in np_norm:
-            for a in ["daniell rendall", "daniell rendal", "daniel rendall", "daniel rendal", "rendall", "rendal"]:
-                aliases[a] = pid
-        elif "daniel santiago" in np_norm:
-            aliases["daniel santiago"] = pid
-        elif "tony henrique" in np_norm:
-            for a in ["tony henrique", "tony herinque", "tony"]:
-                aliases[a] = pid
-        elif "pedro henrique" in np_norm:
-            for a in ["pedro henrique", "pedro herinque"]:
-                aliases[a] = pid
-        elif "leo souza" in np_norm:
-            for a in ["leo souza", "leo sousa", "leo"]:
-                aliases[a] = pid
-        elif "subtenente eliabe" in np_norm:
-            for a in ["subtenente eliabe", "sub tenente eliabe", "sub tenente eliab", "sub eliabe", "eliabe", "eliab"]:
-                aliases[a] = pid
-        elif "anne lagartixa" in np_norm:
-            for a in ["anne lagartixa", "anne largatixa", "ane lagartixa", "lagartixa", "largatixa", "anne"]:
-                aliases[a] = pid
-        elif "tercio" in np_norm:
-            for a in ["tercio tinoco", "tercio"]:
-                aliases[a] = pid
-        elif "tarcio" in np_norm:
-            for a in ["tarcio de eudiane", "tarcio"]:
-                aliases[a] = pid
-        elif "claudio custodio" in np_norm:
-            aliases["claudio custodio"] = pid
-        elif "cleiton" in np_norm:
-            for a in ["cleiton da policlinica", "cleiton"]:
-                aliases[a] = pid
-        elif "irapoa" in np_norm:
-            for a in ["irapoa nobrega", "irapoa"]:
-                aliases[a] = pid
-        elif "fulvio" in np_norm:
-            for a in ["fulvio saulo", "fulvio"]:
-                aliases[a] = pid
-        elif "eribaldo" in np_norm:
-            for a in ["eribaldo medeiros", "eribaldo"]:
-                aliases[a] = pid
-        elif "eriko" in np_norm:
-            for a in ["eriko jacome", "eriko"]:
-                aliases[a] = pid
-        elif "herberth" in np_norm:
-            for a in ["herberth sena", "herbert sena", "herberth"]:
-                aliases[a] = pid
-        elif "kleber" in np_norm:
-            for a in ["kleber fernandes", "kleber"]:
-                aliases[a] = pid
-        elif "luciano" in np_norm:
-            for a in ["luciano nascimento", "luciano"]:
-                aliases[a] = pid
-        elif "preto aquino" in np_norm:
-            for a in ["preto aquino", "preto"]:
-                aliases[a] = pid
-        elif "robson carvalho" in np_norm:
-            for a in ["robson carvalho", "robson"]:
-                aliases[a] = pid
-        elif "aldo clemente" in np_norm:
-            for a in ["aldo clemente", "aldo"]:
-                aliases[a] = pid
-        elif "camila araujo" in np_norm:
-            for a in ["camila araujo", "camila"]:
-                aliases[a] = pid
-        elif "nina souza" in np_norm:
-            for a in ["nina souza", "nina"]:
-                aliases[a] = pid
-        elif "joao batista" in np_norm:
-            for a in ["joao batista torres", "joao batista"]:
-                aliases[a] = pid
-        elif "chagas catarino" in np_norm:
-            for a in ["chagas catarino", "chagas"]:
-                aliases[a] = pid
     return aliases
 
 
-def parse_observacao_votos(obs: str, n_nao: int, n_abs: int, aliases: dict, presentes_od: set):
+def parse_observacao_votos(obs: str, n_nao: int, n_abs: int, aliases: dict):
     if not obs or (n_nao == 0 and n_abs == 0):
         return [], []
 
@@ -450,48 +493,29 @@ def parse_observacao_votos(obs: str, n_nao: int, n_abs: int, aliases: dict, pres
                 if pid not in found:
                     found.append(pid)
                 used_spans.append(span)
-        if re.search(r"(?<![a-z0-9])daniel(?![a-z0-9])", nseg):
-            daniel_ids = {aliases.get("daniel valenca"), aliases.get("daniel santiago"), aliases.get("daniell rendall")}
-            if not any(pid in daniel_ids for pid in found):
-                dv = aliases.get("daniel valenca")
-                if dv and (dv in presentes_od or "samanda" in nseg or "brisa" in nseg):
-                    found.append(dv)
         return found
 
     contrarios = []
     abstencoes = []
 
-    def is_ignored_clause(text: str) -> bool:
-        nt = norm(text)
-        return any(
-            kw in nt
-            for kw in (
-                "orienta",
-                "aprovado sem as emendas",
-                "sem as emendas",
-                "subscricao",
-                "voto favoravel",
-                "votos favoraveis",
-                "optaram pelo arquivamento",
-            )
-        )
-
     if n_nao > 0 and n_abs == 0:
-        lines = [ln for ln in re.split(r"[\r\n]+", obs) if not is_ignored_clause(ln)]
-        contrarios = find_ids_in_segment(" ".join(lines))
+        contrarios = find_ids_in_segment(obs)
     elif n_abs > 0 and n_nao == 0:
-        lines = [ln for ln in re.split(r"[\r\n]+", obs) if not is_ignored_clause(ln)]
-        abstencoes = find_ids_in_segment(" ".join(lines))
+        abstencoes = find_ids_in_segment(obs)
     else:
-        chunks = re.split(r"[\r\n\.]+|(?=\babsten[cç])|(?=\b(?:votos?\s+)?contr[aá]ri)|(?=\bvotos?\s+n[aã]o\b)", obs, flags=re.IGNORECASE)
+        chunks = re.split(
+            r"[\r\n\.]+|(?=\babsten[cç])|(?=\b(?:votos?\s+)?contr[aá]ri)|(?=\bvotos?\s+n[aã]o\b)",
+            obs,
+            flags=re.IGNORECASE,
+        )
         current_bucket = None
         for ch in chunks:
             nch = norm(ch)
-            if not nch or is_ignored_clause(ch):
+            if not nch:
                 continue
             if "abstenc" in nch or "abstev" in nch:
                 current_bucket = "abs"
-            elif "contrar" in nch or "contrai" in nch or "voto nao" in nch or "votos nao" in nch or "derrubada" in nch:
+            elif "contrar" in nch or "voto nao" in nch or "votos nao" in nch:
                 current_bucket = "nao"
             ids = find_ids_in_segment(ch)
             if current_bucket == "abs":
@@ -510,12 +534,43 @@ def clean_bio(bio: str) -> str:
     if not bio:
         return ""
     text = re.sub(r"<[^>]+>", " ", bio)
+    text = html.unescape(text)
     return re.sub(r"\s+", " ", text).strip()
+
+
+def is_sessao_leg_atual(s: dict) -> bool:
+    if s.get("legislatura_numero") == LEGISLATURA_NUM:
+        return True
+    if s.get("legislatura") == LEGISLATURA_ID:
+        return True
+    return False
+
+
+def get_sessao_tipo_id(s: dict) -> int:
+    if isinstance(s.get("tipo_id"), int):
+        return s["tipo_id"]
+    if isinstance(s.get("tipo"), int):
+        return s["tipo"]
+    return 0
+
+
+def get_sessao_tipo_nome(s: dict, tipos_sessao: dict) -> str:
+    if isinstance(s.get("tipo"), str) and s["tipo"]:
+        return s["tipo"]
+    return tipos_sessao.get(get_sessao_tipo_id(s), {}).get("nome", "Sessão")
+
+
+def get_sessao_titulo(s: dict, tipo_nome: str) -> str:
+    if s.get("__str__"):
+        return s["__str__"]
+    num = s.get("numero")
+    leg = s.get("legislatura") or f"{LEGISLATURA_NUM}ª Legislatura"
+    return f"{num}ª Reunião {tipo_nome} ({leg})"
 
 
 def main():
     now_iso = datetime.now(timezone.utc).astimezone().isoformat(timespec="seconds")
-    print("=== Processando dados oficiais da 20ª Legislatura (Natal-RN) ===", flush=True)
+    print("=== Processando dados oficiais da 19ª Legislatura (Campinas-SP) ===", flush=True)
 
     parlamentares_raw = {x["id"]: x for x in load_raw("parlamentares.json")}
     mandatos = load_raw("mandatos.json")
@@ -527,23 +582,25 @@ def main():
     tipos_materia = {x["id"]: x for x in load_raw("tipos_materia.json")}
     tipos_sessao = {x["id"]: x for x in load_raw("tipos_sessao.json")}
     tipos_res_vot = {x["id"]: x for x in load_raw("tipos_resultado_votacao.json")}
-    tipos_just = {x["id"]: x for x in load_raw("tipos_justificativa.json")}
+    tipos_just = {x["id"]: x for x in load_raw("tipos_justificativa.json", optional=True)}
     comissoes_raw = {x["id"]: x for x in load_raw("comissoes.json")}
     composicoes_com = load_raw("composicoes_comissao.json")
     participacoes_com = load_raw("participacoes_comissao.json")
     sessoes_all = load_raw("sessoes_plenarias.json")
-    justificativas_all = load_raw("justificativas_ausencia.json")
-    pres_sessao_raw = load_raw("presencas_sessao_leg20.json")
-    pres_od_raw = load_raw("presencas_ordem_dia_leg20.json")
+    justificativas_all = load_raw("justificativas_ausencia.json", optional=True)
+    pres_sessao_raw = load_raw("presencas_sessao_leg19.json")
+    pres_od_raw = load_raw("presencas_ordem_dia_leg19.json")
     ordem_dia_raw = load_raw("ordem_dia_2025_2026.json")
     reg_vot_raw = load_raw("registros_votacao_2025_2026.json")
+    votos_nominais_raw = load_raw("votos_parlamentares_2025_2026.json", optional=True)
     mat_2025 = load_raw("materias_2025.json")
     mat_2026 = load_raw("materias_2026.json")
+    mat_extras = load_raw("materias_votadas_extras.json", optional=True)
 
-    mandatos_leg20 = [m for m in mandatos if m["legislatura"] == 5]
-    parl_ids_leg20 = sorted(set(m["parlamentar"] for m in mandatos_leg20))
-    parl_leg20_objs = [parlamentares_raw[pid] for pid in parl_ids_leg20 if pid in parlamentares_raw]
-    aliases = build_councilor_aliases(parl_leg20_objs)
+    mandatos_leg = [m for m in mandatos if m.get("legislatura") == LEGISLATURA_ID]
+    parl_ids_leg = sorted(set(m["parlamentar"] for m in mandatos_leg))
+    parl_leg_objs = [parlamentares_raw[pid] for pid in parl_ids_leg if pid in parlamentares_raw]
+    aliases = build_councilor_aliases(parl_leg_objs)
 
     fil_by_parl = defaultdict(list)
     for f in filiacoes:
@@ -556,16 +613,23 @@ def main():
         p = partidos.get(fs[0]["partido"], {})
         return {"sigla": p.get("sigla", "—"), "nome": p.get("nome", "—")}
 
-    mesas_leg20_ids = {m["id"] for m in mesa_diretora if "20ª" in (m.get("__str__") or "")}
+    # Mesa Diretora atual (biênio 2025-2026 em diante)
+    mesas_atual_ids = {
+        m["id"]
+        for m in mesa_diretora
+        if (m.get("data_inicio") or "") >= "2025-01-01" or "2025" in (m.get("__str__") or "")
+    }
     cargo_mesa_by_parl = {}
     for cm in composicao_mesa:
-        if cm.get("mesa_diretora") in mesas_leg20_ids:
+        if cm.get("mesa_diretora") in mesas_atual_ids:
             s = cm.get("__str__") or ""
-            cargo = s.split(" - ")[0].strip() if " - " in s else "Membro da Mesa"
+            # Em Campinas o formato é "Nome do Parlamentar - Cargo"
+            cargo = s.split(" - ")[-1].strip() if " - " in s else "Membro da Mesa"
             cargo_mesa_by_parl[cm["parlamentar"]] = cargo
 
     comp_atual_ids = {
-        c["id"]: c for c in composicoes_com
+        c["id"]: c
+        for c in composicoes_com
         if "2025" in (c.get("__str__") or "") or "2026" in (c.get("__str__") or "")
     }
     comissoes_by_parl = defaultdict(list)
@@ -582,7 +646,12 @@ def main():
             continue
         seen_com_parl.add(key)
         s = part.get("__str__") or ""
-        cargo = s.split(" - ")[-1].strip() if " - " in s else ("Titular" if part.get("titular") else "Suplente")
+        if " : " in s:
+            cargo = s.split(" : ")[0].strip()
+        elif " - " in s:
+            cargo = s.split(" - ")[-1].strip()
+        else:
+            cargo = "Titular" if part.get("titular") else "Suplente"
         comissoes_by_parl[pid].append({
             "sigla": com_obj.get("sigla", ""),
             "nome": com_obj.get("nome", ""),
@@ -597,10 +666,10 @@ def main():
             autor_to_parl[aid] = a["object_id"]
             parl_to_autor[a["object_id"]] = aid
 
-    # Sessões plenárias da 20ª Legislatura
-    sessoes_leg20 = [s for s in sessoes_all if s.get("legislatura") == 5]
-    sessoes_leg20.sort(key=lambda s: (s.get("data_inicio") or "", s["id"]), reverse=True)
-    sessao_map = {s["id"]: s for s in sessoes_leg20}
+    # Sessões plenárias da 19ª Legislatura
+    sessoes_leg = [s for s in sessoes_all if is_sessao_leg_atual(s)]
+    sessoes_leg.sort(key=lambda s: (s.get("data_inicio") or "", s["id"]), reverse=True)
+    sessao_map = {s["id"]: s for s in sessoes_leg}
 
     ps_by_sess = defaultdict(set)
     for p in pres_sessao_raw:
@@ -619,7 +688,6 @@ def main():
         sid = j.get("sessao_plenaria")
         pid = j.get("parlamentar")
         if sid in sessao_map:
-            # Deduplica múltiplos registros para o mesmo parlamentar na mesma sessão (alinha com Relatório Oficial SAPL)
             if (sid, pid) in seen_just_pair:
                 continue
             seen_just_pair.add((sid, pid))
@@ -636,19 +704,21 @@ def main():
 
     sessoes_out = []
     ord_sids_validas = []
-    for s in sessoes_leg20:
+    for s in sessoes_leg:
         sid = s["id"]
         ps_list = sorted(ps_by_sess.get(sid, set()))
         pod_list = sorted(pod_by_sess.get(sid, set()))
-        tipo_nome = tipos_sessao.get(s["tipo"], {}).get("nome", "Sessão")
+        tipo_id = get_sessao_tipo_id(s)
+        tipo_nome = get_sessao_tipo_nome(s, tipos_sessao)
+        titulo = get_sessao_titulo(s, tipo_nome)
         tem_presenca = len(ps_list) > 0 or len(pod_list) > 0
-        if s["tipo"] == 1 and tem_presenca:
+        if tipo_id == 1 and tem_presenca:
             ord_sids_validas.append(sid)
         sessoes_out.append({
             "id": sid,
             "numero": s["numero"],
             "tipo": tipo_nome,
-            "titulo": s["__str__"],
+            "titulo": titulo,
             "data": s.get("data_inicio"),
             "hora_inicio": s.get("hora_inicio") or "",
             "presentes_sessao": ps_list,
@@ -656,12 +726,21 @@ def main():
             "justificativas": just_by_sess.get(sid, []),
             "ata_pdf": https_url(s.get("upload_ata")),
             "pauta_pdf": https_url(s.get("upload_pauta")),
-            "url_sapl": f"https://sapl.natal.rn.leg.br/sessao/{sid}",
+            "url_sapl": f"{SAPL_BASE}/sessao/{sid}",
         })
 
-    # Matérias (2025 + 2026)
+    # Matérias (2025 + 2026) + extras de anos anteriores votadas em 2025-2026
     todas_mat = mat_2025 + mat_2026
-    mat_by_id = {m["id"]: m for m in todas_mat}
+    mat_by_id = {m["id"]: m for m in mat_extras}
+    for m in todas_mat:
+        mat_by_id[m["id"]] = m
+
+    # Indexa votos nominais por votação (Campinas registra painel individual)
+    votos_nominais_by_vot = defaultdict(list)
+    for vp in votos_nominais_raw:
+        vid = vp.get("votacao")
+        if vid is not None:
+            votos_nominais_by_vot[vid].append(vp)
 
     # Ordem do dia + Votações
     od_map = {o["id"]: o for o in ordem_dia_raw}
@@ -671,7 +750,12 @@ def main():
     abstencao_count = Counter()
     presenca_votacao_count = Counter()
 
-    reg_vot_sorted = sorted(reg_vot_raw, key=lambda r: (r.get("data_hora") or "", r["id"]), reverse=True)
+    def _rv_sort_key(r):
+        od = od_map.get(r.get("ordem"))
+        d_str = (r.get("data_hora") or (od.get("data_ordem") if od else "") or "")
+        return (d_str, r["id"])
+
+    reg_vot_sorted = sorted(reg_vot_raw, key=_rv_sort_key, reverse=True)
     for rv in reg_vot_sorted:
         oid = rv.get("ordem")
         od = od_map.get(oid)
@@ -693,9 +777,9 @@ def main():
             m_pdf = https_url(mat.get("texto_original"))
         else:
             s_str = od.get("__str__") or rv.get("__str__") or ""
-            m_match = re.search(r"-\s+(.+?)\s+em\s+\d+ª", s_str)
-            m_titulo = m_match.group(1).strip() if m_match else f"Matéria #{mid}"
-            m_sigla = "PL" if "Projeto de Lei" in m_titulo else ("PLC" if "Complementar" in m_titulo else "MAT")
+            m_match = re.search(r"^\d+\s*-\s*(.+)$", s_str)
+            m_titulo = m_match.group(1).strip() if m_match else (s_str or f"Matéria #{mid}")
+            m_sigla = "PLO" if "Projeto de Lei" in m_titulo else ("PLC" if "Complementar" in m_titulo else "MAT")
             m_ementa = (od.get("observacao") or "").strip()
             m_autores_ids = []
             m_autores_nomes = []
@@ -710,22 +794,51 @@ def main():
         res_nome = res_info.get("nome", "Registrada")
         res_nat = res_info.get("natureza", "")
 
-        contrarios_ids, abstencoes_ids = parse_observacao_votos(obs, nao, abst, aliases, presentes_od)
+        nom_rows = votos_nominais_by_vot.get(rv["id"], [])
+        votos_sim_ids = []
+        contrarios_ids = []
+        abstencoes_ids = []
+        if nom_rows:
+            for vp in nom_rows:
+                pid = vp.get("parlamentar")
+                if not pid:
+                    continue
+                v_norm = norm(vp.get("voto") or "")
+                if v_norm == "sim":
+                    if pid not in votos_sim_ids:
+                        votos_sim_ids.append(pid)
+                elif v_norm == "nao":
+                    if pid not in contrarios_ids:
+                        contrarios_ids.append(pid)
+                elif "abstenc" in v_norm:
+                    if pid not in abstencoes_ids:
+                        abstencoes_ids.append(pid)
+            votos_sim_ids.sort()
+            contrarios_ids.sort()
+            abstencoes_ids.sort()
+        elif obs:
+            contrarios_ids, abstencoes_ids = parse_observacao_votos(obs, nao, abst, aliases)
+
         for pid in contrarios_ids:
             voto_contrario_count[pid] += 1
         for pid in abstencoes_ids:
             abstencao_count[pid] += 1
-        for pid in presentes_od:
+        # Presença na votação: união de presentes na Ordem do Dia com votantes nominais
+        presentes_efetivos = presentes_od | set(votos_sim_ids) | set(contrarios_ids) | set(abstencoes_ids)
+        for pid in presentes_efetivos:
             presenca_votacao_count[pid] += 1
 
         tema = detect_tema(m_ementa or m_titulo, m_sigla)
-        data_vot = (rv.get("data_hora") or sess.get("data_inicio") or "")[:10]
+        data_vot = (rv.get("data_hora") or od.get("data_ordem") or sess.get("data_inicio") or "")[:10]
+        sess_tipo_nome = get_sessao_tipo_nome(sess, tipos_sessao)
+        sess_titulo = get_sessao_titulo(sess, sess_tipo_nome)
+        tipo_votacao_label = "Nominal" if (nom_rows or od.get("tipo_votacao") == 2) else "Simbólica"
 
         v_obj = {
             "id": rv["id"],
             "data": data_vot,
             "sessao_id": sid,
-            "sessao_titulo": sess["__str__"],
+            "sessao_titulo": sess_titulo,
             "ata_pdf": https_url(sess.get("upload_ata")),
             "materia_id": mid,
             "materia_titulo": m_titulo,
@@ -733,20 +846,21 @@ def main():
             "materia_ementa": m_ementa,
             "materia_autores": m_autores_nomes,
             "materia_autores_parl_ids": m_autores_ids,
-            "materia_url_sapl": f"https://sapl.natal.rn.leg.br/materia/{mid}",
+            "materia_url_sapl": f"{SAPL_BASE}/materia/{mid}",
             "materia_pdf": m_pdf,
             "movimento": (od.get("observacao") or "").strip(),
-            "tipo_votacao": "Simbólica" if od.get("tipo_votacao") == 1 else "Nominal",
+            "tipo_votacao": tipo_votacao_label,
             "resultado": res_nome,
             "natureza": res_nat,
             "sim": sim,
             "nao": nao,
             "abstencoes": abst,
             "observacao": obs,
+            "votos_sim_ids": votos_sim_ids,
             "votos_contrarios_ids": contrarios_ids,
             "abstencoes_ids": abstencoes_ids,
-            "presentes_ordem_dia_ids": sorted(presentes_od),
-            "divergente": (nao > 0 or abst > 0),
+            "presentes_ordem_dia_ids": sorted(presentes_efetivos),
+            "divergente": (nao > 0 or abst > 0 or len(contrarios_ids) > 0 or len(abstencoes_ids) > 0),
             "tema": tema,
         }
         votacoes_out.append(v_obj)
@@ -760,10 +874,7 @@ def main():
             "observacao": obs,
         })
 
-    # Classifica TODAS as 16.891 matérias nos 5 grupos oficiais
-    EMENDA_SIGLAS = {"EMEMD", "EMPPA", "EImp", "EMDF", "EMDA", "EMSU", "EMDS"}
-    PROJETO_SIGLAS_RAW = {"PL", "PLC", "PDL", "PR", "PELO", "PLSUB"}
-
+    # Classifica TODAS as matérias de 2025 e 2026 nos 5 grupos oficiais
     grupos_items = {g["slug"]: [] for g in GRUPOS_DEFINICAO}
     grupos_totais = Counter()
 
@@ -815,15 +926,15 @@ def main():
             st["grupos"][grupo] += 1
             if ano_str in st["por_ano"]:
                 st["por_ano"][ano_str] += 1
-            if sigla in PROJETO_SIGLAS_RAW:
+            if sigla in PL_SIGLAS:
                 st["projetos_lei"] += 1
-            elif sigla == "REQ":
+            elif sigla in ("IND", "ID", "SIGAI"):
                 st["requerimentos"] += 1
             elif sigla in EMENDA_SIGLAS:
                 st["emendas"] += 1
             elif sigla == "PRC":
                 st["pareceres"] += 1
-            elif sigla in ("Moção", "ID"):
+            elif sigla in ("MOC", "Moção", "REQ"):
                 st["mocoes_indicacoes"] += 1
             else:
                 st["outros"] += 1
@@ -842,7 +953,7 @@ def main():
                 rua_counter[r_key] += 1
                 ri = rua_info[r_key]
                 if "display" not in ri:
-                    ri["display"] = rua
+                    ri["display"] = pick_best_street_display([rua])
                 if bairro:
                     ri["bairros"][bairro] += 1
                 ri["temas"][tema] += 1
@@ -858,7 +969,6 @@ def main():
                         "ementa": ementa[:220],
                         "autor": nomes_autores[0] if nomes_autores else "",
                     })
-                # Cruzamento: mesma rua + mesmo tipo de pedido
                 first_pid = parl_autores[0] if parl_autores else None
                 rua_tipo_buckets[(r_key, tipo_ped_slug)].append({
                     "id": m["id"],
@@ -872,16 +982,16 @@ def main():
                     "autor_partido": get_partido(first_pid)["sigla"] if first_pid else "",
                     "ementa": ementa,
                     "pdf": https_url(m.get("texto_original")),
-                    "url_sapl": f"https://sapl.natal.rn.leg.br/materia/{m['id']}",
+                    "url_sapl": f"{SAPL_BASE}/materia/{m['id']}",
                 })
 
         vots = votacoes_por_materia.get(m["id"], [])
         if vots:
             ult_res = vots[0]["resultado"]
             res_low = norm(ult_res)
-            if "aprovad" in res_low or "derrubado" in res_low:
+            if "aprovad" in res_low or "derrubado" in res_low or "procedente" in res_low:
                 situacao = "aprovado"
-            elif "veto mantido" in res_low or "rejeitad" in res_low:
+            elif "veto mantido" in res_low or "rejeitad" in res_low or "improcedente" in res_low:
                 situacao = "rejeitado_vetado"
             else:
                 situacao = "tramitacao" if m.get("em_tramitacao") else "concluido"
@@ -909,38 +1019,34 @@ def main():
             "situacao": situacao,
             "ultima_votacao": vots[0] if vots else None,
             "pdf": https_url(m.get("texto_original")),
-            "url_sapl": f"https://sapl.natal.rn.leg.br/materia/{m['id']}",
+            "url_sapl": f"{SAPL_BASE}/materia/{m['id']}",
         }
         grupos_items[grupo].append(item_out)
 
-    # Perfis dos vereadores (denominadores alinhados 100% com o Relatório Oficial do SAPL)
+    # Perfis dos vereadores (alinhados com o Relatório Oficial de Presenças do SAPL)
     total_ord_validas = len(ord_sids_validas)
     ord_sids_set = set(ord_sids_validas)
     ord_sids_com_od = [sid for sid in ord_sids_validas if len(pod_by_sess.get(sid, set())) > 0]
     total_ord_od = len(ord_sids_com_od)
     ord_por_mes = defaultdict(list)
-    for s in sessoes_leg20:
+    for s in sessoes_leg:
         if s["id"] in ord_sids_set and s.get("data_inicio"):
             ord_por_mes[s["data_inicio"][:7]].append(s["id"])
     meses_ordenados = sorted(ord_por_mes.keys())
     ord_sess_crono = sorted(
-        [s for s in sessoes_leg20 if s["id"] in ord_sids_set],
+        [s for s in sessoes_leg if s["id"] in ord_sids_set],
         key=lambda s: (s.get("data_inicio") or "", s["id"]),
     )
 
     vereadores_out = []
-    for p in parl_leg20_objs:
+    for p in parl_leg_objs:
         pid = p["id"]
-        # Ignora o cadastro duplicado vazio de Chagas Catarino (id 37 tem 0 presenças e 0 matérias; id 6 é o real)
-        if pid == 37:
-            continue
         ativo = bool(p.get("ativo"))
         part = get_partido(pid)
 
         pres_sess_cnt = sum(1 for sid in ord_sids_validas if pid in ps_by_sess[sid])
         pres_od_cnt = sum(1 for sid in ord_sids_com_od if pid in pod_by_sess[sid])
         pres_qualquer_cnt = sum(1 for sid in ord_sids_validas if (pid in ps_by_sess[sid] or pid in pod_by_sess[sid]))
-        # Conta apenas justificativas em sessões ordinárias distintas (bate 100% com Relatório Oficial SAPL)
         just_cnt = len({j["sessao_id"] for j in just_by_parl.get(pid, []) if j["sessao_id"] in ord_sids_set})
         ausencias_cnt = total_ord_validas - pres_qualquer_cnt
 
@@ -987,7 +1093,7 @@ def main():
             "biografia": clean_bio(p.get("biografia") or ""),
             "cargo_mesa": cargo_mesa_by_parl.get(pid),
             "comissoes": comissoes_by_parl.get(pid, []),
-            "url_sapl": f"https://sapl.natal.rn.leg.br/parlamentar/{pid}",
+            "url_sapl": f"{SAPL_BASE}/parlamentar/{pid}",
             "presenca": {
                 "sessoes_total": total_ord_validas,
                 "sessoes_ordem_dia_total": total_ord_od,
@@ -1028,7 +1134,7 @@ def main():
     vereadores_out.sort(key=lambda v: (not v["ativo"], v["nome"]))
 
     bairros_resumo = []
-    for bairro, cnt in bairro_counts.most_common(36):
+    for bairro, cnt in bairro_counts.most_common(60):
         bairros_resumo.append({
             "bairro": bairro,
             "total_pedidos": cnt,
@@ -1050,7 +1156,7 @@ def main():
         if cnt < 4:
             continue
         ri = rua_info[r_key]
-        bairro_princ = ri["bairros"].most_common(1)[0][0] if ri["bairros"] else "Natal"
+        bairro_princ = ri["bairros"].most_common(1)[0][0] if ri["bairros"] else "Campinas"
         tema_princ = ri["temas"].most_common(1)[0][0] if ri["temas"] else "infraestrutura"
         datas = sorted(ri["datas"])
         ruas_recorrentes.append({
@@ -1072,8 +1178,7 @@ def main():
         rua_display = pick_best_street_display([x["rua_raw"] for x in lista])
         bairros_cnt = Counter(x["bairro"] for x in lista if x.get("bairro"))
         bairros_list = [b for b, _ in bairros_cnt.most_common()]
-        bairro_princ = bairros_list[0] if bairros_list else "Natal"
-        # Ordena os pedidos cronologicamente (do mais antigo para o mais recente)
+        bairro_princ = bairros_list[0] if bairros_list else "Campinas"
         lista_ord = sorted(lista, key=lambda x: (x.get("data") or "", x["id"]))
         datas_list = [x["data"] for x in lista_ord if x.get("data")]
         autores_dist = {x["autor_id"] for x in lista_ord if x.get("autor_id")}
@@ -1127,18 +1232,18 @@ def main():
         for slug, label, _ in TEMAS_REGRAS
     ] + [{"slug": "outros", "label": "Outros assuntos", "total_materias": tema_counts_all["outros"], "total_projetos": tema_counts_all["outros"]}]
 
-    datas_sess = sorted(s["data_inicio"] for s in sessoes_leg20 if s.get("data_inicio"))
+    datas_sess = sorted(s["data_inicio"] for s in sessoes_leg if s.get("data_inicio"))
     resumo_out = {
         "gestao": {
             "id": GESTAO_ID,
-            "legislatura_numero": 20,
-            "titulo": "20ª Legislatura (2025–2028)",
+            "legislatura_numero": LEGISLATURA_NUM,
+            "titulo": "19ª Legislatura (2025–2028)",
             "periodo_dados": f"{datas_sess[0]} a {datas_sess[-1]}" if datas_sess else "2025–2026",
             "ultima_sessao": datas_sess[-1] if datas_sess else None,
         },
         "kpis": {
             "vereadores_ativos": len(vereadores_ativos),
-            "sessoes_total": len(sessoes_leg20),
+            "sessoes_total": len(sessoes_leg),
             "sessoes_ordinarias_com_presenca": total_ord_validas,
             "media_presenca_pct": media_presenca,
             "total_materias": len(todas_mat),
@@ -1189,7 +1294,7 @@ def main():
 
     historico.insert(0, {
         "timestamp": now_iso,
-        "sessoes": len(sessoes_leg20),
+        "sessoes": len(sessoes_leg),
         "materias": len(todas_mat),
         "votacoes": len(votacoes_out),
         "divergentes_identificadas": f"{divergentes_com_nome}/{total_divergentes}",
@@ -1198,13 +1303,14 @@ def main():
     metadata_out = {
         "gestao_id": GESTAO_ID,
         "atualizado_em": now_iso,
-        "fonte_oficial": "https://sapl.natal.rn.leg.br/api/",
-        "portal_camara": "https://www.cmnat.rn.gov.br/",
+        "fonte_oficial": f"{SAPL_BASE}/api/",
+        "portal_camara": PORTAL_CAMARA,
         "nota_metodologica": (
-            "100% dados oficiais da API REST do SAPL da Câmara Municipal de Natal. "
+            "100% dados oficiais da API REST do SAPL da Câmara Municipal de Campinas. "
             "Todas as propostas de 2025 e 2026 são classificadas com a mesma regra determinística em 5 grupos "
             "(Pedidos de melhoria nos bairros, Perguntas e cobranças, Homenagens, Propostas de lei e Outros). "
-            "Votações simbólicas exibem placar oficial, observação literal da Câmara e lista de presença na Ordem do Dia."
+            "Votações nominais exibem o voto individual registrado no painel eletrônico do SAPL; votações simbólicas "
+            "exibem o placar oficial e a lista de presença na Ordem do Dia."
         ),
         "regras_grupos": grupos_catalogo,
         "contagens": resumo_out["kpis"],
@@ -1235,22 +1341,23 @@ def main():
     if index_path.exists():
         try:
             old_idx = json.loads(index_path.read_text(encoding="utf-8"))
-            gestoes_existentes = [g for g in old_idx.get("gestoes", []) if g.get("id") != GESTAO_ID]
+            if old_idx.get("cidade") == "Campinas-SP":
+                gestoes_existentes = [g for g in old_idx.get("gestoes", []) if g.get("id") != GESTAO_ID]
         except Exception:
             pass
 
     gestao_atual_entry = {
         "id": GESTAO_ID,
-        "legislatura": 20,
-        "titulo": "20ª Legislatura (2025–2028)",
+        "legislatura": LEGISLATURA_NUM,
+        "titulo": "19ª Legislatura (2025–2028)",
         "atual": True,
         "periodo_dados": resumo_out["gestao"]["periodo_dados"],
         "atualizado_em": now_iso,
         "kpis": resumo_out["kpis"],
     }
     index_out = {
-        "cidade": "Natal-RN",
-        "camara": "Câmara Municipal do Natal",
+        "cidade": "Campinas-SP",
+        "camara": "Câmara Municipal de Campinas",
         "gestao_atual": GESTAO_ID,
         "atualizado_em": now_iso,
         "gestoes": [gestao_atual_entry] + gestoes_existentes,
@@ -1258,12 +1365,6 @@ def main():
     with open(index_path, "w", encoding="utf-8") as f:
         json.dump(index_out, f, ensure_ascii=False, indent=2)
     print(f"[GERADO] {index_path.relative_to(ROOT)}", flush=True)
-
-    # Remove arquivos legados projetos.json / requerimentos.json se existirem para não confundir
-    for legacy in ("projetos.json", "requerimentos.json"):
-        lp = OUT_DIR / legacy
-        if lp.exists():
-            lp.unlink()
 
     print("\nResumo dos 5 grupos (soma exata = total de matérias):")
     for g in grupos_catalogo:

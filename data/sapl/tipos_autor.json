@@ -1,82 +1,72 @@
 [
   {
-    "id": 5,
-    "__str__": "Bancada Parlamentar",
-    "link_detail_backend": "/sistema/autor/tipo/5",
+    "id": 3,
+    "__str__": "Bancada",
     "metadata": {},
-    "descricao": "Bancada Parlamentar",
-    "content_type": 5
-  },
-  {
-    "id": 12,
-    "__str__": "Bloco Parlamentar",
-    "link_detail_backend": "/sistema/autor/tipo/12",
-    "metadata": {},
-    "descricao": "Bloco Parlamentar",
-    "content_type": 124
+    "descricao": "Bancada",
+    "content_type": null
   },
   {
     "id": 11,
-    "__str__": "Chefe do Poder Executivo",
-    "link_detail_backend": "/sistema/autor/tipo/11",
+    "__str__": "Bancada Parlamentar",
     "metadata": {},
-    "descricao": "Chefe do Poder Executivo",
+    "descricao": "Bancada Parlamentar",
+    "content_type": 6
+  },
+  {
+    "id": 8,
+    "__str__": "Bloco Parlamentar",
+    "metadata": {},
+    "descricao": "Bloco Parlamentar",
+    "content_type": 3
+  },
+  {
+    "id": 2,
+    "__str__": "Comissao",
+    "metadata": {},
+    "descricao": "Comissao",
+    "content_type": 4
+  },
+  {
+    "id": 4,
+    "__str__": "Executivo",
+    "metadata": {},
+    "descricao": "Executivo",
     "content_type": null
   },
   {
     "id": 7,
-    "__str__": "Chefe do Poder Executivo",
-    "link_detail_backend": "/sistema/autor/tipo/7",
-    "metadata": {},
-    "descricao": "Chefe do Poder Executivo",
-    "content_type": null
-  },
-  {
-    "id": 3,
-    "__str__": "Comissão",
-    "link_detail_backend": "/sistema/autor/tipo/3",
-    "metadata": {},
-    "descricao": "Comissão",
-    "content_type": 3
-  },
-  {
-    "id": 13,
-    "__str__": "Eleitor",
-    "link_detail_backend": "/sistema/autor/tipo/13",
-    "metadata": {},
-    "descricao": "Eleitor",
-    "content_type": null
-  },
-  {
-    "id": 2,
     "__str__": "Frente Parlamentar",
-    "link_detail_backend": "/sistema/autor/tipo/2",
     "metadata": {},
     "descricao": "Frente Parlamentar",
     "content_type": 2
   },
   {
-    "id": 10,
-    "__str__": "Mesa Diretora",
-    "link_detail_backend": "/sistema/autor/tipo/10",
+    "id": 5,
+    "__str__": "Mesa da Câmara",
     "metadata": {},
-    "descricao": "Mesa Diretora",
+    "descricao": "Mesa da Câmara",
     "content_type": null
   },
   {
-    "id": 4,
-    "__str__": "Órgão",
-    "link_detail_backend": "/sistema/autor/tipo/4",
+    "id": 6,
+    "__str__": "Outros",
     "metadata": {},
-    "descricao": "Órgão",
-    "content_type": 4
+    "descricao": "Outros",
+    "content_type": null
   },
   {
     "id": 1,
     "__str__": "Parlamentar",
-    "link_detail_backend": "/sistema/autor/tipo/1",
     "metadata": {},
     "descricao": "Parlamentar",
     "content_type": 1
+  },
+  {
+    "id": 10,
+    "__str__": "Órgão",
+    "metadata": {},
+    "descricao": "Órgão",
+    "content_type": 5
   }
 ]

@@ -93,7 +93,7 @@ export function VereadoresPage() {
             Mandato atual · 2025–2028
           </span>
           <h1 className="font-headline text-headline-lg-mobile lg:text-headline-lg font-bold tracking-tight text-slate-950">
-            Vereadores de Natal
+            Vereadores de Campinas
           </h1>
           <p className="font-body text-body-lg text-slate-600 max-w-2xl">
             Veja os números oficiais de cada parlamentar. Toque em qualquer número para conferir diretamente no site da

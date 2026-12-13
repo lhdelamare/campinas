@@ -304,7 +304,7 @@ export function VereadorPerfilPage() {
                 Dados oficiais no mandato atual
               </h2>
               <p className="font-body text-body-md text-slate-600">
-                Toque em qualquer número para abrir a fonte oficial no SAPL da Câmara de Natal.
+                Toque em qualquer número para abrir a fonte oficial no SAPL da Câmara de Campinas.
               </p>
             </div>
 
@@ -328,7 +328,7 @@ export function VereadorPerfilPage() {
                       className="font-mono font-bold text-slate-900"
                       iconClassName="w-3 h-3"
                     >
-                      {vereador.presenca.presente_ordem_dia}/{vereador.presenca.sessoes_ordem_dia_total ?? 211}
+                      {vereador.presenca.presente_ordem_dia}/{vereador.presenca.sessoes_ordem_dia_total ?? vereador.presenca.sessoes_total}
                     </SourceNumber>
                   </div>
                   <div>
@@ -364,7 +364,7 @@ export function VereadorPerfilPage() {
 
               <article className="bg-rose-50/50 border border-rose-200/70 rounded-3xl p-5 flex flex-col justify-between gap-2.5">
                 <span className="font-label text-[11px] uppercase tracking-wider text-rose-900/70">
-                  Votos declarados em ata
+                  Votos contra e abstenções
                 </span>
                 <div className="flex flex-wrap items-baseline gap-2">
                   <SourceNumber
@@ -629,7 +629,7 @@ export function VereadorPerfilPage() {
                   className="font-semibold text-slate-900"
                   iconClassName="w-3 h-3"
                 >
-                  {vereador.presenca.presente_ordem_dia}/{vereador.presenca.sessoes_ordem_dia_total ?? 211} (
+                  {vereador.presenca.presente_ordem_dia}/{vereador.presenca.sessoes_ordem_dia_total ?? vereador.presenca.sessoes_total} (
                   {formatPercent(vereador.presenca.taxa_ordem_dia_pct)})
                 </SourceNumber>{' '}
                 · Justificativas cadastradas no SAPL:{' '}
@@ -761,9 +761,9 @@ export function VereadorPerfilPage() {
             <div>
               <h2 className="font-headline text-headline-md font-bold text-slate-950">Como votou</h2>
               <p className="font-body text-body-sm text-slate-600">
-                Na Câmara de Natal, as votações são simbólicas (sem painel individual para voto “Sim”). Mostramos os
-                votos contrários e abstenções registrados oficialmente e se o vereador estava presente na hora da
-                votação.
+                Na Câmara de Campinas, as votações nominais registram no SAPL o voto individual de cada vereador (Sim,
+                Não ou Abstenção). Nas votações simbólicas, exibimos o placar oficial e se o vereador estava presente na
+                Ordem do Dia.
               </p>
             </div>
 

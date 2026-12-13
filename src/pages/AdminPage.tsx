@@ -92,7 +92,7 @@ export function AdminPage() {
     }
   };
 
-  const cronLine = `0 6 * * 1 cd /caminho/para/RadarNatal && python3 scripts/atualizar_dados.py --mode incremental >> logs/cron-sync.log 2>&1`;
+  const cronLine = `0 6 * * 1 cd /caminho/para/RadarCampinas && python3 scripts/atualizar_dados.py --mode incremental >> logs/cron-sync.log 2>&1`;
 
   const copyCron = () => {
     navigator.clipboard?.writeText(cronLine);
@@ -114,7 +114,7 @@ export function AdminPage() {
             Central de Atualização de Dados
           </h1>
           <p className="font-body text-body-lg text-slate-600 max-w-2xl">
-            Dispare coletas oficiais diretamente da API do SAPL da Câmara Municipal de Natal, acompanhe os logs em tempo
+            Dispare coletas oficiais diretamente da API do SAPL da Câmara Municipal de Campinas, acompanhe os logs em tempo
             real e gerencie os snapshots em JSON.
           </p>
         </div>
@@ -192,7 +192,7 @@ export function AdminPage() {
               </div>
               <h3 className="font-headline text-title-lg font-bold text-slate-950">Coleta Completa da Gestão</h3>
               <p className="font-body text-body-sm text-slate-600 leading-relaxed">
-                Rebaixa integralmente todos os dados da 20ª Legislatura (2025 e 2026) na API oficial do SAPL, ideal para
+                Rebaixa integralmente todos os dados da 19ª Legislatura (2025 e 2026) na API oficial do SAPL, ideal para
                 auditorias mensais ou se houve retificação em atas antigas.
               </p>
             </div>
@@ -290,24 +290,24 @@ export function AdminPage() {
           <div className="flex items-center justify-between gap-2">
             <h2 className="font-headline text-title-lg font-bold text-slate-950 flex items-center gap-2">
               <Server className="w-4 h-4 text-slate-600" />
-              Arquivos JSON servidos pelo site (leg-20)
+              Arquivos JSON servidos pelo site (leg-19)
             </h2>
           </div>
 
           <div className="divide-y divide-slate-100">
             {(
               adminStatus?.files ?? [
-                { name: 'resumo.json', sizeKb: 64, updatedAt: metadata?.atualizado_em ?? '', url: '/data/gestoes/leg-20/resumo.json' },
-                { name: 'vereadores.json', sizeKb: 98, updatedAt: metadata?.atualizado_em ?? '', url: '/data/gestoes/leg-20/vereadores.json' },
-                { name: 'sessoes.json', sizeKb: 148, updatedAt: metadata?.atualizado_em ?? '', url: '/data/gestoes/leg-20/sessoes.json' },
-                { name: 'votacoes.json', sizeKb: 2026, updatedAt: metadata?.atualizado_em ?? '', url: '/data/gestoes/leg-20/votacoes.json' },
-                { name: 'pedidos_repetidos.json', sizeKb: 1380, updatedAt: metadata?.atualizado_em ?? '', url: '/data/gestoes/leg-20/pedidos_repetidos.json' },
-                { name: 'grupos/melhorias_bairros.json', sizeKb: 5765, updatedAt: metadata?.atualizado_em ?? '', url: '/data/gestoes/leg-20/grupos/melhorias_bairros.json' },
-                { name: 'grupos/perguntas_cobrancas.json', sizeKb: 457, updatedAt: metadata?.atualizado_em ?? '', url: '/data/gestoes/leg-20/grupos/perguntas_cobrancas.json' },
-                { name: 'grupos/homenagens.json', sizeKb: 541, updatedAt: metadata?.atualizado_em ?? '', url: '/data/gestoes/leg-20/grupos/homenagens.json' },
-                { name: 'grupos/propostas_lei.json', sizeKb: 1305, updatedAt: metadata?.atualizado_em ?? '', url: '/data/gestoes/leg-20/grupos/propostas_lei.json' },
-                { name: 'grupos/outros.json', sizeKb: 4830, updatedAt: metadata?.atualizado_em ?? '', url: '/data/gestoes/leg-20/grupos/outros.json' },
-                { name: 'metadata.json', sizeKb: 1, updatedAt: metadata?.atualizado_em ?? '', url: '/data/gestoes/leg-20/metadata.json' },
+                { name: 'resumo.json', sizeKb: 64, updatedAt: metadata?.atualizado_em ?? '', url: '/data/gestoes/leg-19/resumo.json' },
+                { name: 'vereadores.json', sizeKb: 98, updatedAt: metadata?.atualizado_em ?? '', url: '/data/gestoes/leg-19/vereadores.json' },
+                { name: 'sessoes.json', sizeKb: 148, updatedAt: metadata?.atualizado_em ?? '', url: '/data/gestoes/leg-19/sessoes.json' },
+                { name: 'votacoes.json', sizeKb: 2026, updatedAt: metadata?.atualizado_em ?? '', url: '/data/gestoes/leg-19/votacoes.json' },
+                { name: 'pedidos_repetidos.json', sizeKb: 1380, updatedAt: metadata?.atualizado_em ?? '', url: '/data/gestoes/leg-19/pedidos_repetidos.json' },
+                { name: 'grupos/melhorias_bairros.json', sizeKb: 5765, updatedAt: metadata?.atualizado_em ?? '', url: '/data/gestoes/leg-19/grupos/melhorias_bairros.json' },
+                { name: 'grupos/perguntas_cobrancas.json', sizeKb: 457, updatedAt: metadata?.atualizado_em ?? '', url: '/data/gestoes/leg-19/grupos/perguntas_cobrancas.json' },
+                { name: 'grupos/homenagens.json', sizeKb: 541, updatedAt: metadata?.atualizado_em ?? '', url: '/data/gestoes/leg-19/grupos/homenagens.json' },
+                { name: 'grupos/propostas_lei.json', sizeKb: 1305, updatedAt: metadata?.atualizado_em ?? '', url: '/data/gestoes/leg-19/grupos/propostas_lei.json' },
+                { name: 'grupos/outros.json', sizeKb: 4830, updatedAt: metadata?.atualizado_em ?? '', url: '/data/gestoes/leg-19/grupos/outros.json' },
+                { name: 'metadata.json', sizeKb: 1, updatedAt: metadata?.atualizado_em ?? '', url: '/data/gestoes/leg-19/metadata.json' },
               ]
             ).map((f) => (
               <div key={f.name} className="py-2.5 flex flex-wrap items-center justify-between gap-2">
@@ -346,7 +346,7 @@ export function AdminPage() {
             <p className="font-body text-body-sm text-slate-600 leading-relaxed">
               Os dados ficam versionados por legislatura em{' '}
               <code className="font-mono text-[12px] bg-slate-100 px-1.5 py-0.5 rounded">public/data/gestoes/</code>. Na
-              próxima gestão (21ª Legislatura, 2029–2032), a 20ª permanece preservada para comparativos.
+              próxima gestão (20ª Legislatura, 2029–2032), a 19ª permanece preservada para comparativos.
             </p>
             <div className="flex flex-col gap-2 pt-1">
               {(indexData?.gestoes ?? []).map((g) => (
@@ -420,7 +420,7 @@ export function AdminPage() {
             </code>
           </span>
           <a
-            href="https://sapl.natal.rn.leg.br/api/schema/swagger-ui/"
+            href="https://sapl.campinas.sp.leg.br/api/schema/swagger-ui/"
             target="_blank"
             rel="noreferrer"
             className="inline-flex items-center gap-1 font-label text-label-sm font-semibold text-blue-700 hover:underline"

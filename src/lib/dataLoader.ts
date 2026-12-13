@@ -10,7 +10,7 @@ import type {
   Votacao,
 } from '../types/dados';
 
-const GESTAO_ATUAL = 'leg-20';
+const GESTAO_ATUAL = 'leg-19';
 const cache = new Map<string, Promise<unknown>>();
 let cacheVersion = 0;
 

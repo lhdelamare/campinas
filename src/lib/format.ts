@@ -72,23 +72,38 @@ export function temaLabel(slug: string): string {
 export function tipoSimples(sigla: string): { label: string; explicacao: string } {
   switch (sigla) {
     case 'PL':
+    case 'PLO':
     case 'PLC':
     case 'PELO':
+    case 'PELOM':
     case 'PLSUB':
+    case 'SUBST':
       return { label: 'Proposta de lei', explicacao: 'Texto que pode virar lei na cidade' };
     case 'PDL':
     case 'PR':
+    case 'PRE':
       return { label: 'Decreto / Regra interna', explicacao: 'Decisão da Câmara ou título oficial' };
-    case 'REQ':
-      return { label: 'Pedido para o bairro', explicacao: 'Pedido oficial enviado à Prefeitura' };
+    case 'IND':
     case 'ID':
-      return { label: 'Sugestão à Prefeitura', explicacao: 'Sugestão formal de serviço ou obra' };
+    case 'SIGAI':
+      return { label: 'Indicação (pedido de serviço)', explicacao: 'Pedido oficial enviado à Prefeitura' };
+    case 'REQ':
+      return { label: 'Requerimento', explicacao: 'Pedido de informação, audiência, voto ou providência' };
+    case 'MOC':
     case 'Moção':
-      return { label: 'Homenagem ou nota', explicacao: 'Voto de aplauso, pesar ou repúdio' };
+      return { label: 'Moção', explicacao: 'Manifestação formal de apoio, aplauso, pesar ou repúdio' };
     case 'EMEMD':
     case 'EMPPA':
     case 'EImp':
+    case 'EMIMP':
+    case 'EIEXE':
       return { label: 'Mudança no orçamento', explicacao: 'Indica onde aplicar recursos da cidade' };
+    case 'EMEND':
+    case 'EMADI':
+    case 'EMMOD':
+    case 'EMSUB':
+    case 'EMSUP':
+    case 'EMMEN':
     case 'EMDF':
     case 'EMDA':
     case 'EMSU':

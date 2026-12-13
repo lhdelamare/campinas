@@ -45,7 +45,7 @@ const syncState = {
 let activeProc = null;
 
 function listDataFiles() {
-  const dir = path.join(PUBLIC_DATA_DIR, 'gestoes', 'leg-20');
+  const dir = path.join(PUBLIC_DATA_DIR, 'gestoes', 'leg-19');
   if (!fs.existsSync(dir)) return [];
   const results = [];
   for (const name of fs.readdirSync(dir)) {
@@ -56,7 +56,7 @@ function listDataFiles() {
         name,
         sizeKb: Math.round((st.size / 1024) * 10) / 10,
         updatedAt: st.mtime.toISOString(),
-        url: `/data/gestoes/leg-20/${name}`,
+        url: `/data/gestoes/leg-19/${name}`,
       });
     }
   }
@@ -69,7 +69,7 @@ function listDataFiles() {
         name: `grupos/${name}`,
         sizeKb: Math.round((st.size / 1024) * 10) / 10,
         updatedAt: st.mtime.toISOString(),
-        url: `/data/gestoes/leg-20/grupos/${name}`,
+        url: `/data/gestoes/leg-19/grupos/${name}`,
       });
     }
   }
@@ -171,7 +171,7 @@ const server = http.createServer((req, res) => {
 
   // API Admin: status
   if (pathname === '/api/admin/status') {
-    const metaPath = path.join(PUBLIC_DATA_DIR, 'gestoes', 'leg-20', 'metadata.json');
+    const metaPath = path.join(PUBLIC_DATA_DIR, 'gestoes', 'leg-19', 'metadata.json');
     let metadata = null;
     if (fs.existsSync(metaPath)) {
       try {
@@ -272,7 +272,7 @@ const server = http.createServer((req, res) => {
     return;
   }
 
-  // Dados JSON servidos direto de public/data (reflete atualizações do /admin-natal e cron sem rebuild)
+  // Dados JSON servidos direto de public/data (reflete atualizações do /admin-campinas e cron sem rebuild)
   if (pathname.startsWith('/data/')) {
     const rel = pathname.slice('/data/'.length);
     const dataFile = safeResolve(PUBLIC_DATA_DIR, rel);
@@ -304,11 +304,11 @@ const server = http.createServer((req, res) => {
 });
 
 server.listen(PORT, HOST, () => {
-  console.log(`[Radar Natal] Servidor ativo em http://${HOST}:${PORT}`);
+  console.log(`[Radar Campinas] Servidor ativo em http://${HOST}:${PORT}`);
 });
 
 function shutdown(signal) {
-  console.log(`[Radar Natal] Recebido ${signal}, encerrando...`);
+  console.log(`[Radar Campinas] Recebido ${signal}, encerrando...`);
   server.close(() => process.exit(0));
   setTimeout(() => process.exit(0), 5000).unref();
 }

@@ -1,1272 +1,1748 @@
 [
   {
-    "id": 37,
-    "__str__": "Adão Eridan - PR - PARTIDO DA REPÚBLICA",
-    "link_detail_backend": "/parlamentar/filiacao/37",
+    "id": 152,
+    "__str__": "Ailton da Farmácia - PSB - Partido Socialista Brasileiro",
     "metadata": {},
-    "data": "2000-01-01",
+    "data": "2020-03-31",
     "data_desfiliacao": null,
-    "parlamentar": 42,
-    "partido": 27
-  },
-  {
-    "id": 87,
-    "__str__": "Aldo Clemente - PSDB - PARTIDO DA SOCIAL DEMOCRACIA BRASILEIRA",
-    "link_detail_backend": "/parlamentar/filiacao/87",
-    "metadata": {},
-    "data": "2022-04-26",
-    "data_desfiliacao": null,
-    "parlamentar": 43,
-    "partido": 8
-  },
-  {
-    "id": 67,
-    "__str__": "Aldo Clemente - PDT - PARTIDO DEMOCRÁTICO TRABALHISTA",
-    "link_detail_backend": "/parlamentar/filiacao/67",
-    "metadata": {},
-    "data": "2020-01-01",
-    "data_desfiliacao": "2022-03-31",
-    "parlamentar": 43,
-    "partido": 3
-  },
-  {
-    "id": 38,
-    "__str__": "Aldo Clemente - PMB - PARTIDO DA MULHER BRASILEIRA",
-    "link_detail_backend": "/parlamentar/filiacao/38",
-    "metadata": {},
-    "data": "2015-03-02",
-    "data_desfiliacao": "2019-12-31",
-    "parlamentar": 43,
-    "partido": 35
-  },
-  {
-    "id": 32,
-    "__str__": "Amanda Gurgel - PSTU - PARTIDO SOCIALISTA DOS TRABALHADORES UNIFICADO",
-    "link_detail_backend": "/parlamentar/filiacao/32",
-    "metadata": {},
-    "data": "2011-01-01",
-    "data_desfiliacao": null,
-    "parlamentar": 33,
-    "partido": 17
-  },
-  {
-    "id": 106,
-    "__str__": "Ana Paula - MDB - MOVIMENTO DEMOCRÁTICO BRASILEIRO",
-    "link_detail_backend": "/parlamentar/filiacao/106",
-    "metadata": {},
-    "data": "2024-04-10",
-    "data_desfiliacao": null,
-    "parlamentar": 1,
-    "partido": 36
-  },
-  {
-    "id": 81,
-    "__str__": "Ana Paula - SD - SOLIDARIEDADE",
-    "link_detail_backend": "/parlamentar/filiacao/81",
-    "metadata": {},
-    "data": "2022-03-26",
-    "data_desfiliacao": "2024-04-09",
-    "parlamentar": 1,
-    "partido": 32
-  },
-  {
-    "id": 49,
-    "__str__": "Ana Paula - PL - PARTIDO LIBERAL",
-    "link_detail_backend": "/parlamentar/filiacao/49",
-    "metadata": {},
-    "data": "2019-07-01",
-    "data_desfiliacao": "2022-02-22",
-    "parlamentar": 1,
-    "partido": 39
-  },
-  {
-    "id": 2,
-    "__str__": "Ana Paula - PSDC - PARTIDO SOCIAL DEMOCRATA CRISTÃO",
-    "link_detail_backend": "/parlamentar/filiacao/2",
-    "metadata": {},
-    "data": "2018-05-01",
-    "data_desfiliacao": "2019-05-22",
-    "parlamentar": 1,
-    "partido": 21
-  },
-  {
-    "id": 94,
-    "__str__": "Anderson Lopes da Silva - PSDB - PARTIDO DA SOCIAL DEMOCRACIA BRASILEIRA",
-    "link_detail_backend": "/parlamentar/filiacao/94",
-    "metadata": {},
-    "data": "2023-09-01",
-    "data_desfiliacao": null,
-    "parlamentar": 86,
-    "partido": 8
-  },
-  {
-    "id": 78,
-    "__str__": "Anderson Lopes da Silva - SD - SOLIDARIEDADE",
-    "link_detail_backend": "/parlamentar/filiacao/78",
-    "metadata": {},
-    "data": "2020-01-01",
-    "data_desfiliacao": "2023-09-01",
-    "parlamentar": 86,
-    "partido": 32
-  },
-  {
-    "id": 129,
-    "__str__": "Anne Lagartixa - PL - PARTIDO LIBERAL",
-    "link_detail_backend": "/parlamentar/filiacao/129",
-    "metadata": {},
-    "data": "2026-03-23",
-    "data_desfiliacao": null,
-    "parlamentar": 106,
-    "partido": 40
-  },
-  {
-    "id": 121,
-    "__str__": "Anne Lagartixa - SD - SOLIDARIEDADE",
-    "link_detail_backend": "/parlamentar/filiacao/121",
-    "metadata": {},
-    "data": "2024-01-01",
-    "data_desfiliacao": "2026-02-01",
-    "parlamentar": 106,
-    "partido": 32
-  },
-  {
-    "id": 99,
-    "__str__": "Aroldo Alves - UNIÃO BRASIL - União Brasil",
-    "link_detail_backend": "/parlamentar/filiacao/99",
-    "metadata": {},
-    "data": "2024-04-02",
-    "data_desfiliacao": null,
-    "parlamentar": 2,
-    "partido": 42
-  },
-  {
-    "id": 3,
-    "__str__": "Aroldo Alves - PSDB - PARTIDO DA SOCIAL DEMOCRACIA BRASILEIRA",
-    "link_detail_backend": "/parlamentar/filiacao/3",
-    "metadata": {},
-    "data": "2016-02-01",
-    "data_desfiliacao": "2024-04-01",
-    "parlamentar": 2,
-    "partido": 8
-  },
-  {
-    "id": 4,
-    "__str__": "Ary Gomes - PDT - PARTIDO DEMOCRÁTICO TRABALHISTA",
-    "link_detail_backend": "/parlamentar/filiacao/4",
-    "metadata": {},
-    "data": "2017-02-01",
-    "data_desfiliacao": null,
-    "parlamentar": 3,
-    "partido": 3
-  },
-  {
-    "id": 5,
-    "__str__": "Bispo Francisco de Assis - REPUB - REPUBLICANOS",
-    "link_detail_backend": "/parlamentar/filiacao/5",
-    "metadata": {},
-    "data": "2015-05-01",
-    "data_desfiliacao": null,
-    "parlamentar": 4,
-    "partido": 41
-  },
-  {
-    "id": 40,
-    "__str__": "Bispo Francisco de Assis - PSB - PARTIDO SOCIALISTA BRASILEIRO",
-    "link_detail_backend": "/parlamentar/filiacao/40",
-    "metadata": {},
-    "data": "2012-01-01",
-    "data_desfiliacao": null,
-    "parlamentar": 47,
+    "parlamentar": 311,
     "partido": 7
   },
   {
-    "id": 77,
-    "__str__": "Brisa Bracchi - PT - PARTIDO DOS TRABALHADORES",
-    "link_detail_backend": "/parlamentar/filiacao/77",
+    "id": 120,
+    "__str__": "Ailton da Farmácia - PSD - Partido Social Democrático",
     "metadata": {},
-    "data": "2020-01-01",
-    "data_desfiliacao": null,
-    "parlamentar": 85,
-    "partido": 4
-  },
-  {
-    "id": 131,
-    "__str__": "Camila Araújo - PL - PARTIDO LIBERAL",
-    "link_detail_backend": "/parlamentar/filiacao/131",
-    "metadata": {},
-    "data": "2026-04-02",
-    "data_desfiliacao": null,
-    "parlamentar": 84,
-    "partido": 40
-  },
-  {
-    "id": 83,
-    "__str__": "Camila Araújo - UNIÃO BRASIL - União Brasil",
-    "link_detail_backend": "/parlamentar/filiacao/83",
-    "metadata": {},
-    "data": "2022-03-31",
-    "data_desfiliacao": "2026-04-01",
-    "parlamentar": 84,
-    "partido": 42
-  },
-  {
-    "id": 76,
-    "__str__": "Camila Araújo - PSD - PARTIDO SOCIAL DEMOCRÁTICO",
-    "link_detail_backend": "/parlamentar/filiacao/76",
-    "metadata": {},
-    "data": "2020-01-01",
-    "data_desfiliacao": "2022-03-30",
-    "parlamentar": 84,
-    "partido": 28
-  },
-  {
-    "id": 93,
-    "__str__": "Camila do Juntas - PSOL - PARTIDO SOCIALISMO E LIBERDADE",
-    "link_detail_backend": "/parlamentar/filiacao/93",
-    "metadata": {},
-    "data": "2020-04-01",
-    "data_desfiliacao": null,
-    "parlamentar": 92,
-    "partido": 26
-  },
-  {
-    "id": 6,
-    "__str__": "Carla Dickson - PROS - PARTIDO REPUBLICANO DA ORDEM SOCIAL",
-    "link_detail_backend": "/parlamentar/filiacao/6",
-    "metadata": {},
-    "data": "2017-01-01",
-    "data_desfiliacao": null,
-    "parlamentar": 5,
-    "partido": 31
-  },
-  {
-    "id": 51,
-    "__str__": "Cesar de Adão Eridan - PDT - PARTIDO DEMOCRÁTICO TRABALHISTA",
-    "link_detail_backend": "/parlamentar/filiacao/51",
-    "metadata": {},
-    "data": "2020-03-04",
-    "data_desfiliacao": null,
-    "parlamentar": 74,
-    "partido": 3
-  },
-  {
-    "id": 107,
-    "__str__": "Chagas Catarino - UNIÃO BRASIL - União Brasil",
-    "link_detail_backend": "/parlamentar/filiacao/107",
-    "metadata": {},
-    "data": "2024-04-02",
-    "data_desfiliacao": null,
-    "parlamentar": 6,
-    "partido": 42
-  },
-  {
-    "id": 59,
-    "__str__": "Chagas Catarino - PSDB - PARTIDO DA SOCIAL DEMOCRACIA BRASILEIRA",
-    "link_detail_backend": "/parlamentar/filiacao/59",
-    "metadata": {},
-    "data": "2020-04-01",
-    "data_desfiliacao": "2024-04-01",
-    "parlamentar": 6,
-    "partido": 8
-  },
-  {
-    "id": 7,
-    "__str__": "Chagas Catarino - PDT - PARTIDO DEMOCRÁTICO TRABALHISTA",
-    "link_detail_backend": "/parlamentar/filiacao/7",
-    "metadata": {},
-    "data": "2017-03-01",
-    "data_desfiliacao": "2020-03-01",
-    "parlamentar": 6,
-    "partido": 3
-  },
-  {
-    "id": 33,
-    "__str__": "Chagas Catarino - PTB - PARTIDO TRABALHISTA BRASILEIRO",
-    "link_detail_backend": "/parlamentar/filiacao/33",
-    "metadata": {},
-    "data": "2013-01-01",
-    "data_desfiliacao": null,
-    "parlamentar": 37,
-    "partido": 2
-  },
-  {
-    "id": 65,
-    "__str__": "Cicero Martins - PP - PARTIDO PROGRESSISTA",
-    "link_detail_backend": "/parlamentar/filiacao/65",
-    "metadata": {},
-    "data": "2020-04-01",
-    "data_desfiliacao": null,
-    "parlamentar": 7,
-    "partido": 16
-  },
-  {
-    "id": 8,
-    "__str__": "Cicero Martins - PSL - PARTIDO SOCIAL LIBERAL",
-    "link_detail_backend": "/parlamentar/filiacao/8",
-    "metadata": {},
-    "data": "2017-02-01",
-    "data_desfiliacao": "2020-03-01",
-    "parlamentar": 7,
-    "partido": 24
-  },
-  {
-    "id": 110,
-    "__str__": "Claudio Custódio - PP - PARTIDO PROGRESSISTA",
-    "link_detail_backend": "/parlamentar/filiacao/110",
-    "metadata": {},
-    "data": "2024-01-01",
-    "data_desfiliacao": null,
-    "parlamentar": 93,
-    "partido": 16
-  },
-  {
-    "id": 122,
-    "__str__": "Cleiton da Policlínica - PSDB - PARTIDO DA SOCIAL DEMOCRACIA BRASILEIRA",
-    "link_detail_backend": "/parlamentar/filiacao/122",
-    "metadata": {},
-    "data": "2024-02-01",
-    "data_desfiliacao": null,
-    "parlamentar": 107,
-    "partido": 8
-  },
-  {
-    "id": 57,
-    "__str__": "Dagô do Forró - PSDB - PARTIDO DA SOCIAL DEMOCRACIA BRASILEIRA",
-    "link_detail_backend": "/parlamentar/filiacao/57",
-    "metadata": {},
-    "data": "2020-04-01",
-    "data_desfiliacao": null,
-    "parlamentar": 16,
-    "partido": 8
-  },
-  {
-    "id": 11,
-    "__str__": "Dagô do Forró - DEM - DEMOCRATAS",
-    "link_detail_backend": "/parlamentar/filiacao/11",
-    "metadata": {},
-    "data": "2012-01-01",
-    "data_desfiliacao": "2020-03-01",
-    "parlamentar": 16,
-    "partido": 5
-  },
-  {
-    "id": 112,
-    "__str__": "Daniell Rendall - REPUB - REPUBLICANOS",
-    "link_detail_backend": "/parlamentar/filiacao/112",
-    "metadata": {},
-    "data": "2024-01-01",
-    "data_desfiliacao": null,
-    "parlamentar": 95,
-    "partido": 41
-  },
-  {
-    "id": 111,
-    "__str__": "Daniel Santiago - PP - PARTIDO PROGRESSISTA",
-    "link_detail_backend": "/parlamentar/filiacao/111",
-    "metadata": {},
-    "data": "2024-01-01",
-    "data_desfiliacao": null,
-    "parlamentar": 94,
-    "partido": 16
-  },
-  {
-    "id": 89,
-    "__str__": "Daniel Valença - PT - PARTIDO DOS TRABALHADORES",
-    "link_detail_backend": "/parlamentar/filiacao/89",
-    "metadata": {},
-    "data": "2020-01-01",
-    "data_desfiliacao": null,
-    "parlamentar": 90,
-    "partido": 4
-  },
-  {
-    "id": 109,
-    "__str__": "Dickson Nasser Júnior - UNIÃO BRASIL - União Brasil",
-    "link_detail_backend": "/parlamentar/filiacao/109",
-    "metadata": {},
-    "data": "2024-04-02",
-    "data_desfiliacao": null,
-    "parlamentar": 8,
-    "partido": 42
-  },
-  {
-    "id": 53,
-    "__str__": "Dickson Nasser Júnior - PDT - PARTIDO DEMOCRÁTICO TRABALHISTA",
-    "link_detail_backend": "/parlamentar/filiacao/53",
-    "metadata": {},
-    "data": "2020-04-01",
-    "data_desfiliacao": "2024-04-01",
-    "parlamentar": 8,
-    "partido": 3
-  },
-  {
-    "id": 9,
-    "__str__": "Dickson Nasser Júnior - PSDB - PARTIDO DA SOCIAL DEMOCRACIA BRASILEIRA",
-    "link_detail_backend": "/parlamentar/filiacao/9",
-    "metadata": {},
-    "data": "2017-02-01",
-    "data_desfiliacao": "2020-03-01",
-    "parlamentar": 8,
-    "partido": 8
-  },
-  {
-    "id": 10,
-    "__str__": "Dinarte Torres - PDT - PARTIDO DEMOCRÁTICO TRABALHISTA",
-    "link_detail_backend": "/parlamentar/filiacao/10",
-    "metadata": {},
-    "data": "2020-04-02",
-    "data_desfiliacao": null,
-    "parlamentar": 10,
-    "partido": 3
-  },
-  {
-    "id": 47,
-    "__str__": "Divaneide Basílio - PT - PARTIDO DOS TRABALHADORES",
-    "link_detail_backend": "/parlamentar/filiacao/47",
-    "metadata": {},
-    "data": "2016-01-01",
-    "data_desfiliacao": null,
-    "parlamentar": 71,
-    "partido": 4
-  },
-  {
-    "id": 15,
-    "__str__": "Eleika Bezerra - PSL - PARTIDO SOCIAL LIBERAL",
-    "link_detail_backend": "/parlamentar/filiacao/15",
-    "metadata": {},
-    "data": "2014-01-01",
-    "data_desfiliacao": null,
-    "parlamentar": 11,
-    "partido": 24
-  },
-  {
-    "id": 91,
-    "__str__": "Eribaldo Medeiros - REDE - REDE SUSTENTABILIDADE",
-    "link_detail_backend": "/parlamentar/filiacao/91",
-    "metadata": {},
-    "data": "2023-08-01",
-    "data_desfiliacao": null,
-    "parlamentar": 83,
+    "data": "2015-09-30",
+    "data_desfiliacao": "2020-03-17",
+    "parlamentar": 311,
     "partido": 34
   },
   {
-    "id": 75,
-    "__str__": "Eribaldo Medeiros - PSB - PARTIDO SOCIALISTA BRASILEIRO",
-    "link_detail_backend": "/parlamentar/filiacao/75",
+    "id": 137,
+    "__str__": "André von Zuben - CIDAD - Cidadania",
     "metadata": {},
-    "data": "2020-01-01",
-    "data_desfiliacao": "2023-07-31",
-    "parlamentar": 83,
-    "partido": 7
-  },
-  {
-    "id": 127,
-    "__str__": "Eriko Jacome - PSDB - PARTIDO DA SOCIAL DEMOCRACIA BRASILEIRA",
-    "link_detail_backend": "/parlamentar/filiacao/127",
-    "metadata": {},
-    "data": "2026-04-01",
+    "data": "2019-03-23",
     "data_desfiliacao": null,
-    "parlamentar": 12,
-    "partido": 8
+    "parlamentar": 294,
+    "partido": 48
   },
   {
-    "id": 101,
-    "__str__": "Eriko Jacome - PP - PARTIDO PROGRESSISTA",
-    "link_detail_backend": "/parlamentar/filiacao/101",
+    "id": 8,
+    "__str__": "André von Zuben - PPS - Partido Popular Socialista",
     "metadata": {},
-    "data": "2024-04-01",
-    "data_desfiliacao": "2026-04-01",
-    "parlamentar": 12,
-    "partido": 16
+    "data": "1988-02-14",
+    "data_desfiliacao": "2019-03-22",
+    "parlamentar": 294,
+    "partido": 13
   },
   {
-    "id": 61,
-    "__str__": "Eriko Jacome - MDB - MOVIMENTO DEMOCRÁTICO BRASILEIRO",
-    "link_detail_backend": "/parlamentar/filiacao/61",
+    "id": 6,
+    "__str__": "Angelo Barreto - PT - Partido dos Trabalhadores",
     "metadata": {},
-    "data": "2020-04-01",
-    "data_desfiliacao": "2024-04-01",
-    "parlamentar": 12,
-    "partido": 36
-  },
-  {
-    "id": 17,
-    "__str__": "Eriko Jacome - PODE - PODEMOS",
-    "link_detail_backend": "/parlamentar/filiacao/17",
-    "metadata": {},
-    "data": "2016-01-01",
-    "data_desfiliacao": "2020-03-01",
-    "parlamentar": 12,
-    "partido": 23
-  },
-  {
-    "id": 18,
-    "__str__": "Eudiane Macedo - PTC - PARTIDO TRABALHISTA CRISTÃO",
-    "link_detail_backend": "/parlamentar/filiacao/18",
-    "metadata": {},
-    "data": "2017-01-01",
+    "data": "1987-06-28",
     "data_desfiliacao": null,
-    "parlamentar": 13,
-    "partido": 9
-  },
-  {
-    "id": 117,
-    "__str__": "Faustino - UNIÃO BRASIL - União Brasil",
-    "link_detail_backend": "/parlamentar/filiacao/117",
-    "metadata": {},
-    "data": "2024-01-01",
-    "data_desfiliacao": null,
-    "parlamentar": 101,
-    "partido": 42
-  },
-  {
-    "id": 85,
-    "__str__": "Felipe Alves - UNIÃO BRASIL - União Brasil",
-    "link_detail_backend": "/parlamentar/filiacao/85",
-    "metadata": {},
-    "data": "2022-03-31",
-    "data_desfiliacao": null,
-    "parlamentar": 14,
-    "partido": 42
-  },
-  {
-    "id": 56,
-    "__str__": "Felipe Alves - PDT - PARTIDO DEMOCRÁTICO TRABALHISTA",
-    "link_detail_backend": "/parlamentar/filiacao/56",
-    "metadata": {},
-    "data": "2020-04-01",
-    "data_desfiliacao": "2022-03-30",
-    "parlamentar": 14,
-    "partido": 3
-  },
-  {
-    "id": 12,
-    "__str__": "Felipe Alves - MDB - MOVIMENTO DEMOCRÁTICO BRASILEIRO",
-    "link_detail_backend": "/parlamentar/filiacao/12",
-    "metadata": {},
-    "data": "2015-01-01",
-    "data_desfiliacao": "2020-03-01",
-    "parlamentar": 14,
-    "partido": 36
-  },
-  {
-    "id": 13,
-    "__str__": "Fernando Lula Lucena - PT - PARTIDO DOS TRABALHADORES",
-    "link_detail_backend": "/parlamentar/filiacao/13",
-    "metadata": {},
-    "data": "2010-01-01",
-    "data_desfiliacao": null,
-    "parlamentar": 15,
+    "parlamentar": 4,
     "partido": 4
   },
   {
-    "id": 46,
-    "__str__": "Flaviano Dagoberto Ferreira de Andrade - DEM - DEMOCRATAS",
-    "link_detail_backend": "/parlamentar/filiacao/46",
+    "id": 92,
+    "__str__": "Antonio Flôres - PSB - Partido Socialista Brasileiro",
     "metadata": {},
-    "data": "2015-01-01",
+    "data": "2011-10-04",
+    "data_desfiliacao": "2020-04-03",
+    "parlamentar": 5,
+    "partido": 7
+  },
+  {
+    "id": 22,
+    "__str__": "Antonio Flôres - PDT - Partido Democrático Trabalhista",
+    "metadata": {},
+    "data": "1999-06-20",
+    "data_desfiliacao": "2011-09-30",
+    "parlamentar": 5,
+    "partido": 3
+  },
+  {
+    "id": 80,
+    "__str__": "Antonio Francisco - O Politizador - PMN - Partido da Mobilização Nacional",
+    "metadata": {},
+    "data": "2007-10-04",
     "data_desfiliacao": null,
-    "parlamentar": 57,
+    "parlamentar": 278,
+    "partido": 11
+  },
+  {
+    "id": 68,
+    "__str__": "Arly de Lara - PSB - Partido Socialista Brasileiro",
+    "metadata": {},
+    "data": "2007-09-11",
+    "data_desfiliacao": null,
+    "parlamentar": 34,
+    "partido": 7
+  },
+  {
+    "id": 2,
+    "__str__": "Arnaldo Salvetti - MDB - Movimento Democrático Brasileiro",
+    "metadata": {},
+    "data": "1980-07-01",
+    "data_desfiliacao": null,
+    "parlamentar": 328,
+    "partido": 47
+  },
+  {
+    "id": 125,
+    "__str__": "Artur Orsi - PSD - Partido Social Democrático",
+    "metadata": {},
+    "data": "2016-02-27",
+    "data_desfiliacao": null,
+    "parlamentar": 263,
+    "partido": 34
+  },
+  {
+    "id": 10,
+    "__str__": "Artur Orsi - PSDB - Partido da Social Democracia Brasileira",
+    "metadata": {},
+    "data": "1988-07-30",
+    "data_desfiliacao": "2016-02-26",
+    "parlamentar": 263,
+    "partido": 8
+  },
+  {
+    "id": 150,
+    "__str__": "Aurélio Cláudio - PDT - Partido Democrático Trabalhista",
+    "metadata": {},
+    "data": "2020-03-19",
+    "data_desfiliacao": null,
+    "parlamentar": 6,
+    "partido": 3
+  },
+  {
+    "id": 127,
+    "__str__": "Aurélio Cláudio - PMB - Partido da Mulher Brasileira",
+    "metadata": {},
+    "data": "2016-04-01",
+    "data_desfiliacao": "2020-03-19",
+    "parlamentar": 6,
+    "partido": 44
+  },
+  {
+    "id": 45,
+    "__str__": "Aurélio Cláudio - PDT - Partido Democrático Trabalhista",
+    "metadata": {},
+    "data": "2003-10-03",
+    "data_desfiliacao": "2016-03-18",
+    "parlamentar": 6,
+    "partido": 3
+  },
+  {
+    "id": 26,
+    "__str__": "Aurélio Cláudio - PPS - Partido Popular Socialista",
+    "metadata": {},
+    "data": "1999-09-01",
+    "data_desfiliacao": "2003-10-01",
+    "parlamentar": 6,
+    "partido": 13
+  },
+  {
+    "id": 182,
+    "__str__": "Benê Lima - PL - Partido Liberal",
+    "metadata": {},
+    "data": "2025-01-01",
+    "data_desfiliacao": null,
+    "parlamentar": 343,
+    "partido": 49
+  },
+  {
+    "id": 11,
+    "__str__": "Biléo Soares - PSDB - Partido da Social Democracia Brasileira",
+    "metadata": {},
+    "data": "1989-03-10",
+    "data_desfiliacao": null,
+    "parlamentar": 37,
+    "partido": 8
+  },
+  {
+    "id": 192,
+    "__str__": "Cabo Müller - PSD - Partido Social Democrático",
+    "metadata": {},
+    "data": "2025-10-29",
+    "data_desfiliacao": null,
+    "parlamentar": 350,
+    "partido": 34
+  },
+  {
+    "id": 146,
+    "__str__": "Campos Filho - PODE - Podemos",
+    "metadata": {},
+    "data": "2020-03-06",
+    "data_desfiliacao": null,
+    "parlamentar": 8,
+    "partido": 46
+  },
+  {
+    "id": 53,
+    "__str__": "Campos Filho - DEM - Democratas",
+    "metadata": {},
+    "data": "2005-06-01",
+    "data_desfiliacao": "2020-03-05",
+    "parlamentar": 8,
     "partido": 5
   },
   {
     "id": 19,
-    "__str__": "Franklin Capistrano - PSB - PARTIDO SOCIALISTA BRASILEIRO",
-    "link_detail_backend": "/parlamentar/filiacao/19",
+    "__str__": "Campos Filho - PSDB - Partido da Social Democracia Brasileira",
     "metadata": {},
-    "data": "2012-01-01",
-    "data_desfiliacao": null,
-    "parlamentar": 17,
-    "partido": 7
-  },
-  {
-    "id": 36,
-    "__str__": "Franklin Capistrano - PSB - PARTIDO SOCIALISTA BRASILEIRO",
-    "link_detail_backend": "/parlamentar/filiacao/36",
-    "metadata": {},
-    "data": "2012-01-01",
-    "data_desfiliacao": null,
-    "parlamentar": 40,
-    "partido": 7
-  },
-  {
-    "id": 45,
-    "__str__": "Fúlvio Saulo - SD - SOLIDARIEDADE",
-    "link_detail_backend": "/parlamentar/filiacao/45",
-    "metadata": {},
-    "data": "2015-01-01",
-    "data_desfiliacao": null,
-    "parlamentar": 69,
-    "partido": 32
-  },
-  {
-    "id": 104,
-    "__str__": "Herberth Sena - PV - PARTIDO VERDE",
-    "link_detail_backend": "/parlamentar/filiacao/104",
-    "metadata": {},
-    "data": "2024-04-01",
-    "data_desfiliacao": null,
-    "parlamentar": 81,
-    "partido": 14
-  },
-  {
-    "id": 88,
-    "__str__": "Herberth Sena - PSDB - PARTIDO DA SOCIAL DEMOCRACIA BRASILEIRA",
-    "link_detail_backend": "/parlamentar/filiacao/88",
-    "metadata": {},
-    "data": "2022-03-31",
-    "data_desfiliacao": "2024-03-31",
-    "parlamentar": 81,
+    "data": "1996-05-27",
+    "data_desfiliacao": "2005-05-25",
+    "parlamentar": 8,
     "partido": 8
   },
   {
-    "id": 73,
-    "__str__": "Herberth Sena - PL - PARTIDO LIBERAL",
-    "link_detail_backend": "/parlamentar/filiacao/73",
+    "id": 154,
+    "__str__": "Carlinhos Camelô - PSB - Partido Socialista Brasileiro",
     "metadata": {},
-    "data": "2020-01-01",
-    "data_desfiliacao": "2022-03-30",
-    "parlamentar": 81,
-    "partido": 39
+    "data": "2020-04-02",
+    "data_desfiliacao": null,
+    "parlamentar": 296,
+    "partido": 7
+  },
+  {
+    "id": 118,
+    "__str__": "Carlinhos Camelô - PCdoB - Partido Comunista do Brasil",
+    "metadata": {},
+    "data": "2015-07-29",
+    "data_desfiliacao": "2020-03-30",
+    "parlamentar": 296,
+    "partido": 6
+  },
+  {
+    "id": 67,
+    "__str__": "Carlinhos Camelô - PT - Partido dos Trabalhadores",
+    "metadata": {},
+    "data": "2007-08-28",
+    "data_desfiliacao": "2015-07-28",
+    "parlamentar": 296,
+    "partido": 4
+  },
+  {
+    "id": 3,
+    "__str__": "Carlos F. Signorelli - PT - Partido dos Trabalhadores",
+    "metadata": {},
+    "data": "1981-05-28",
+    "data_desfiliacao": null,
+    "parlamentar": 9,
+    "partido": 4
+  },
+  {
+    "id": 20,
+    "__str__": "Carlão Chiminazzo - PDT - Partido Democrático Trabalhista",
+    "metadata": {},
+    "data": "1999-03-05",
+    "data_desfiliacao": null,
+    "parlamentar": 261,
+    "partido": 3
+  },
+  {
+    "id": 5,
+    "__str__": "Carlão do PT - PT - Partido dos Trabalhadores",
+    "metadata": {},
+    "data": "1983-07-01",
+    "data_desfiliacao": null,
+    "parlamentar": 295,
+    "partido": 4
+  },
+  {
+    "id": 172,
+    "__str__": "Carmo Luiz - REPUB - Republicanos",
+    "metadata": {},
+    "data": "2023-07-10",
+    "data_desfiliacao": null,
+    "parlamentar": 297,
+    "partido": 50
+  },
+  {
+    "id": 170,
+    "__str__": "Carmo Luiz - PODE - Podemos",
+    "metadata": {},
+    "data": "2022-12-08",
+    "data_desfiliacao": "2023-07-04",
+    "parlamentar": 297,
+    "partido": 46
+  },
+  {
+    "id": 29,
+    "__str__": "Carmo Luiz - PSC - Partido Social Cristão",
+    "metadata": {},
+    "data": "1999-09-30",
+    "data_desfiliacao": "2022-12-07",
+    "parlamentar": 297,
+    "partido": 10
+  },
+  {
+    "id": 18,
+    "__str__": "Cecílio Santos - PT - Partido dos Trabalhadores",
+    "metadata": {},
+    "data": "1996-05-03",
+    "data_desfiliacao": null,
+    "parlamentar": 329,
+    "partido": 4
+  },
+  {
+    "id": 112,
+    "__str__": "Cid Ferreira - SDD - Solidariedade",
+    "metadata": {},
+    "data": "2015-01-01",
+    "data_desfiliacao": null,
+    "parlamentar": 10,
+    "partido": 43
+  },
+  {
+    "id": 40,
+    "__str__": "Cid Ferreira - PMDB - Partido do Movimento Democrático Brasileiro",
+    "metadata": {},
+    "data": "2003-06-18",
+    "data_desfiliacao": "2014-12-31",
+    "parlamentar": 10,
+    "partido": 1
+  },
+  {
+    "id": 14,
+    "__str__": "Cid Ferreira - PFL - Partido da Frente Liberal",
+    "metadata": {},
+    "data": "1991-05-14",
+    "data_desfiliacao": "2003-06-18",
+    "parlamentar": 10,
+    "partido": 33
+  },
+  {
+    "id": 147,
+    "__str__": "Cidão Santos - PSL - Partido Social Liberal",
+    "metadata": {},
+    "data": "2020-03-11",
+    "data_desfiliacao": null,
+    "parlamentar": 262,
+    "partido": 24
+  },
+  {
+    "id": 108,
+    "__str__": "Cidão Santos - PROS - Partido Republicano da Ordem Social",
+    "metadata": {},
+    "data": "2013-10-01",
+    "data_desfiliacao": "2020-03-11",
+    "parlamentar": 262,
+    "partido": 42
+  },
+  {
+    "id": 9,
+    "__str__": "Cidão Santos - PPS - Partido Popular Socialista",
+    "metadata": {},
+    "data": "1988-03-03",
+    "data_desfiliacao": "2013-09-30",
+    "parlamentar": 262,
+    "partido": 13
+  },
+  {
+    "id": 130,
+    "__str__": "Cláudio da Farmácia - PSC - Partido Social Cristão",
+    "metadata": {},
+    "data": "2016-04-02",
+    "data_desfiliacao": null,
+    "parlamentar": 322,
+    "partido": 10
+  },
+  {
+    "id": 173,
+    "__str__": "Debora Palermo - PL - Partido Liberal",
+    "metadata": {},
+    "data": "2023-07-22",
+    "data_desfiliacao": null,
+    "parlamentar": 330,
+    "partido": 49
+  },
+  {
+    "id": 171,
+    "__str__": "Debora Palermo - PODE - Podemos",
+    "metadata": {},
+    "data": "2022-12-08",
+    "data_desfiliacao": "2023-07-11",
+    "parlamentar": 330,
+    "partido": 46
+  },
+  {
+    "id": 110,
+    "__str__": "Debora Palermo - PSC - Partido Social Cristão",
+    "metadata": {},
+    "data": "2013-10-05",
+    "data_desfiliacao": "2022-12-07",
+    "parlamentar": 330,
+    "partido": 10
+  },
+  {
+    "id": 69,
+    "__str__": "Dr. Elcio Batista - PSB - Partido Socialista Brasileiro",
+    "metadata": {},
+    "data": "2007-09-11",
+    "data_desfiliacao": null,
+    "parlamentar": 276,
+    "partido": 7
+  },
+  {
+    "id": 183,
+    "__str__": "Dr. Yanko - PP - Partido Progressista",
+    "metadata": {},
+    "data": "2025-01-01",
+    "data_desfiliacao": null,
+    "parlamentar": 347,
+    "partido": 16
+  },
+  {
+    "id": 98,
+    "__str__": "Dário Saadi - PMDB - Partido do Movimento Democrático Brasileiro",
+    "metadata": {},
+    "data": "2011-10-05",
+    "data_desfiliacao": null,
+    "parlamentar": 11,
+    "partido": 1
+  },
+  {
+    "id": 78,
+    "__str__": "Dário Saadi - DEM - Democratas",
+    "metadata": {},
+    "data": "2007-10-02",
+    "data_desfiliacao": "2011-10-05",
+    "parlamentar": 11,
+    "partido": 5
+  },
+  {
+    "id": 15,
+    "__str__": "Dário Saadi - PSDB - Partido da Social Democracia Brasileira",
+    "metadata": {},
+    "data": "1991-09-02",
+    "data_desfiliacao": "2007-08-20",
+    "parlamentar": 11,
+    "partido": 8
+  },
+  {
+    "id": 166,
+    "__str__": "Edison Ribeiro - UNIÃO - União Brasil",
+    "metadata": {},
+    "data": "2022-02-09",
+    "data_desfiliacao": null,
+    "parlamentar": 298,
+    "partido": 53
+  },
+  {
+    "id": 86,
+    "__str__": "Edison Ribeiro - PSL - Partido Social Liberal",
+    "metadata": {},
+    "data": "2011-09-29",
+    "data_desfiliacao": "2022-02-09",
+    "parlamentar": 298,
+    "partido": 24
+  },
+  {
+    "id": 165,
+    "__str__": "Eduardo Magoga - PODE - Podemos",
+    "metadata": {},
+    "data": "2020-09-04",
+    "data_desfiliacao": null,
+    "parlamentar": 324,
+    "partido": 46
+  },
+  {
+    "id": 126,
+    "__str__": "Eduardo Magoga - MDB - Movimento Democrático Brasileiro",
+    "metadata": {},
+    "data": "2016-03-17",
+    "data_desfiliacao": "2020-09-01",
+    "parlamentar": 324,
+    "partido": 47
+  },
+  {
+    "id": 123,
+    "__str__": "Edvaldo Cabelo - PL - Partido Liberal",
+    "metadata": {},
+    "data": "2015-10-02",
+    "data_desfiliacao": null,
+    "parlamentar": 325,
+    "partido": 49
+  },
+  {
+    "id": 46,
+    "__str__": "Eliel de Lima - PDT - Partido Democrático Trabalhista",
+    "metadata": {},
+    "data": "2003-10-03",
+    "data_desfiliacao": null,
+    "parlamentar": 289,
+    "partido": 3
+  },
+  {
+    "id": 193,
+    "__str__": "Evelyn do PT - PT - Partido dos Trabalhadores",
+    "metadata": {},
+    "data": "2026-08-03",
+    "data_desfiliacao": null,
+    "parlamentar": 351,
+    "partido": 4
+  },
+  {
+    "id": 55,
+    "__str__": "Feliciano Nahimy - PV - Partido Verde",
+    "metadata": {},
+    "data": "2005-09-30",
+    "data_desfiliacao": null,
+    "parlamentar": 264,
+    "partido": 14
+  },
+  {
+    "id": 181,
+    "__str__": "Fernanda Souto - PSOL - Partido Socialismo e Liberdade",
+    "metadata": {},
+    "data": "2013-01-01",
+    "data_desfiliacao": null,
+    "parlamentar": 348,
+    "partido": 26
+  },
+  {
+    "id": 142,
+    "__str__": "Fernando Mendes - REPUB - Republicanos",
+    "metadata": {},
+    "data": "2019-08-15",
+    "data_desfiliacao": null,
+    "parlamentar": 312,
+    "partido": 50
+  },
+  {
+    "id": 90,
+    "__str__": "Fernando Mendes - PRB - Partido Republicano Brasileiro",
+    "metadata": {},
+    "data": "2011-10-01",
+    "data_desfiliacao": "2019-08-14",
+    "parlamentar": 312,
+    "partido": 25
+  },
+  {
+    "id": 159,
+    "__str__": "Filipe Marchesi - PSB - Partido Socialista Brasileiro",
+    "metadata": {},
+    "data": "2020-04-03",
+    "data_desfiliacao": null,
+    "parlamentar": 313,
+    "partido": 7
+  },
+  {
+    "id": 140,
+    "__str__": "Filipe Marchesi - PL - Partido Liberal",
+    "metadata": {},
+    "data": "2019-05-07",
+    "data_desfiliacao": "2020-04-02",
+    "parlamentar": 313,
+    "partido": 49
+  },
+  {
+    "id": 116,
+    "__str__": "Filipe Marchesi - PR - Partido da República",
+    "metadata": {},
+    "data": "2015-06-09",
+    "data_desfiliacao": "2019-05-07",
+    "parlamentar": 313,
+    "partido": 27
+  },
+  {
+    "id": 93,
+    "__str__": "Francisco Sellin - PMDB - Partido do Movimento Democrático Brasileiro",
+    "metadata": {},
+    "data": "2011-10-04",
+    "data_desfiliacao": null,
+    "parlamentar": 28,
+    "partido": 1
+  },
+  {
+    "id": 72,
+    "__str__": "Francisco Sellin - PDT - Partido Democrático Trabalhista",
+    "metadata": {},
+    "data": "2007-09-27",
+    "data_desfiliacao": "2011-09-27",
+    "parlamentar": 28,
+    "partido": 3
+  },
+  {
+    "id": 100,
+    "__str__": "Francisco da Paixão - PSD - Partido Social Democrático",
+    "metadata": {},
+    "data": "2011-10-05",
+    "data_desfiliacao": null,
+    "parlamentar": 288,
+    "partido": 34
+  },
+  {
+    "id": 65,
+    "__str__": "Francisco da Paixão - DEM - Democratas",
+    "metadata": {},
+    "data": "2007-04-25",
+    "data_desfiliacao": "2011-09-29",
+    "parlamentar": 288,
+    "partido": 5
+  },
+  {
+    "id": 17,
+    "__str__": "Gilberto Rodrigues - PT - Partido dos Trabalhadores",
+    "metadata": {},
+    "data": "1994-04-02",
+    "data_desfiliacao": null,
+    "parlamentar": 43,
+    "partido": 4
+  },
+  {
+    "id": 158,
+    "__str__": "Gilberto Vermelho - PSB - Partido Socialista Brasileiro",
+    "metadata": {},
+    "data": "2020-04-03",
+    "data_desfiliacao": null,
+    "parlamentar": 290,
+    "partido": 7
+  },
+  {
+    "id": 44,
+    "__str__": "Gilberto Vermelho - PSDB - Partido da Social Democracia Brasileira",
+    "metadata": {},
+    "data": "2003-10-02",
+    "data_desfiliacao": "2020-04-02",
+    "parlamentar": 290,
+    "partido": 8
+  },
+  {
+    "id": 34,
+    "__str__": "Guida Calixto - PT - Partido dos Trabalhadores",
+    "metadata": {},
+    "data": "2002-08-03",
+    "data_desfiliacao": null,
+    "parlamentar": 331,
+    "partido": 4
+  },
+  {
+    "id": 184,
+    "__str__": "Guilherme Teixeira - PL - Partido Liberal",
+    "metadata": {},
+    "data": "2025-01-01",
+    "data_desfiliacao": null,
+    "parlamentar": 344,
+    "partido": 49
+  },
+  {
+    "id": 33,
+    "__str__": "Gustavo Petta - PCdoB - Partido Comunista do Brasil",
+    "metadata": {},
+    "data": "2002-06-20",
+    "data_desfiliacao": null,
+    "parlamentar": 299,
+    "partido": 6
+  },
+  {
+    "id": 185,
+    "__str__": "Hebert Ganem - PODE - Podemos",
+    "metadata": {},
+    "data": "2025-01-01",
+    "data_desfiliacao": null,
+    "parlamentar": 346,
+    "partido": 46
+  },
+  {
+    "id": 153,
+    "__str__": "Higor Diego - REPUB - Republicanos",
+    "metadata": {},
+    "data": "2020-03-31",
+    "data_desfiliacao": null,
+    "parlamentar": 332,
+    "partido": 50
+  },
+  {
+    "id": 144,
+    "__str__": "Jair da Farmácia - SDD - Solidariedade",
+    "metadata": {},
+    "data": "2020-02-14",
+    "data_desfiliacao": null,
+    "parlamentar": 333,
+    "partido": 43
+  },
+  {
+    "id": 114,
+    "__str__": "Jairson Canário - SDD - Solidariedade",
+    "metadata": {},
+    "data": "2015-01-01",
+    "data_desfiliacao": null,
+    "parlamentar": 283,
+    "partido": 43
+  },
+  {
+    "id": 36,
+    "__str__": "Jairson Canário - PT - Partido dos Trabalhadores",
+    "metadata": {},
+    "data": "2003-02-15",
+    "data_desfiliacao": "2014-12-31",
+    "parlamentar": 283,
+    "partido": 4
+  },
+  {
+    "id": 96,
+    "__str__": "Jeziel Silva - PP - Partido Progressista",
+    "metadata": {},
+    "data": "2011-10-04",
+    "data_desfiliacao": null,
+    "parlamentar": 300,
+    "partido": 16
+  },
+  {
+    "id": 30,
+    "__str__": "Jonas Donizette - PSB - Partido Socialista Brasileiro",
+    "metadata": {},
+    "data": "2001-09-21",
+    "data_desfiliacao": null,
+    "parlamentar": 12,
+    "partido": 7
+  },
+  {
+    "id": 155,
+    "__str__": "Jorge Schneider - PL - Partido Liberal",
+    "metadata": {},
+    "data": "2020-04-03",
+    "data_desfiliacao": null,
+    "parlamentar": 265,
+    "partido": 49
+  },
+  {
+    "id": 43,
+    "__str__": "Jorge Schneider - PTB - Partido Trabalhista Brasileiro",
+    "metadata": {},
+    "data": "2003-09-23",
+    "data_desfiliacao": "2020-04-02",
+    "parlamentar": 265,
+    "partido": 2
+  },
+  {
+    "id": 85,
+    "__str__": "Jorge da Farmácia - PSDB - Partido da Social Democracia Brasileira",
+    "metadata": {},
+    "data": "2011-09-26",
+    "data_desfiliacao": null,
+    "parlamentar": 301,
+    "partido": 8
+  },
+  {
+    "id": 60,
+    "__str__": "Josias Lech - PT - Partido dos Trabalhadores",
+    "metadata": {},
+    "data": "2007-01-31",
+    "data_desfiliacao": null,
+    "parlamentar": 284,
+    "partido": 4
+  },
+  {
+    "id": 106,
+    "__str__": "Jota Silva - PSB - Partido Socialista Brasileiro",
+    "metadata": {},
+    "data": "2012-01-01",
+    "data_desfiliacao": null,
+    "parlamentar": 13,
+    "partido": 7
+  },
+  {
+    "id": 4,
+    "__str__": "Jota Silva - PMDB - Partido do Movimento Democrático Brasileiro",
+    "metadata": {},
+    "data": "1982-04-13",
+    "data_desfiliacao": "2011-12-31",
+    "parlamentar": 13,
+    "partido": 1
+  },
+  {
+    "id": 161,
+    "__str__": "Juscelino da Barbarense - PL - Partido Liberal",
+    "metadata": {},
+    "data": "2020-04-03",
+    "data_desfiliacao": null,
+    "parlamentar": 326,
+    "partido": 49
+  },
+  {
+    "id": 115,
+    "__str__": "Juscelino da Barbarense - PP - Partido Progressista",
+    "metadata": {},
+    "data": "2015-03-16",
+    "data_desfiliacao": "2020-04-02",
+    "parlamentar": 326,
+    "partido": 16
+  },
+  {
+    "id": 50,
+    "__str__": "Leonice da Paz - PDT - Partido Democrático Trabalhista",
+    "metadata": {},
+    "data": "2005-03-15",
+    "data_desfiliacao": null,
+    "parlamentar": 268,
+    "partido": 3
+  },
+  {
+    "id": 189,
+    "__str__": "Luis Yabiku - REPUB - Republicanos",
+    "metadata": {},
+    "data": "2024-01-01",
+    "data_desfiliacao": null,
+    "parlamentar": 32,
+    "partido": 50
+  },
+  {
+    "id": 131,
+    "__str__": "Luis Yabiku - PSB - Partido Socialista Brasileiro",
+    "metadata": {},
+    "data": "2016-04-04",
+    "data_desfiliacao": "2023-12-31",
+    "parlamentar": 32,
+    "partido": 7
+  },
+  {
+    "id": 49,
+    "__str__": "Luis Yabiku - PDT - Partido Democrático Trabalhista",
+    "metadata": {},
+    "data": "2005-03-02",
+    "data_desfiliacao": "2016-03-06",
+    "parlamentar": 32,
+    "partido": 3
+  },
+  {
+    "id": 178,
+    "__str__": "Luiz Cirilo - PODE - Podemos",
+    "metadata": {},
+    "data": "2024-04-03",
+    "data_desfiliacao": null,
+    "parlamentar": 280,
+    "partido": 46
   },
   {
     "id": 105,
-    "__str__": "Hermes Câmara - CIDADANIA - Cidadania",
-    "link_detail_backend": "/parlamentar/filiacao/105",
+    "__str__": "Luiz Cirilo - PSDB - Partido da Social Democracia Brasileira",
+    "metadata": {},
+    "data": "2011-10-06",
+    "data_desfiliacao": "2024-03-14",
+    "parlamentar": 280,
+    "partido": 8
+  },
+  {
+    "id": 77,
+    "__str__": "Luiz Cirilo - PPS - Partido Popular Socialista",
+    "metadata": {},
+    "data": "2007-09-29",
+    "data_desfiliacao": "2011-10-05",
+    "parlamentar": 280,
+    "partido": 13
+  },
+  {
+    "id": 73,
+    "__str__": "Luiz Franco - PP - Partido Progressista",
+    "metadata": {},
+    "data": "2007-09-28",
+    "data_desfiliacao": null,
+    "parlamentar": 14,
+    "partido": 16
+  },
+  {
+    "id": 28,
+    "__str__": "Luiz Franco - PDT - Partido Democrático Trabalhista",
+    "metadata": {},
+    "data": "1999-09-17",
+    "data_desfiliacao": "2003-06-12",
+    "parlamentar": 14,
+    "partido": 3
+  },
+  {
+    "id": 95,
+    "__str__": "Luiz Lauro Filho - PSB - Partido Socialista Brasileiro",
+    "metadata": {},
+    "data": "2011-10-04",
+    "data_desfiliacao": null,
+    "parlamentar": 291,
+    "partido": 7
+  },
+  {
+    "id": 75,
+    "__str__": "Luiz Riguetti - DEM - Democratas",
+    "metadata": {},
+    "data": "2007-09-28",
+    "data_desfiliacao": null,
+    "parlamentar": 39,
+    "partido": 5
+  },
+  {
+    "id": 47,
+    "__str__": "Luiz Riguetti - PSDB - Partido da Social Democracia Brasileira",
+    "metadata": {},
+    "data": "2003-11-03",
+    "data_desfiliacao": "2007-10-26",
+    "parlamentar": 39,
+    "partido": 8
+  },
+  {
+    "id": 174,
+    "__str__": "Luiz Rossini - REPUB - Republicanos",
+    "metadata": {},
+    "data": "2024-03-23",
+    "data_desfiliacao": null,
+    "parlamentar": 33,
+    "partido": 50
+  },
+  {
+    "id": 32,
+    "__str__": "Luiz Rossini - PV - Partido Verde",
+    "metadata": {},
+    "data": "2001-10-05",
+    "data_desfiliacao": "2024-03-21",
+    "parlamentar": 33,
+    "partido": 14
+  },
+  {
+    "id": 176,
+    "__str__": "Major Jaime - UNIÃO - União Brasil",
     "metadata": {},
     "data": "2024-04-01",
     "data_desfiliacao": null,
-    "parlamentar": 80,
+    "parlamentar": 334,
+    "partido": 53
+  },
+  {
+    "id": 162,
+    "__str__": "Major Jaime - PP - Partido Progressista",
+    "metadata": {},
+    "data": "2020-04-03",
+    "data_desfiliacao": "2024-03-31",
+    "parlamentar": 334,
+    "partido": 16
+  },
+  {
+    "id": 57,
+    "__str__": "Marcela Moreira - PSOL - Partido Socialismo e Liberdade",
+    "metadata": {},
+    "data": "2005-09-30",
+    "data_desfiliacao": null,
+    "parlamentar": 269,
+    "partido": 26
+  },
+  {
+    "id": 179,
+    "__str__": "Marcelo Silva - PP - Partido Progressista",
+    "metadata": {},
+    "data": "2024-03-18",
+    "data_desfiliacao": null,
+    "parlamentar": 315,
+    "partido": 16
+  },
+  {
+    "id": 129,
+    "__str__": "Marcelo Silva - PSD - Partido Social Democrático",
+    "metadata": {},
+    "data": "2016-04-01",
+    "data_desfiliacao": "2024-03-18",
+    "parlamentar": 315,
+    "partido": 34
+  },
+  {
+    "id": 180,
+    "__str__": "Marcelo da Farmácia - PSB - Partido Socialista Brasileiro",
+    "metadata": {},
+    "data": "2024-04-03",
+    "data_desfiliacao": null,
+    "parlamentar": 335,
+    "partido": 7
+  },
+  {
+    "id": 163,
+    "__str__": "Marcelo da Farmácia - AVANTE - Avante",
+    "metadata": {},
+    "data": "2020-04-03",
+    "data_desfiliacao": "2024-03-19",
+    "parlamentar": 335,
+    "partido": 51
+  },
+  {
+    "id": 35,
+    "__str__": "Marco Abi Chedid - PTB - Partido Trabalhista Brasileiro",
+    "metadata": {},
+    "data": "2002-11-20",
+    "data_desfiliacao": null,
+    "parlamentar": 40,
+    "partido": 2
+  },
+  {
+    "id": 82,
+    "__str__": "Marcos Bernardelli - PSDB - Partido da Social Democracia Brasileira",
+    "metadata": {},
+    "data": "2011-05-23",
+    "data_desfiliacao": null,
+    "parlamentar": 302,
+    "partido": 8
+  },
+  {
+    "id": 7,
+    "__str__": "Maria José da Cunha - PT - Partido dos Trabalhadores",
+    "metadata": {},
+    "data": "1987-06-29",
+    "data_desfiliacao": null,
+    "parlamentar": 24,
+    "partido": 4
+  },
+  {
+    "id": 63,
+    "__str__": "Mariana Conti - PSOL - Partido Socialismo e Liberdade",
+    "metadata": {},
+    "data": "2007-03-16",
+    "data_desfiliacao": null,
+    "parlamentar": 314,
+    "partido": 26
+  },
+  {
+    "id": 175,
+    "__str__": "Marrom Cunha - MDB - Movimento Democrático Brasileiro",
+    "metadata": {},
+    "data": "2024-03-28",
+    "data_desfiliacao": null,
+    "parlamentar": 336,
+    "partido": 47
+  },
+  {
+    "id": 143,
+    "__str__": "Marrom Cunha - SDD - Solidariedade",
+    "metadata": {},
+    "data": "2020-01-27",
+    "data_desfiliacao": "2024-03-28",
+    "parlamentar": 336,
+    "partido": 43
+  },
+  {
+    "id": 21,
+    "__str__": "Miguel Arcanjo - PSC - Partido Social Cristão",
+    "metadata": {},
+    "data": "1999-05-10",
+    "data_desfiliacao": null,
+    "parlamentar": 285,
+    "partido": 10
+  },
+  {
+    "id": 191,
+    "__str__": "Mineiro do Espetinho - PODE - Podemos",
+    "metadata": {},
+    "data": "2025-05-07",
+    "data_desfiliacao": null,
+    "parlamentar": 349,
+    "partido": 46
+  },
+  {
+    "id": 148,
+    "__str__": "Nelson Hossri - PSD - Partido Social Democrático",
+    "metadata": {},
+    "data": "2020-03-11",
+    "data_desfiliacao": null,
+    "parlamentar": 316,
+    "partido": 34
+  },
+  {
+    "id": 135,
+    "__str__": "Nelson Hossri - PODE - Podemos",
+    "metadata": {},
+    "data": "2017-05-16",
+    "data_desfiliacao": "2020-03-10",
+    "parlamentar": 316,
+    "partido": 46
+  },
+  {
+    "id": 121,
+    "__str__": "Nelson Hossri - PTN - Partido Trabalhista Nacional",
+    "metadata": {},
+    "data": "2015-10-01",
+    "data_desfiliacao": "2017-05-16",
+    "parlamentar": 316,
+    "partido": 23
+  },
+  {
+    "id": 133,
+    "__str__": "Neusa do São João - PSB - Partido Socialista Brasileiro",
+    "metadata": {},
+    "data": "2016-04-04",
+    "data_desfiliacao": null,
+    "parlamentar": 303,
+    "partido": 7
+  },
+  {
+    "id": 101,
+    "__str__": "Neusa do São João - PSD - Partido Social Democrático",
+    "metadata": {},
+    "data": "2011-10-05",
+    "data_desfiliacao": "2016-02-29",
+    "parlamentar": 303,
+    "partido": 34
+  },
+  {
+    "id": 186,
+    "__str__": "Nick Schneider - PL - Partido Liberal",
+    "metadata": {},
+    "data": "2025-01-01",
+    "data_desfiliacao": null,
+    "parlamentar": 342,
+    "partido": 49
+  },
+  {
+    "id": 81,
+    "__str__": "Noel da Loja 11 - PR - Partido da República",
+    "metadata": {},
+    "data": "2007-10-05",
+    "data_desfiliacao": null,
+    "parlamentar": 270,
+    "partido": 27
+  },
+  {
+    "id": 58,
+    "__str__": "Noel da Loja 11 - PTB - Partido Trabalhista Brasileiro",
+    "metadata": {},
+    "data": "2006-04-18",
+    "data_desfiliacao": "2007-09-28",
+    "parlamentar": 270,
+    "partido": 2
+  },
+  {
+    "id": 164,
+    "__str__": "Otto Alejandro - PL - Partido Liberal",
+    "metadata": {},
+    "data": "2020-04-03",
+    "data_desfiliacao": null,
+    "parlamentar": 337,
+    "partido": 49
+  },
+  {
+    "id": 107,
+    "__str__": "Paolla Miguel - PT - Partido dos Trabalhadores",
+    "metadata": {},
+    "data": "2012-04-25",
+    "data_desfiliacao": null,
+    "parlamentar": 338,
+    "partido": 4
+  },
+  {
+    "id": 54,
+    "__str__": "Paulo Bufalo - PSOL - Partido Socialismo e Liberdade",
+    "metadata": {},
+    "data": "2005-09-29",
+    "data_desfiliacao": null,
+    "parlamentar": 15,
+    "partido": 26
+  },
+  {
+    "id": 16,
+    "__str__": "Paulo Bufalo - PT - Partido dos Trabalhadores",
+    "metadata": {},
+    "data": "1993-06-02",
+    "data_desfiliacao": "2005-09-20",
+    "parlamentar": 15,
+    "partido": 4
+  },
+  {
+    "id": 157,
+    "__str__": "Paulo Galterio - PL - Partido Liberal",
+    "metadata": {},
+    "data": "2020-04-03",
+    "data_desfiliacao": null,
+    "parlamentar": 286,
+    "partido": 49
+  },
+  {
+    "id": 70,
+    "__str__": "Paulo Galterio - PSB - Partido Socialista Brasileiro",
+    "metadata": {},
+    "data": "2007-09-11",
+    "data_desfiliacao": "2020-04-02",
+    "parlamentar": 286,
+    "partido": 7
+  },
+  {
+    "id": 141,
+    "__str__": "Paulo Gaspar - NOVO - Novo",
+    "metadata": {},
+    "data": "2019-06-28",
+    "data_desfiliacao": null,
+    "parlamentar": 339,
+    "partido": 52
+  },
+  {
+    "id": 177,
+    "__str__": "Paulo Haddad - PSD - Partido Social Democrático",
+    "metadata": {},
+    "data": "2024-03-25",
+    "data_desfiliacao": null,
+    "parlamentar": 321,
+    "partido": 34
+  },
+  {
+    "id": 138,
+    "__str__": "Paulo Haddad - CIDAD - Cidadania",
+    "metadata": {},
+    "data": "2019-03-23",
+    "data_desfiliacao": "2024-03-24",
+    "parlamentar": 321,
+    "partido": 48
+  },
+  {
+    "id": 38,
+    "__str__": "Paulo Haddad - PPS - Partido Popular Socialista",
+    "metadata": {},
+    "data": "2003-04-22",
+    "data_desfiliacao": "2019-03-22",
+    "parlamentar": 321,
+    "partido": 13
+  },
+  {
+    "id": 102,
+    "__str__": "Paulo Oya - PSC - Partido Social Cristão",
+    "metadata": {},
+    "data": "2011-10-06",
+    "data_desfiliacao": null,
+    "parlamentar": 16,
+    "partido": 10
+  },
+  {
+    "id": 51,
+    "__str__": "Paulo Oya - PDT - Partido Democrático Trabalhista",
+    "metadata": {},
+    "data": "2005-05-15",
+    "data_desfiliacao": "2011-09-29",
+    "parlamentar": 16,
+    "partido": 3
+  },
+  {
+    "id": 39,
+    "__str__": "Paulo Oya - PSB - Partido Socialista Brasileiro",
+    "metadata": {},
+    "data": "2003-05-17",
+    "data_desfiliacao": "2005-05-10",
+    "parlamentar": 16,
+    "partido": 7
+  },
+  {
+    "id": 27,
+    "__str__": "Paulo Oya - PPS - Partido Popular Socialista",
+    "metadata": {},
+    "data": "1999-09-01",
+    "data_desfiliacao": "2003-04-24",
+    "parlamentar": 16,
+    "partido": 13
+  },
+  {
+    "id": 83,
+    "__str__": "Pedro Tourinho - PT - Partido dos Trabalhadores",
+    "metadata": {},
+    "data": "2011-08-10",
+    "data_desfiliacao": null,
+    "parlamentar": 305,
+    "partido": 4
+  },
+  {
+    "id": 160,
+    "__str__": "Permínio Monteiro - PSB - Partido Socialista Brasileiro",
+    "metadata": {},
+    "data": "2020-04-03",
+    "data_desfiliacao": null,
+    "parlamentar": 318,
+    "partido": 7
+  },
+  {
+    "id": 87,
+    "__str__": "Permínio Monteiro - PV - Partido Verde",
+    "metadata": {},
+    "data": "2011-09-29",
+    "data_desfiliacao": "2020-03-11",
+    "parlamentar": 318,
+    "partido": 14
+  },
+  {
+    "id": 23,
+    "__str__": "Petterson Prado - PPS - Partido Popular Socialista",
+    "metadata": {},
+    "data": "1999-07-02",
+    "data_desfiliacao": null,
+    "parlamentar": 210,
+    "partido": 13
+  },
+  {
+    "id": 91,
+    "__str__": "Pr. Elias Azevedo - PSB - Partido Socialista Brasileiro",
+    "metadata": {},
+    "data": "2011-10-03",
+    "data_desfiliacao": null,
+    "parlamentar": 304,
+    "partido": 7
+  },
+  {
+    "id": 139,
+    "__str__": "Professor Alberto - PL - Partido Liberal",
+    "metadata": {},
+    "data": "2019-05-07",
+    "data_desfiliacao": null,
+    "parlamentar": 279,
+    "partido": 49
+  },
+  {
+    "id": 109,
+    "__str__": "Professor Alberto - PR - Partido da República",
+    "metadata": {},
+    "data": "2013-10-03",
+    "data_desfiliacao": "2019-05-07",
+    "parlamentar": 279,
+    "partido": 27
+  },
+  {
+    "id": 76,
+    "__str__": "Professor Alberto - DEM - Democratas",
+    "metadata": {},
+    "data": "2007-09-28",
+    "data_desfiliacao": "2013-04-03",
+    "parlamentar": 279,
+    "partido": 5
+  },
+  {
+    "id": 89,
+    "__str__": "Professor Ronaldo - PCdoB - Partido Comunista do Brasil",
+    "metadata": {},
+    "data": "2011-09-30",
+    "data_desfiliacao": null,
+    "parlamentar": 308,
+    "partido": 6
+  },
+  {
+    "id": 136,
+    "__str__": "Rafa Zimbaldi - PSB - Partido Socialista Brasileiro",
+    "metadata": {},
+    "data": "2018-04-05",
+    "data_desfiliacao": null,
+    "parlamentar": 271,
+    "partido": 7
+  },
+  {
+    "id": 71,
+    "__str__": "Rafa Zimbaldi - PP - Partido Progressista",
+    "metadata": {},
+    "data": "2007-09-23",
+    "data_desfiliacao": "2018-04-02",
+    "parlamentar": 271,
+    "partido": 16
+  },
+  {
+    "id": 59,
+    "__str__": "Rivail Pexe - PTB - Partido Trabalhista Brasileiro",
+    "metadata": {},
+    "data": "2006-04-18",
+    "data_desfiliacao": null,
+    "parlamentar": 272,
+    "partido": 2
+  },
+  {
+    "id": 190,
+    "__str__": "Roberto Alves - REPUB - Republicanos",
+    "metadata": {},
+    "data": "2019-08-15",
+    "data_desfiliacao": null,
+    "parlamentar": 306,
+    "partido": 50
+  },
+  {
+    "id": 88,
+    "__str__": "Roberto Alves - PRB - Partido Republicano Brasileiro",
+    "metadata": {},
+    "data": "2011-09-30",
+    "data_desfiliacao": "2019-08-14",
+    "parlamentar": 306,
+    "partido": 25
+  },
+  {
+    "id": 31,
+    "__str__": "Roberto Frati - PDT - Partido Democrático Trabalhista",
+    "metadata": {},
+    "data": "2001-10-03",
+    "data_desfiliacao": "2003-09-19",
+    "parlamentar": 18,
+    "partido": 3
+  },
+  {
+    "id": 167,
+    "__str__": "Rodrigo Farmadic - UNIÃO - União Brasil",
+    "metadata": {},
+    "data": "2022-02-09",
+    "data_desfiliacao": null,
+    "parlamentar": 319,
+    "partido": 53
+  },
+  {
+    "id": 149,
+    "__str__": "Rodrigo Farmadic - DEM - Democratas",
+    "metadata": {},
+    "data": "2020-03-13",
+    "data_desfiliacao": "2022-02-09",
+    "parlamentar": 319,
+    "partido": 5
+  },
+  {
+    "id": 84,
+    "__str__": "Rodrigo Farmadic - PP - Partido Progressista",
+    "metadata": {},
+    "data": "2011-08-12",
+    "data_desfiliacao": "2020-03-13",
+    "parlamentar": 319,
+    "partido": 16
+  },
+  {
+    "id": 37,
+    "__str__": "Romeu Santini - PMDB - Partido do Movimento Democrático Brasileiro",
+    "metadata": {},
+    "data": "2003-04-14",
+    "data_desfiliacao": null,
+    "parlamentar": 19,
+    "partido": 1
+  },
+  {
+    "id": 169,
+    "__str__": "Rubens Gás - PSB - Partido Socialista Brasileiro",
+    "metadata": {},
+    "data": "2022-05-11",
+    "data_desfiliacao": null,
+    "parlamentar": 320,
+    "partido": 7
+  },
+  {
+    "id": 168,
+    "__str__": "Rubens Gás - UNIÃO - União Brasil",
+    "metadata": {},
+    "data": "2022-02-09",
+    "data_desfiliacao": "2022-03-11",
+    "parlamentar": 320,
+    "partido": 53
+  },
+  {
+    "id": 145,
+    "__str__": "Rubens Gás - DEM - Democratas",
+    "metadata": {},
+    "data": "2020-03-05",
+    "data_desfiliacao": "2022-02-09",
+    "parlamentar": 320,
+    "partido": 5
+  },
+  {
+    "id": 119,
+    "__str__": "Rubens Gás - PSC - Partido Social Cristão",
+    "metadata": {},
+    "data": "2015-09-24",
+    "data_desfiliacao": "2020-03-05",
+    "parlamentar": 320,
+    "partido": 10
+  },
+  {
+    "id": 41,
+    "__str__": "Sebastião dos Santos - PMDB - Partido do Movimento Democrático Brasileiro",
+    "metadata": {},
+    "data": "2003-08-08",
+    "data_desfiliacao": null,
+    "parlamentar": 21,
+    "partido": 1
+  },
+  {
+    "id": 25,
+    "__str__": "Sebastião dos Santos - PFL - Partido da Frente Liberal",
+    "metadata": {},
+    "data": "1999-08-01",
+    "data_desfiliacao": "2003-08-01",
+    "parlamentar": 21,
+    "partido": 33
+  },
+  {
+    "id": 48,
+    "__str__": "Sebá Torres - PSB - Partido Socialista Brasileiro",
+    "metadata": {},
+    "data": "2005-01-01",
+    "data_desfiliacao": null,
+    "parlamentar": 277,
+    "partido": 7
+  },
+  {
+    "id": 61,
+    "__str__": "Serafim Júnior - PDT - Partido Democrático Trabalhista",
+    "metadata": {},
+    "data": "2007-02-10",
+    "data_desfiliacao": null,
+    "parlamentar": 17,
+    "partido": 3
+  },
+  {
+    "id": 24,
+    "__str__": "Serafim Júnior - PSDB - Partido da Social Democracia Brasileira",
+    "metadata": {},
+    "data": "1999-07-06",
+    "data_desfiliacao": "2007-02-01",
+    "parlamentar": 17,
+    "partido": 8
+  },
+  {
+    "id": 1,
+    "__str__": "Sérgio Benassi - PCdoB - Partido Comunista do Brasil",
+    "metadata": {},
+    "data": "1978-03-21",
+    "data_desfiliacao": null,
+    "parlamentar": 7,
+    "partido": 6
+  },
+  {
+    "id": 74,
+    "__str__": "Tadeu Marcos - PTB - Partido Trabalhista Brasileiro",
+    "metadata": {},
+    "data": "2007-09-28",
+    "data_desfiliacao": null,
+    "parlamentar": 22,
+    "partido": 2
+  },
+  {
+    "id": 194,
+    "__str__": "Tak - CIDAD - Cidadania",
+    "metadata": {},
+    "data": "2024-01-01",
+    "data_desfiliacao": null,
+    "parlamentar": 352,
+    "partido": 48
+  },
+  {
+    "id": 151,
+    "__str__": "Tenente Santini - PP - Partido Progressista",
+    "metadata": {},
+    "data": "2020-03-30",
+    "data_desfiliacao": null,
+    "parlamentar": 317,
+    "partido": 16
+  },
+  {
+    "id": 134,
+    "__str__": "Tenente Santini - PSD - Partido Social Democrático",
+    "metadata": {},
+    "data": "2016-06-29",
+    "data_desfiliacao": "2020-03-27",
+    "parlamentar": 317,
+    "partido": 34
+  },
+  {
+    "id": 52,
+    "__str__": "Teresinha de Carvalho - PSB - Partido Socialista Brasileiro",
+    "metadata": {},
+    "data": "2005-05-25",
+    "data_desfiliacao": null,
+    "parlamentar": 23,
+    "partido": 7
+  },
+  {
+    "id": 104,
+    "__str__": "Thiago Ferrari - PTB - Partido Trabalhista Brasileiro",
+    "metadata": {},
+    "data": "2011-10-06",
+    "data_desfiliacao": null,
+    "parlamentar": 275,
+    "partido": 2
+  },
+  {
+    "id": 62,
+    "__str__": "Thiago Ferrari - PMDB - Partido do Movimento Democrático Brasileiro",
+    "metadata": {},
+    "data": "2007-02-27",
+    "data_desfiliacao": "2011-10-05",
+    "parlamentar": 275,
+    "partido": 1
+  },
+  {
+    "id": 117,
+    "__str__": "Tico Costa - PP - Partido Progressista",
+    "metadata": {},
+    "data": "2015-07-07",
+    "data_desfiliacao": null,
+    "parlamentar": 307,
+    "partido": 16
+  },
+  {
+    "id": 111,
+    "__str__": "Tico Costa - SDD - Solidariedade",
+    "metadata": {},
+    "data": "2013-10-22",
+    "data_desfiliacao": "2015-07-06",
+    "parlamentar": 307,
     "partido": 43
   },
   {
     "id": 97,
-    "__str__": "Hermes Câmara - PSDB - PARTIDO DA SOCIAL DEMOCRACIA BRASILEIRA",
-    "link_detail_backend": "/parlamentar/filiacao/97",
+    "__str__": "Tico Costa - PP - Partido Progressista",
     "metadata": {},
-    "data": "2024-01-01",
-    "data_desfiliacao": "2024-04-01",
-    "parlamentar": 80,
+    "data": "2011-10-04",
+    "data_desfiliacao": "2013-10-21",
+    "parlamentar": 307,
+    "partido": 16
+  },
+  {
+    "id": 12,
+    "__str__": "Valdir Terrazan - PSDB - Partido da Social Democracia Brasileira",
+    "metadata": {},
+    "data": "1990-02-10",
+    "data_desfiliacao": null,
+    "parlamentar": 273,
     "partido": 8
   },
   {
-    "id": 72,
-    "__str__": "Hermes Câmara - PTB - PARTIDO TRABALHISTA BRASILEIRO",
-    "link_detail_backend": "/parlamentar/filiacao/72",
+    "id": 13,
+    "__str__": "Vicente Carvalho - PV - Partido Verde",
     "metadata": {},
-    "data": "2020-01-01",
-    "data_desfiliacao": "2023-12-31",
-    "parlamentar": 80,
-    "partido": 2
-  },
-  {
-    "id": 115,
-    "__str__": "Irapoã Nóbrega - REPUB - REPUBLICANOS",
-    "link_detail_backend": "/parlamentar/filiacao/115",
-    "metadata": {},
-    "data": "2024-01-01",
+    "data": "1990-03-01",
     "data_desfiliacao": null,
-    "parlamentar": 98,
-    "partido": 41
-  },
-  {
-    "id": 116,
-    "__str__": "João Batista Torres - DC - Democracia Cristã",
-    "link_detail_backend": "/parlamentar/filiacao/116",
-    "metadata": {},
-    "data": "2024-01-01",
-    "data_desfiliacao": "2026-08-24",
-    "parlamentar": 99,
-    "partido": 44
-  },
-  {
-    "id": 62,
-    "__str__": "Julia Arruda - PCdoB - PARTIDO COMUNISTA DO BRASIL",
-    "link_detail_backend": "/parlamentar/filiacao/62",
-    "metadata": {},
-    "data": "2020-04-01",
-    "data_desfiliacao": null,
-    "parlamentar": 18,
-    "partido": 6
-  },
-  {
-    "id": 1,
-    "__str__": "Julia Arruda - PDT - PARTIDO DEMOCRÁTICO TRABALHISTA",
-    "link_detail_backend": "/parlamentar/filiacao/1",
-    "metadata": {},
-    "data": "2016-01-01",
-    "data_desfiliacao": "2020-03-01",
-    "parlamentar": 18,
-    "partido": 3
-  },
-  {
-    "id": 92,
-    "__str__": "Klaus Araújo - PSDB - PARTIDO DA SOCIAL DEMOCRACIA BRASILEIRA",
-    "link_detail_backend": "/parlamentar/filiacao/92",
-    "metadata": {},
-    "data": "2023-08-29",
-    "data_desfiliacao": null,
-    "parlamentar": 19,
-    "partido": 8
-  },
-  {
-    "id": 23,
-    "__str__": "Klaus Araújo - SD - SOLIDARIEDADE",
-    "link_detail_backend": "/parlamentar/filiacao/23",
-    "metadata": {},
-    "data": "2018-01-01",
-    "data_desfiliacao": "2022-08-01",
-    "parlamentar": 19,
-    "partido": 32
-  },
-  {
-    "id": 95,
-    "__str__": "Kleber Fernandes - REPUB - REPUBLICANOS",
-    "link_detail_backend": "/parlamentar/filiacao/95",
-    "metadata": {},
-    "data": "2024-03-02",
-    "data_desfiliacao": null,
-    "parlamentar": 20,
-    "partido": 41
-  },
-  {
-    "id": 58,
-    "__str__": "Kleber Fernandes - PSDB - PARTIDO DA SOCIAL DEMOCRACIA BRASILEIRA",
-    "link_detail_backend": "/parlamentar/filiacao/58",
-    "metadata": {},
-    "data": "2020-04-01",
-    "data_desfiliacao": "2024-02-29",
-    "parlamentar": 20,
-    "partido": 8
-  },
-  {
-    "id": 14,
-    "__str__": "Kleber Fernandes - PDT - PARTIDO DEMOCRÁTICO TRABALHISTA",
-    "link_detail_backend": "/parlamentar/filiacao/14",
-    "metadata": {},
-    "data": "2012-01-01",
-    "data_desfiliacao": "2020-03-01",
-    "parlamentar": 20,
-    "partido": 3
-  },
-  {
-    "id": 128,
-    "__str__": "Leo Souza - PSDB - PARTIDO DA SOCIAL DEMOCRACIA BRASILEIRA",
-    "link_detail_backend": "/parlamentar/filiacao/128",
-    "metadata": {},
-    "data": "2026-04-03",
-    "data_desfiliacao": null,
-    "parlamentar": 100,
-    "partido": 8
-  },
-  {
-    "id": 123,
-    "__str__": "Leo Souza - REPUB - REPUBLICANOS",
-    "link_detail_backend": "/parlamentar/filiacao/123",
-    "metadata": {},
-    "data": "2024-01-01",
-    "data_desfiliacao": "2026-04-03",
-    "parlamentar": 100,
-    "partido": 41
-  },
-  {
-    "id": 125,
-    "__str__": "Luciano Nascimento - PSD - PARTIDO SOCIAL DEMOCRÁTICO",
-    "link_detail_backend": "/parlamentar/filiacao/125",
-    "metadata": {},
-    "data": "2024-07-01",
-    "data_desfiliacao": null,
-    "parlamentar": 79,
-    "partido": 28
-  },
-  {
-    "id": 70,
-    "__str__": "Luciano Nascimento - PTB - PARTIDO TRABALHISTA BRASILEIRO",
-    "link_detail_backend": "/parlamentar/filiacao/70",
-    "metadata": {},
-    "data": "2020-01-01",
-    "data_desfiliacao": "2024-06-30",
-    "parlamentar": 79,
-    "partido": 2
-  },
-  {
-    "id": 60,
-    "__str__": "Luiz Almir - PSDB - PARTIDO DA SOCIAL DEMOCRACIA BRASILEIRA",
-    "link_detail_backend": "/parlamentar/filiacao/60",
-    "metadata": {},
-    "data": "2020-04-01",
-    "data_desfiliacao": null,
-    "parlamentar": 21,
-    "partido": 8
-  },
-  {
-    "id": 43,
-    "__str__": "Marcos Antonio - PSOL - PARTIDO SOCIALISMO E LIBERDADE",
-    "link_detail_backend": "/parlamentar/filiacao/43",
-    "metadata": {},
-    "data": "2012-01-01",
-    "data_desfiliacao": null,
-    "parlamentar": 63,
-    "partido": 26
-  },
-  {
-    "id": 102,
-    "__str__": "Margarete Régia - REPUB - REPUBLICANOS",
-    "link_detail_backend": "/parlamentar/filiacao/102",
-    "metadata": {},
-    "data": "2024-04-04",
-    "data_desfiliacao": null,
-    "parlamentar": 78,
-    "partido": 41
-  },
-  {
-    "id": 71,
-    "__str__": "Margarete Régia - PROS - PARTIDO REPUBLICANO DA ORDEM SOCIAL",
-    "link_detail_backend": "/parlamentar/filiacao/71",
-    "metadata": {},
-    "data": "2020-01-01",
-    "data_desfiliacao": "2024-04-04",
-    "parlamentar": 78,
-    "partido": 31
-  },
-  {
-    "id": 48,
-    "__str__": "Maurício Gurgel - PV - PARTIDO VERDE",
-    "link_detail_backend": "/parlamentar/filiacao/48",
-    "metadata": {},
-    "data": "2020-03-11",
-    "data_desfiliacao": null,
-    "parlamentar": 72,
+    "parlamentar": 282,
     "partido": 14
   },
   {
-    "id": 69,
-    "__str__": "Milklei Leite - PV - PARTIDO VERDE",
-    "link_detail_backend": "/parlamentar/filiacao/69",
+    "id": 187,
+    "__str__": "Vini Oliveira - CIDAD - Cidadania",
     "metadata": {},
-    "data": "2020-01-01",
+    "data": "2025-01-01",
     "data_desfiliacao": null,
-    "parlamentar": 77,
-    "partido": 14
+    "parlamentar": 341,
+    "partido": 48
   },
   {
-    "id": 16,
-    "__str__": "Natália Bonavides - PT - PARTIDO DOS TRABALHADORES",
-    "link_detail_backend": "/parlamentar/filiacao/16",
+    "id": 156,
+    "__str__": "Vinicius Gratti - PP - Partido Progressista",
     "metadata": {},
-    "data": "2015-01-01",
+    "data": "2020-04-03",
     "data_desfiliacao": null,
-    "parlamentar": 22,
-    "partido": 4
+    "parlamentar": 274,
+    "partido": 16
   },
   {
-    "id": 52,
-    "__str__": "Ney Lopes Jr - PDT - PARTIDO DEMOCRÁTICO TRABALHISTA",
-    "link_detail_backend": "/parlamentar/filiacao/52",
+    "id": 132,
+    "__str__": "Vinicius Gratti - PSB - Partido Socialista Brasileiro",
     "metadata": {},
-    "data": "2020-04-01",
-    "data_desfiliacao": null,
-    "parlamentar": 23,
-    "partido": 3
-  },
-  {
-    "id": 21,
-    "__str__": "Ney Lopes Jr - PSD - PARTIDO SOCIAL DEMOCRÁTICO",
-    "link_detail_backend": "/parlamentar/filiacao/21",
-    "metadata": {},
-    "data": "2017-02-01",
-    "data_desfiliacao": "2020-03-16",
-    "parlamentar": 23,
-    "partido": 28
-  },
-  {
-    "id": 130,
-    "__str__": "Nina Souza - PL - PARTIDO LIBERAL",
-    "link_detail_backend": "/parlamentar/filiacao/130",
-    "metadata": {},
-    "data": "2026-04-02",
-    "data_desfiliacao": null,
-    "parlamentar": 24,
-    "partido": 40
-  },
-  {
-    "id": 100,
-    "__str__": "Nina Souza - UNIÃO BRASIL - União Brasil",
-    "link_detail_backend": "/parlamentar/filiacao/100",
-    "metadata": {},
-    "data": "2024-04-03",
-    "data_desfiliacao": "2026-04-01",
-    "parlamentar": 24,
-    "partido": 42
-  },
-  {
-    "id": 22,
-    "__str__": "Nina Souza - PDT - PARTIDO DEMOCRÁTICO TRABALHISTA",
-    "link_detail_backend": "/parlamentar/filiacao/22",
-    "metadata": {},
-    "data": "2017-01-01",
-    "data_desfiliacao": "2024-04-01",
-    "parlamentar": 24,
-    "partido": 3
-  },
-  {
-    "id": 98,
-    "__str__": "Nivaldo Bacurau - UNIÃO BRASIL - União Brasil",
-    "link_detail_backend": "/parlamentar/filiacao/98",
-    "metadata": {},
-    "data": "2024-04-01",
-    "data_desfiliacao": null,
-    "parlamentar": 87,
-    "partido": 42
-  },
-  {
-    "id": 79,
-    "__str__": "Nivaldo Bacurau - PSB - PARTIDO SOCIALISTA BRASILEIRO",
-    "link_detail_backend": "/parlamentar/filiacao/79",
-    "metadata": {},
-    "data": "2020-01-01",
-    "data_desfiliacao": "2024-03-13",
-    "parlamentar": 87,
+    "data": "2016-04-04",
+    "data_desfiliacao": "2020-04-02",
+    "parlamentar": 274,
     "partido": 7
   },
   {
-    "id": 86,
-    "__str__": "Paulinho Freire - UNIÃO BRASIL - União Brasil",
-    "link_detail_backend": "/parlamentar/filiacao/86",
+    "id": 99,
+    "__str__": "Vinicius Gratti - PSD - Partido Social Democrático",
     "metadata": {},
-    "data": "2022-03-31",
-    "data_desfiliacao": null,
-    "parlamentar": 25,
-    "partido": 42
-  },
-  {
-    "id": 54,
-    "__str__": "Paulinho Freire - PDT - PARTIDO DEMOCRÁTICO TRABALHISTA",
-    "link_detail_backend": "/parlamentar/filiacao/54",
-    "metadata": {},
-    "data": "2020-04-01",
-    "data_desfiliacao": "2022-03-30",
-    "parlamentar": 25,
-    "partido": 3
-  },
-  {
-    "id": 29,
-    "__str__": "Paulinho Freire - PSDB - PARTIDO DA SOCIAL DEMOCRACIA BRASILEIRA",
-    "link_detail_backend": "/parlamentar/filiacao/29",
-    "metadata": {},
-    "data": "2010-01-01",
-    "data_desfiliacao": "2020-03-01",
-    "parlamentar": 25,
-    "partido": 8
-  },
-  {
-    "id": 44,
-    "__str__": "Paulo Freire - PSDB - PARTIDO DA SOCIAL DEMOCRACIA BRASILEIRA",
-    "link_detail_backend": "/parlamentar/filiacao/44",
-    "metadata": {},
-    "data": "2012-01-01",
-    "data_desfiliacao": null,
-    "parlamentar": 64,
-    "partido": 8
-  },
-  {
-    "id": 80,
-    "__str__": "Pedro Gorki - PCdoB - PARTIDO COMUNISTA DO BRASIL",
-    "link_detail_backend": "/parlamentar/filiacao/80",
-    "metadata": {},
-    "data": "2020-01-01",
-    "data_desfiliacao": null,
-    "parlamentar": 88,
-    "partido": 6
-  },
-  {
-    "id": 118,
-    "__str__": "Pedro Henrique - PP - PARTIDO PROGRESSISTA",
-    "link_detail_backend": "/parlamentar/filiacao/118",
-    "metadata": {},
-    "data": "2024-01-01",
-    "data_desfiliacao": null,
-    "parlamentar": 102,
-    "partido": 16
-  },
-  {
-    "id": 103,
-    "__str__": "Peixoto - REPUB - REPUBLICANOS",
-    "link_detail_backend": "/parlamentar/filiacao/103",
-    "metadata": {},
-    "data": "2024-04-09",
-    "data_desfiliacao": null,
-    "parlamentar": 82,
-    "partido": 41
-  },
-  {
-    "id": 74,
-    "__str__": "Peixoto - PTB - PARTIDO TRABALHISTA BRASILEIRO",
-    "link_detail_backend": "/parlamentar/filiacao/74",
-    "metadata": {},
-    "data": "2020-01-01",
-    "data_desfiliacao": "2024-04-08",
-    "parlamentar": 82,
-    "partido": 2
-  },
-  {
-    "id": 96,
-    "__str__": "Preto Aquino - PODE - PODEMOS",
-    "link_detail_backend": "/parlamentar/filiacao/96",
-    "metadata": {},
-    "data": "2024-03-18",
-    "data_desfiliacao": null,
-    "parlamentar": 26,
-    "partido": 23
-  },
-  {
-    "id": 63,
-    "__str__": "Preto Aquino - PSD - PARTIDO SOCIAL DEMOCRÁTICO",
-    "link_detail_backend": "/parlamentar/filiacao/63",
-    "metadata": {},
-    "data": "2020-04-01",
-    "data_desfiliacao": "2024-03-16",
-    "parlamentar": 26,
-    "partido": 28
-  },
-  {
-    "id": 30,
-    "__str__": "Preto Aquino - PATRI - PATRIOTA",
-    "link_detail_backend": "/parlamentar/filiacao/30",
-    "metadata": {},
-    "data": "2018-01-05",
-    "data_desfiliacao": "2020-01-01",
-    "parlamentar": 26,
-    "partido": 38
-  },
-  {
-    "id": 68,
-    "__str__": "Professor Robério Paulino - PSOL - PARTIDO SOCIALISMO E LIBERDADE",
-    "link_detail_backend": "/parlamentar/filiacao/68",
-    "metadata": {},
-    "data": "2020-01-01",
-    "data_desfiliacao": null,
-    "parlamentar": 76,
-    "partido": 26
-  },
-  {
-    "id": 50,
-    "__str__": "Raimundo Jorge - SD - SOLIDARIEDADE",
-    "link_detail_backend": "/parlamentar/filiacao/50",
-    "metadata": {},
-    "data": "2015-11-06",
-    "data_desfiliacao": null,
-    "parlamentar": 73,
-    "partido": 32
-  },
-  {
-    "id": 108,
-    "__str__": "Raniere Barbosa - UNIÃO BRASIL - União Brasil",
-    "link_detail_backend": "/parlamentar/filiacao/108",
-    "metadata": {},
-    "data": "2024-04-01",
-    "data_desfiliacao": null,
-    "parlamentar": 27,
-    "partido": 42
-  },
-  {
-    "id": 28,
-    "__str__": "Raniere Barbosa - AVANTE - AVANTE",
-    "link_detail_backend": "/parlamentar/filiacao/28",
-    "metadata": {},
-    "data": "2018-02-01",
-    "data_desfiliacao": "2023-09-13",
-    "parlamentar": 27,
-    "partido": 37
-  },
-  {
-    "id": 84,
-    "__str__": "Robson Carvalho - UNIÃO BRASIL - União Brasil",
-    "link_detail_backend": "/parlamentar/filiacao/84",
-    "metadata": {},
-    "data": "2022-03-31",
-    "data_desfiliacao": null,
-    "parlamentar": 28,
-    "partido": 42
-  },
-  {
-    "id": 55,
-    "__str__": "Robson Carvalho - PDT - PARTIDO DEMOCRÁTICO TRABALHISTA",
-    "link_detail_backend": "/parlamentar/filiacao/55",
-    "metadata": {},
-    "data": "2020-04-01",
-    "data_desfiliacao": "2022-03-30",
-    "parlamentar": 28,
-    "partido": 3
-  },
-  {
-    "id": 25,
-    "__str__": "Robson Carvalho - PMB - PARTIDO DA MULHER BRASILEIRA",
-    "link_detail_backend": "/parlamentar/filiacao/25",
-    "metadata": {},
-    "data": "2016-02-01",
-    "data_desfiliacao": "2020-03-01",
-    "parlamentar": 28,
-    "partido": 35
-  },
-  {
-    "id": 119,
-    "__str__": "Samanda - PT - PARTIDO DOS TRABALHADORES",
-    "link_detail_backend": "/parlamentar/filiacao/119",
-    "metadata": {},
-    "data": "2024-01-01",
-    "data_desfiliacao": null,
-    "parlamentar": 103,
-    "partido": 4
-  },
-  {
-    "id": 42,
-    "__str__": "Sandro Pimentel - PSOL - PARTIDO SOCIALISMO E LIBERDADE",
-    "link_detail_backend": "/parlamentar/filiacao/42",
-    "metadata": {},
-    "data": "2012-01-01",
-    "data_desfiliacao": null,
-    "parlamentar": 44,
-    "partido": 26
-  },
-  {
-    "id": 26,
-    "__str__": "Sandro Pimentel - PSOL - PARTIDO SOCIALISMO E LIBERDADE",
-    "link_detail_backend": "/parlamentar/filiacao/26",
-    "metadata": {},
-    "data": "2010-01-01",
-    "data_desfiliacao": null,
-    "parlamentar": 29,
-    "partido": 26
-  },
-  {
-    "id": 31,
-    "__str__": "Sérgio Pinheiro - PATRI - PATRIOTA",
-    "link_detail_backend": "/parlamentar/filiacao/31",
-    "metadata": {},
-    "data": "2017-01-01",
-    "data_desfiliacao": null,
-    "parlamentar": 32,
-    "partido": 38
-  },
-  {
-    "id": 114,
-    "__str__": "Subtenente Eliabe - PL - PARTIDO LIBERAL",
-    "link_detail_backend": "/parlamentar/filiacao/114",
-    "metadata": {},
-    "data": "2024-01-01",
-    "data_desfiliacao": null,
-    "parlamentar": 96,
-    "partido": 40
+    "data": "2011-10-05",
+    "data_desfiliacao": "2016-02-29",
+    "parlamentar": 274,
+    "partido": 34
   },
   {
     "id": 64,
-    "__str__": "Sueldo Medeiros - PROS - PARTIDO REPUBLICANO DA ORDEM SOCIAL",
-    "link_detail_backend": "/parlamentar/filiacao/64",
+    "__str__": "Vinicius Gratti - DEM - Democratas",
     "metadata": {},
-    "data": "2020-04-01",
-    "data_desfiliacao": null,
-    "parlamentar": 30,
-    "partido": 31
+    "data": "2007-04-25",
+    "data_desfiliacao": "2011-09-29",
+    "parlamentar": 274,
+    "partido": 5
   },
   {
-    "id": 24,
-    "__str__": "Sueldo Medeiros - PHS - PARTIDO HUMANISTA DA SOLIDARIEDADE",
-    "link_detail_backend": "/parlamentar/filiacao/24",
+    "id": 42,
+    "__str__": "Vinicius Gratti - PDT - Partido Democrático Trabalhista",
     "metadata": {},
-    "data": "2017-03-01",
-    "data_desfiliacao": "2020-03-01",
-    "parlamentar": 30,
-    "partido": 20
+    "data": "2003-09-15",
+    "data_desfiliacao": "2007-03-15",
+    "parlamentar": 274,
+    "partido": 3
+  },
+  {
+    "id": 188,
+    "__str__": "Wagner Romão - PT - Partido dos Trabalhadores",
+    "metadata": {},
+    "data": "2025-01-01",
+    "data_desfiliacao": null,
+    "parlamentar": 345,
+    "partido": 4
   },
   {
     "id": 124,
-    "__str__": "Tárcio de Eudiane - UNIÃO BRASIL - União Brasil",
-    "link_detail_backend": "/parlamentar/filiacao/124",
+    "__str__": "Waltinho - PTB - Partido Trabalhista Brasileiro",
     "metadata": {},
-    "data": "2024-01-01",
+    "data": "2015-11-30",
     "data_desfiliacao": null,
-    "parlamentar": 104,
-    "partido": 42
+    "parlamentar": 327,
+    "partido": 2
   },
   {
-    "id": 82,
-    "__str__": "Tércio Tinôco - UNIÃO BRASIL - União Brasil",
-    "link_detail_backend": "/parlamentar/filiacao/82",
+    "id": 128,
+    "__str__": "Zé Carlos - PSB - Partido Socialista Brasileiro",
     "metadata": {},
-    "data": "2022-03-31",
+    "data": "2016-04-01",
     "data_desfiliacao": null,
-    "parlamentar": 75,
-    "partido": 42
-  },
-  {
-    "id": 66,
-    "__str__": "Tércio Tinôco - PP - PARTIDO PROGRESSISTA",
-    "link_detail_backend": "/parlamentar/filiacao/66",
-    "metadata": {},
-    "data": "2020-01-01",
-    "data_desfiliacao": "2022-02-22",
-    "parlamentar": 75,
-    "partido": 16
-  },
-  {
-    "id": 126,
-    "__str__": "Thabatta Pimenta - PV - PARTIDO VERDE",
-    "link_detail_backend": "/parlamentar/filiacao/126",
-    "metadata": {},
-    "data": "2026-04-02",
-    "data_desfiliacao": null,
-    "parlamentar": 105,
-    "partido": 14
-  },
-  {
-    "id": 120,
-    "__str__": "Thabatta Pimenta - PSOL - PARTIDO SOCIALISMO E LIBERDADE",
-    "link_detail_backend": "/parlamentar/filiacao/120",
-    "metadata": {},
-    "data": "2024-01-01",
-    "data_desfiliacao": "2026-04-02",
-    "parlamentar": 105,
-    "partido": 26
+    "parlamentar": 266,
+    "partido": 7
   },
   {
     "id": 113,
-    "__str__": "Tony Henrique - PL - PARTIDO LIBERAL",
-    "link_detail_backend": "/parlamentar/filiacao/113",
+    "__str__": "Zé Carlos - SDD - Solidariedade",
     "metadata": {},
-    "data": "2024-01-01",
-    "data_desfiliacao": null,
-    "parlamentar": 97,
-    "partido": 40
+    "data": "2015-01-01",
+    "data_desfiliacao": "2016-03-01",
+    "parlamentar": 266,
+    "partido": 43
   },
   {
-    "id": 34,
-    "__str__": "Ubaldo Fernandes - PTC - PARTIDO TRABALHISTA CRISTÃO",
-    "link_detail_backend": "/parlamentar/filiacao/34",
+    "id": 94,
+    "__str__": "Zé Carlos - PMDB - Partido do Movimento Democrático Brasileiro",
     "metadata": {},
-    "data": "2018-01-01",
-    "data_desfiliacao": null,
-    "parlamentar": 38,
-    "partido": 9
+    "data": "2011-10-04",
+    "data_desfiliacao": "2014-12-31",
+    "parlamentar": 266,
+    "partido": 1
   },
   {
-    "id": 27,
-    "__str__": "Ubaldo Fernandes - PTC - PARTIDO TRABALHISTA CRISTÃO",
-    "link_detail_backend": "/parlamentar/filiacao/27",
+    "id": 56,
+    "__str__": "Zé Carlos - PDT - Partido Democrático Trabalhista",
     "metadata": {},
-    "data": "2018-01-01",
-    "data_desfiliacao": null,
-    "parlamentar": 31,
-    "partido": 9
+    "data": "2005-09-30",
+    "data_desfiliacao": "2011-09-29",
+    "parlamentar": 266,
+    "partido": 3
   },
   {
-    "id": 90,
-    "__str__": "Zé Humberto - PP - PARTIDO PROGRESSISTA",
-    "link_detail_backend": "/parlamentar/filiacao/90",
+    "id": 103,
+    "__str__": "Zé Cunhado - PP - Partido Progressista",
     "metadata": {},
-    "data": "2020-01-01",
+    "data": "2011-10-06",
     "data_desfiliacao": null,
-    "parlamentar": 91,
+    "parlamentar": 267,
     "partido": 16
+  },
+  {
+    "id": 79,
+    "__str__": "Zé Cunhado - PDT - Partido Democrático Trabalhista",
+    "metadata": {},
+    "data": "2007-10-02",
+    "data_desfiliacao": "2011-10-05",
+    "parlamentar": 267,
+    "partido": 3
+  },
+  {
+    "id": 66,
+    "__str__": "Zé do Gelo - PV - Partido Verde",
+    "metadata": {},
+    "data": "2007-08-18",
+    "data_desfiliacao": null,
+    "parlamentar": 281,
+    "partido": 14
+  },
+  {
+    "id": 122,
+    "__str__": "Ângelo Diniz - PSD - Partido Social Democrático",
+    "metadata": {},
+    "data": "2015-10-01",
+    "data_desfiliacao": null,
+    "parlamentar": 323,
+    "partido": 34
   }
 ]

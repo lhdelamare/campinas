@@ -345,7 +345,7 @@ export function ProjetosPage() {
                 htmlFor="filter-bairro"
                 className="font-label text-[11px] uppercase tracking-wider text-slate-500 block mb-1.5"
               >
-                Bairro de Natal
+                Bairro de Campinas
               </label>
               <select
                 id="filter-bairro"

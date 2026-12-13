@@ -29,7 +29,7 @@ export function App() {
           <Route path="/bairros" element={<BairrosPage />} />
           <Route path="/projetos" element={<ProjetosPage />} />
           <Route path="/votacoes" element={<VotacoesPage />} />
-          <Route path="/admin-natal" element={<AdminPage />} />
+          <Route path="/admin-campinas" element={<AdminPage />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
       </Layout>

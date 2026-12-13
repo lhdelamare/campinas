@@ -1,524 +1,1834 @@
 [
   {
-    "id": 23,
-    "__str__": "Albert Dickson - Presidente",
-    "link_detail_backend": "",
+    "id": 9,
+    "__str__": "Aurélio Cláudio - 1º Secretário",
     "metadata": {},
-    "parlamentar": 34,
-    "cargo": 1,
-    "mesa_diretora": 2
+    "parlamentar": 6,
+    "cargo": 6,
+    "mesa_diretora": 102
   },
   {
-    "id": 78,
-    "__str__": "Eriko Jacome - Presidente",
-    "link_detail_backend": "",
+    "id": 224,
+    "__str__": "Guilherme Teixeira - 1º Secretário",
     "metadata": {},
-    "parlamentar": 12,
-    "cargo": 1,
-    "mesa_diretora": 9
+    "parlamentar": 344,
+    "cargo": 6,
+    "mesa_diretora": 121
   },
   {
-    "id": 70,
-    "__str__": "Eriko Jacome - Presidente",
-    "link_detail_backend": "",
+    "id": 165,
+    "__str__": "Luiz Lauro Filho - 1º Secretário",
     "metadata": {},
-    "parlamentar": 12,
-    "cargo": 1,
-    "mesa_diretora": 8
-  },
-  {
-    "id": 64,
-    "__str__": "Eriko Jacome - Presidente",
-    "link_detail_backend": "",
-    "metadata": {},
-    "parlamentar": 12,
-    "cargo": 1,
-    "mesa_diretora": 6
-  },
-  {
-    "id": 50,
-    "__str__": "Paulinho Freire - Presidente",
-    "link_detail_backend": "",
-    "metadata": {},
-    "parlamentar": 25,
-    "cargo": 1,
-    "mesa_diretora": 5
-  },
-  {
-    "id": 42,
-    "__str__": "Paulinho Freire - Presidente",
-    "link_detail_backend": "",
-    "metadata": {},
-    "parlamentar": 25,
-    "cargo": 1,
-    "mesa_diretora": 4
-  },
-  {
-    "id": 36,
-    "__str__": "Paulinho Freire - Presidente",
-    "link_detail_backend": "",
-    "metadata": {},
-    "parlamentar": 25,
-    "cargo": 1,
-    "mesa_diretora": 3
-  },
-  {
-    "id": 29,
-    "__str__": "Paulinho Freire - Presidente",
-    "link_detail_backend": "",
-    "metadata": {},
-    "parlamentar": 25,
-    "cargo": 1,
-    "mesa_diretora": 1
-  },
-  {
-    "id": 59,
-    "__str__": "Aldo Clemente - Primeiro-Secretário",
-    "link_detail_backend": "",
-    "metadata": {},
-    "parlamentar": 43,
-    "cargo": 3,
-    "mesa_diretora": 6
-  },
-  {
-    "id": 52,
-    "__str__": "Felipe Alves - Primeiro-Secretário",
-    "link_detail_backend": "",
-    "metadata": {},
-    "parlamentar": 14,
-    "cargo": 3,
-    "mesa_diretora": 5
-  },
-  {
-    "id": 31,
-    "__str__": "Felipe Alves - Primeiro-Secretário",
-    "link_detail_backend": "",
-    "metadata": {},
-    "parlamentar": 14,
-    "cargo": 3,
-    "mesa_diretora": 1
-  },
-  {
-    "id": 38,
-    "__str__": "Felipe Alves - Primeiro-Secretário",
-    "link_detail_backend": "",
-    "metadata": {},
-    "parlamentar": 14,
-    "cargo": 3,
-    "mesa_diretora": 3
-  },
-  {
-    "id": 44,
-    "__str__": "Felipe Alves - Primeiro-Secretário",
-    "link_detail_backend": "",
-    "metadata": {},
-    "parlamentar": 14,
-    "cargo": 3,
-    "mesa_diretora": 4
-  },
-  {
-    "id": 25,
-    "__str__": "Franklin Capistrano - Primeiro-Secretário",
-    "link_detail_backend": "",
-    "metadata": {},
-    "parlamentar": 40,
-    "cargo": 3,
-    "mesa_diretora": 2
-  },
-  {
-    "id": 80,
-    "__str__": "Kleber Fernandes - Primeiro-Secretário",
-    "link_detail_backend": "",
-    "metadata": {},
-    "parlamentar": 20,
-    "cargo": 3,
-    "mesa_diretora": 9
-  },
-  {
-    "id": 72,
-    "__str__": "Kleber Fernandes - Primeiro-Secretário",
-    "link_detail_backend": "",
-    "metadata": {},
-    "parlamentar": 20,
-    "cargo": 3,
-    "mesa_diretora": 8
-  },
-  {
-    "id": 65,
-    "__str__": "Hermes Câmara - Primeiro Vice-Presidente",
-    "link_detail_backend": "",
-    "metadata": {},
-    "parlamentar": 80,
-    "cargo": 2,
-    "mesa_diretora": 6
-  },
-  {
-    "id": 24,
-    "__str__": "Júlio Protásio - Primeiro Vice-Presidente",
-    "link_detail_backend": "",
-    "metadata": {},
-    "parlamentar": 35,
-    "cargo": 2,
-    "mesa_diretora": 2
-  },
-  {
-    "id": 51,
-    "__str__": "Klaus Araújo - Primeiro Vice-Presidente",
-    "link_detail_backend": "",
-    "metadata": {},
-    "parlamentar": 19,
-    "cargo": 2,
-    "mesa_diretora": 5
-  },
-  {
-    "id": 43,
-    "__str__": "Klaus Araújo - Primeiro Vice-Presidente",
-    "link_detail_backend": "",
-    "metadata": {},
-    "parlamentar": 19,
-    "cargo": 2,
-    "mesa_diretora": 4
-  },
-  {
-    "id": 30,
-    "__str__": "Nina Souza - Primeiro Vice-Presidente",
-    "link_detail_backend": "",
-    "metadata": {},
-    "parlamentar": 24,
-    "cargo": 2,
-    "mesa_diretora": 1
-  },
-  {
-    "id": 37,
-    "__str__": "Nina Souza - Primeiro Vice-Presidente",
-    "link_detail_backend": "",
-    "metadata": {},
-    "parlamentar": 24,
-    "cargo": 2,
-    "mesa_diretora": 3
-  },
-  {
-    "id": 71,
-    "__str__": "Robson Carvalho - Primeiro Vice-Presidente",
-    "link_detail_backend": "",
-    "metadata": {},
-    "parlamentar": 28,
-    "cargo": 2,
-    "mesa_diretora": 8
-  },
-  {
-    "id": 79,
-    "__str__": "Robson Carvalho - Primeiro Vice-Presidente",
-    "link_detail_backend": "",
-    "metadata": {},
-    "parlamentar": 28,
-    "cargo": 2,
-    "mesa_diretora": 9
+    "parlamentar": 291,
+    "cargo": 6,
+    "mesa_diretora": 106
   },
   {
     "id": 28,
-    "__str__": "Adão Eridan - Quarto Secretário",
-    "link_detail_backend": "",
+    "__str__": "Paulo Oya - 1º Secretário",
     "metadata": {},
-    "parlamentar": 42,
+    "parlamentar": 16,
     "cargo": 6,
-    "mesa_diretora": 2
+    "mesa_diretora": 31
   },
   {
-    "id": 69,
-    "__str__": "Camila Araújo - Quarto Secretário",
-    "link_detail_backend": "",
+    "id": 120,
+    "__str__": "Petterson Prado - 1º Secretário",
     "metadata": {},
-    "parlamentar": 84,
+    "parlamentar": 210,
     "cargo": 6,
-    "mesa_diretora": 6
+    "mesa_diretora": 104
   },
   {
-    "id": 41,
-    "__str__": "Chagas Catarino - Quarto Secretário",
-    "link_detail_backend": "",
+    "id": 181,
+    "__str__": "Pr. Elias Azevedo - 1º Secretário",
     "metadata": {},
-    "parlamentar": 6,
+    "parlamentar": 304,
     "cargo": 6,
-    "mesa_diretora": 3
+    "mesa_diretora": 115
   },
   {
-    "id": 85,
-    "__str__": "Herberth Sena - Quarto Secretário",
-    "link_detail_backend": "",
+    "id": 175,
+    "__str__": "Pr. Elias Azevedo - 1º Secretário",
     "metadata": {},
-    "parlamentar": 81,
+    "parlamentar": 304,
     "cargo": 6,
-    "mesa_diretora": 9
+    "mesa_diretora": 107
+  },
+  {
+    "id": 176,
+    "__str__": "Pr. Elias Azevedo - 1º Secretário",
+    "metadata": {},
+    "parlamentar": 304,
+    "cargo": 6,
+    "mesa_diretora": 108
+  },
+  {
+    "id": 180,
+    "__str__": "Pr. Elias Azevedo - 1º Secretário",
+    "metadata": {},
+    "parlamentar": 304,
+    "cargo": 6,
+    "mesa_diretora": 114
+  },
+  {
+    "id": 177,
+    "__str__": "Pr. Elias Azevedo - 1º Secretário",
+    "metadata": {},
+    "parlamentar": 304,
+    "cargo": 6,
+    "mesa_diretora": 109
+  },
+  {
+    "id": 179,
+    "__str__": "Pr. Elias Azevedo - 1º Secretário",
+    "metadata": {},
+    "parlamentar": 304,
+    "cargo": 6,
+    "mesa_diretora": 111
+  },
+  {
+    "id": 178,
+    "__str__": "Pr. Elias Azevedo - 1º Secretário",
+    "metadata": {},
+    "parlamentar": 304,
+    "cargo": 6,
+    "mesa_diretora": 110
+  },
+  {
+    "id": 154,
+    "__str__": "Professor Alberto - 1º Secretário",
+    "metadata": {},
+    "parlamentar": 279,
+    "cargo": 6,
+    "mesa_diretora": 117
+  },
+  {
+    "id": 153,
+    "__str__": "Professor Alberto - 1º Secretário",
+    "metadata": {},
+    "parlamentar": 279,
+    "cargo": 6,
+    "mesa_diretora": 105
+  },
+  {
+    "id": 155,
+    "__str__": "Professor Alberto - 1º Secretário",
+    "metadata": {},
+    "parlamentar": 279,
+    "cargo": 6,
+    "mesa_diretora": 118
+  },
+  {
+    "id": 156,
+    "__str__": "Professor Alberto - 1º Secretário",
+    "metadata": {},
+    "parlamentar": 279,
+    "cargo": 6,
+    "mesa_diretora": 119
+  },
+  {
+    "id": 143,
+    "__str__": "Rivail Pexe - 1º Secretário",
+    "metadata": {},
+    "parlamentar": 272,
+    "cargo": 6,
+    "mesa_diretora": 103
+  },
+  {
+    "id": 200,
+    "__str__": "Rodrigo Farmadic - 1º Secretário",
+    "metadata": {},
+    "parlamentar": 319,
+    "cargo": 6,
+    "mesa_diretora": 116
+  },
+  {
+    "id": 204,
+    "__str__": "Rodrigo Farmadic - 1º Secretário",
+    "metadata": {},
+    "parlamentar": 319,
+    "cargo": 6,
+    "mesa_diretora": 120
+  },
+  {
+    "id": 99,
+    "__str__": "Alcindo Ferreira da Silva - 1º Vice-Presidente",
+    "metadata": {},
+    "parlamentar": 90,
+    "cargo": 4,
+    "mesa_diretora": 68
+  },
+  {
+    "id": 65,
+    "__str__": "Alduino Zini - 1º Vice-Presidente",
+    "metadata": {},
+    "parlamentar": 58,
+    "cargo": 4,
+    "mesa_diretora": 48
+  },
+  {
+    "id": 112,
+    "__str__": "Amerígio Piva - 1º Vice-Presidente",
+    "metadata": {},
+    "parlamentar": 125,
+    "cargo": 4,
+    "mesa_diretora": 92
+  },
+  {
+    "id": 61,
+    "__str__": "Antonio Garcia - 1º Vice-Presidente",
+    "metadata": {},
+    "parlamentar": 45,
+    "cargo": 4,
+    "mesa_diretora": 32
   },
   {
     "id": 77,
-    "__str__": "Herberth Sena - Quarto Secretário",
-    "link_detail_backend": "",
+    "__str__": "Antonio Panutto - 1º Vice-Presidente",
     "metadata": {},
-    "parlamentar": 81,
-    "cargo": 6,
-    "mesa_diretora": 8
-  },
-  {
-    "id": 35,
-    "__str__": "Julia Arruda - Quarto Secretário",
-    "link_detail_backend": "",
-    "metadata": {},
-    "parlamentar": 18,
-    "cargo": 6,
-    "mesa_diretora": 1
-  },
-  {
-    "id": 57,
-    "__str__": "Nivaldo Bacurau - Quarto Secretário",
-    "link_detail_backend": "",
-    "metadata": {},
-    "parlamentar": 87,
-    "cargo": 6,
-    "mesa_diretora": 5
-  },
-  {
-    "id": 47,
-    "__str__": "Nivaldo Bacurau - Quarto Secretário",
-    "link_detail_backend": "",
-    "metadata": {},
-    "parlamentar": 87,
-    "cargo": 6,
-    "mesa_diretora": 4
-  },
-  {
-    "id": 45,
-    "__str__": "Aroldo Alves - Segundo-Secretário",
-    "link_detail_backend": "",
-    "metadata": {},
-    "parlamentar": 2,
+    "parlamentar": 76,
     "cargo": 4,
-    "mesa_diretora": 4
+    "mesa_diretora": 52
   },
   {
-    "id": 53,
-    "__str__": "Aroldo Alves - Segundo-Secretário",
-    "link_detail_backend": "",
+    "id": 78,
+    "__str__": "Antonio Panutto - 1º Vice-Presidente",
     "metadata": {},
-    "parlamentar": 2,
+    "parlamentar": 76,
     "cargo": 4,
-    "mesa_diretora": 5
+    "mesa_diretora": 54
   },
   {
-    "id": 73,
-    "__str__": "Camila Araújo - Segundo-Secretário",
-    "link_detail_backend": "",
+    "id": 79,
+    "__str__": "Antonio Panutto - 1º Vice-Presidente",
     "metadata": {},
-    "parlamentar": 84,
+    "parlamentar": 76,
     "cargo": 4,
-    "mesa_diretora": 8
+    "mesa_diretora": 55
   },
   {
-    "id": 81,
-    "__str__": "Camila Araújo - Segundo-Secretário",
-    "link_detail_backend": "",
+    "id": 125,
+    "__str__": "Artur Orsi - 1º Vice-Presidente",
     "metadata": {},
-    "parlamentar": 84,
+    "parlamentar": 263,
     "cargo": 4,
-    "mesa_diretora": 9
+    "mesa_diretora": 106
   },
   {
-    "id": 39,
-    "__str__": "Dickson Nasser Júnior - Segundo-Secretário",
-    "link_detail_backend": "",
+    "id": 80,
+    "__str__": "Assis Argenton - 1º Vice-Presidente",
     "metadata": {},
-    "parlamentar": 8,
+    "parlamentar": 77,
     "cargo": 4,
-    "mesa_diretora": 3
-  },
-  {
-    "id": 33,
-    "__str__": "Dickson Nasser Júnior - Segundo-Secretário",
-    "link_detail_backend": "",
-    "metadata": {},
-    "parlamentar": 8,
-    "cargo": 4,
-    "mesa_diretora": 1
-  },
-  {
-    "id": 60,
-    "__str__": "Felipe Alves - Segundo-Secretário",
-    "link_detail_backend": "",
-    "metadata": {},
-    "parlamentar": 14,
-    "cargo": 4,
-    "mesa_diretora": 6
-  },
-  {
-    "id": 26,
-    "__str__": "Ubaldo Fernandes - Segundo-Secretário",
-    "link_detail_backend": "",
-    "metadata": {},
-    "parlamentar": 38,
-    "cargo": 4,
-    "mesa_diretora": 2
-  },
-  {
-    "id": 74,
-    "__str__": "Daniel Santiago - Segundo Vice-Presidente",
-    "link_detail_backend": "",
-    "metadata": {},
-    "parlamentar": 94,
-    "cargo": 8,
-    "mesa_diretora": 8
-  },
-  {
-    "id": 82,
-    "__str__": "Daniel Santiago - Segundo Vice-Presidente",
-    "link_detail_backend": "",
-    "metadata": {},
-    "parlamentar": 94,
-    "cargo": 8,
-    "mesa_diretora": 9
-  },
-  {
-    "id": 54,
-    "__str__": "Luciano Nascimento - Segundo Vice-Presidente",
-    "link_detail_backend": "",
-    "metadata": {},
-    "parlamentar": 79,
-    "cargo": 8,
-    "mesa_diretora": 5
-  },
-  {
-    "id": 48,
-    "__str__": "Luciano Nascimento - Segundo Vice-Presidente",
-    "link_detail_backend": "",
-    "metadata": {},
-    "parlamentar": 79,
-    "cargo": 8,
-    "mesa_diretora": 4
-  },
-  {
-    "id": 66,
-    "__str__": "Preto Aquino - Segundo Vice-Presidente",
-    "link_detail_backend": "",
-    "metadata": {},
-    "parlamentar": 26,
-    "cargo": 8,
-    "mesa_diretora": 6
-  },
-  {
-    "id": 68,
-    "__str__": "Anderson Lopes da Silva - Terceiro Secretário",
-    "link_detail_backend": "",
-    "metadata": {},
-    "parlamentar": 86,
-    "cargo": 5,
-    "mesa_diretora": 6
-  },
-  {
-    "id": 76,
-    "__str__": "Anne Lagartixa - Terceiro Secretário",
-    "link_detail_backend": "",
-    "metadata": {},
-    "parlamentar": 106,
-    "cargo": 5,
-    "mesa_diretora": 8
-  },
-  {
-    "id": 84,
-    "__str__": "Anne Lagartixa - Terceiro Secretário",
-    "link_detail_backend": "",
-    "metadata": {},
-    "parlamentar": 106,
-    "cargo": 5,
-    "mesa_diretora": 9
-  },
-  {
-    "id": 34,
-    "__str__": "Chagas Catarino - Terceiro Secretário",
-    "link_detail_backend": "",
-    "metadata": {},
-    "parlamentar": 6,
-    "cargo": 5,
-    "mesa_diretora": 1
-  },
-  {
-    "id": 27,
-    "__str__": "Dickson Nasser Júnior - Terceiro Secretário",
-    "link_detail_backend": "",
-    "metadata": {},
-    "parlamentar": 41,
-    "cargo": 5,
-    "mesa_diretora": 2
-  },
-  {
-    "id": 40,
-    "__str__": "Julia Arruda - Terceiro Secretário",
-    "link_detail_backend": "",
-    "metadata": {},
-    "parlamentar": 18,
-    "cargo": 5,
-    "mesa_diretora": 3
-  },
-  {
-    "id": 56,
-    "__str__": "Preto Aquino - Terceiro Secretário",
-    "link_detail_backend": "",
-    "metadata": {},
-    "parlamentar": 26,
-    "cargo": 5,
-    "mesa_diretora": 5
-  },
-  {
-    "id": 46,
-    "__str__": "Preto Aquino - Terceiro Secretário",
-    "link_detail_backend": "",
-    "metadata": {},
-    "parlamentar": 26,
-    "cargo": 5,
-    "mesa_diretora": 4
-  },
-  {
-    "id": 67,
-    "__str__": "Brisa Bracchi - Terceiro Vice-Presidente",
-    "link_detail_backend": "",
-    "metadata": {},
-    "parlamentar": 85,
-    "cargo": 9,
-    "mesa_diretora": 6
-  },
-  {
-    "id": 49,
-    "__str__": "Julia Arruda - Terceiro Vice-Presidente",
-    "link_detail_backend": "",
-    "metadata": {},
-    "parlamentar": 18,
-    "cargo": 9,
-    "mesa_diretora": 4
+    "mesa_diretora": 56
   },
   {
     "id": 55,
-    "__str__": "Julia Arruda - Terceiro Vice-Presidente",
-    "link_detail_backend": "",
+    "__str__": "Biléo Soares - 1º Vice-Presidente",
     "metadata": {},
-    "parlamentar": 18,
+    "parlamentar": 37,
+    "cargo": 4,
+    "mesa_diretora": 27
+  },
+  {
+    "id": 166,
+    "__str__": "Carlinhos Camelô - 1º Vice-Presidente",
+    "metadata": {},
+    "parlamentar": 296,
+    "cargo": 4,
+    "mesa_diretora": 120
+  },
+  {
+    "id": 24,
+    "__str__": "Carlos F. Signorelli - 1º Vice-Presidente",
+    "metadata": {},
+    "parlamentar": 9,
+    "cargo": 4,
+    "mesa_diretora": 102
+  },
+  {
+    "id": 43,
+    "__str__": "Carlos Vinci - 1º Vice-Presidente",
+    "metadata": {},
+    "parlamentar": 30,
+    "cargo": 4,
+    "mesa_diretora": 19
+  },
+  {
+    "id": 213,
+    "__str__": "Debora Palermo - 1º Vice-Presidente",
+    "metadata": {},
+    "parlamentar": 330,
+    "cargo": 4,
+    "mesa_diretora": 117
+  },
+  {
+    "id": 39,
+    "__str__": "Donizeti Donaire - 1º Vice-Presidente",
+    "metadata": {},
+    "parlamentar": 26,
+    "cargo": 4,
+    "mesa_diretora": 15
+  },
+  {
+    "id": 106,
+    "__str__": "Fortunato Gallani - 1º Vice-Presidente",
+    "metadata": {},
+    "parlamentar": 111,
+    "cargo": 4,
+    "mesa_diretora": 90
+  },
+  {
+    "id": 41,
+    "__str__": "Francisco Sellin - 1º Vice-Presidente",
+    "metadata": {},
+    "parlamentar": 28,
+    "cargo": 4,
+    "mesa_diretora": 23
+  },
+  {
+    "id": 163,
+    "__str__": "Gilberto Vermelho - 1º Vice-Presidente",
+    "metadata": {},
+    "parlamentar": 290,
+    "cargo": 4,
+    "mesa_diretora": 114
+  },
+  {
+    "id": 164,
+    "__str__": "Gilberto Vermelho - 1º Vice-Presidente",
+    "metadata": {},
+    "parlamentar": 290,
+    "cargo": 4,
+    "mesa_diretora": 115
+  },
+  {
+    "id": 161,
+    "__str__": "Gilberto Vermelho - 1º Vice-Presidente",
+    "metadata": {},
+    "parlamentar": 290,
+    "cargo": 4,
+    "mesa_diretora": 110
+  },
+  {
+    "id": 68,
+    "__str__": "Helio Rosolen - 1º Vice-Presidente",
+    "metadata": {},
+    "parlamentar": 62,
+    "cargo": 4,
+    "mesa_diretora": 40
+  },
+  {
+    "id": 26,
+    "__str__": "Jonas Donizette - 1º Vice-Presidente",
+    "metadata": {},
+    "parlamentar": 12,
+    "cargo": 4,
+    "mesa_diretora": 31
+  },
+  {
+    "id": 102,
+    "__str__": "José Albejante - 1º Vice-Presidente",
+    "metadata": {},
+    "parlamentar": 96,
+    "cargo": 4,
+    "mesa_diretora": 78
+  },
+  {
+    "id": 107,
+    "__str__": "José Antonio Rezze - 1º Vice-Presidente",
+    "metadata": {},
+    "parlamentar": 113,
+    "cargo": 4,
+    "mesa_diretora": 80
+  },
+  {
+    "id": 70,
+    "__str__": "Lindenberg - 1º Vice-Presidente",
+    "metadata": {},
+    "parlamentar": 65,
+    "cargo": 4,
+    "mesa_diretora": 44
+  },
+  {
+    "id": 92,
+    "__str__": "Lucídio Cazotti - 1º Vice-Presidente",
+    "metadata": {},
+    "parlamentar": 84,
+    "cargo": 4,
+    "mesa_diretora": 64
+  },
+  {
+    "id": 157,
+    "__str__": "Luiz Cirilo - 1º Vice-Presidente",
+    "metadata": {},
+    "parlamentar": 280,
+    "cargo": 4,
+    "mesa_diretora": 107
+  },
+  {
+    "id": 159,
+    "__str__": "Luiz Cirilo - 1º Vice-Presidente",
+    "metadata": {},
+    "parlamentar": 280,
+    "cargo": 4,
+    "mesa_diretora": 109
+  },
+  {
+    "id": 94,
+    "__str__": "Mauro Daher - 1º Vice-Presidente",
+    "metadata": {},
+    "parlamentar": 85,
+    "cargo": 4,
+    "mesa_diretora": 62
+  },
+  {
+    "id": 93,
+    "__str__": "Mauro Daher - 1º Vice-Presidente",
+    "metadata": {},
+    "parlamentar": 85,
+    "cargo": 4,
+    "mesa_diretora": 60
+  },
+  {
+    "id": 222,
+    "__str__": "Permínio Monteiro - 1º Vice-Presidente",
+    "metadata": {},
+    "parlamentar": 318,
+    "cargo": 4,
+    "mesa_diretora": 121
+  },
+  {
+    "id": 64,
+    "__str__": "Salvador Zimbaldi - 1º Vice-Presidente",
+    "metadata": {},
+    "parlamentar": 55,
+    "cargo": 4,
+    "mesa_diretora": 36
+  },
+  {
+    "id": 32,
+    "__str__": "Serafim Júnior - 1º Vice-Presidente",
+    "metadata": {},
+    "parlamentar": 17,
+    "cargo": 4,
+    "mesa_diretora": 103
+  },
+  {
+    "id": 15,
+    "__str__": "Sérgio Benassi - 1º Vice-Presidente",
+    "metadata": {},
+    "parlamentar": 7,
+    "cargo": 4,
+    "mesa_diretora": 11
+  },
+  {
+    "id": 144,
+    "__str__": "Valdir Terrazan - 1º Vice-Presidente",
+    "metadata": {},
+    "parlamentar": 273,
+    "cargo": 4,
+    "mesa_diretora": 104
+  },
+  {
+    "id": 148,
+    "__str__": "Vinicius Gratti - 1º Vice-Presidente",
+    "metadata": {},
+    "parlamentar": 274,
+    "cargo": 4,
+    "mesa_diretora": 116
+  },
+  {
+    "id": 3,
+    "__str__": "Angelo Barreto - 2º Secretário",
+    "metadata": {},
+    "parlamentar": 4,
+    "cargo": 7,
+    "mesa_diretora": 106
+  },
+  {
+    "id": 2,
+    "__str__": "Angelo Barreto - 2º Secretário",
+    "metadata": {},
+    "parlamentar": 4,
+    "cargo": 7,
+    "mesa_diretora": 104
+  },
+  {
+    "id": 22,
+    "__str__": "Campos Filho - 2º Secretário",
+    "metadata": {},
+    "parlamentar": 8,
+    "cargo": 7,
+    "mesa_diretora": 116
+  },
+  {
+    "id": 21,
+    "__str__": "Campos Filho - 2º Secretário",
+    "metadata": {},
+    "parlamentar": 8,
+    "cargo": 7,
+    "mesa_diretora": 109
+  },
+  {
+    "id": 20,
+    "__str__": "Campos Filho - 2º Secretário",
+    "metadata": {},
+    "parlamentar": 8,
+    "cargo": 7,
+    "mesa_diretora": 108
+  },
+  {
+    "id": 19,
+    "__str__": "Campos Filho - 2º Secretário",
+    "metadata": {},
+    "parlamentar": 8,
+    "cargo": 7,
+    "mesa_diretora": 107
+  },
+  {
+    "id": 17,
+    "__str__": "Campos Filho - 2º Secretário",
+    "metadata": {},
+    "parlamentar": 8,
+    "cargo": 7,
+    "mesa_diretora": 103
+  },
+  {
+    "id": 193,
+    "__str__": "Fernando Mendes - 2º Secretário",
+    "metadata": {},
+    "parlamentar": 312,
+    "cargo": 7,
+    "mesa_diretora": 118
+  },
+  {
+    "id": 192,
+    "__str__": "Fernando Mendes - 2º Secretário",
+    "metadata": {},
+    "parlamentar": 312,
+    "cargo": 7,
+    "mesa_diretora": 117
+  },
+  {
+    "id": 194,
+    "__str__": "Fernando Mendes - 2º Secretário",
+    "metadata": {},
+    "parlamentar": 312,
+    "cargo": 7,
+    "mesa_diretora": 119
+  },
+  {
+    "id": 196,
+    "__str__": "Filipe Marchesi - 2º Secretário",
+    "metadata": {},
+    "parlamentar": 313,
+    "cargo": 7,
+    "mesa_diretora": 110
+  },
+  {
+    "id": 197,
+    "__str__": "Filipe Marchesi - 2º Secretário",
+    "metadata": {},
+    "parlamentar": 313,
+    "cargo": 7,
+    "mesa_diretora": 111
+  },
+  {
+    "id": 199,
+    "__str__": "Filipe Marchesi - 2º Secretário",
+    "metadata": {},
+    "parlamentar": 313,
+    "cargo": 7,
+    "mesa_diretora": 115
+  },
+  {
+    "id": 198,
+    "__str__": "Filipe Marchesi - 2º Secretário",
+    "metadata": {},
+    "parlamentar": 313,
+    "cargo": 7,
+    "mesa_diretora": 114
+  },
+  {
+    "id": 27,
+    "__str__": "Jota Silva - 2º Secretário",
+    "metadata": {},
+    "parlamentar": 13,
+    "cargo": 7,
+    "mesa_diretora": 31
+  },
+  {
+    "id": 211,
+    "__str__": "Juscelino da Barbarense - 2º Secretário",
+    "metadata": {},
+    "parlamentar": 326,
+    "cargo": 7,
+    "mesa_diretora": 120
+  },
+  {
+    "id": 136,
+    "__str__": "Noel da Loja 11 - 2º Secretário",
+    "metadata": {},
+    "parlamentar": 270,
+    "cargo": 7,
+    "mesa_diretora": 102
+  },
+  {
+    "id": 29,
+    "__str__": "Paulo Oya - 2º Secretário",
+    "metadata": {},
+    "parlamentar": 16,
+    "cargo": 7,
+    "mesa_diretora": 105
+  },
+  {
+    "id": 225,
+    "__str__": "Rodrigo Farmadic - 2º Secretário",
+    "metadata": {},
+    "parlamentar": 319,
+    "cargo": 7,
+    "mesa_diretora": 121
+  },
+  {
+    "id": 76,
+    "__str__": "Adauto Ribeiro de Melo - 2º Vice-Presidente",
+    "metadata": {},
+    "parlamentar": 74,
+    "cargo": 5,
+    "mesa_diretora": 92
+  },
+  {
+    "id": 100,
+    "__str__": "Alcindo Ferreira da Silva - 2º Vice-Presidente",
+    "metadata": {},
+    "parlamentar": 90,
+    "cargo": 5,
+    "mesa_diretora": 78
+  },
+  {
+    "id": 98,
+    "__str__": "Alcindo Ferreira da Silva - 2º Vice-Presidente",
+    "metadata": {},
+    "parlamentar": 90,
+    "cargo": 5,
+    "mesa_diretora": 64
+  },
+  {
+    "id": 111,
+    "__str__": "Amerígio Piva - 2º Vice-Presidente",
+    "metadata": {},
+    "parlamentar": 125,
+    "cargo": 5,
+    "mesa_diretora": 90
+  },
+  {
+    "id": 1,
+    "__str__": "Angelo Barreto - 2º Vice-Presidente",
+    "metadata": {},
+    "parlamentar": 4,
+    "cargo": 5,
+    "mesa_diretora": 103
+  },
+  {
+    "id": 7,
+    "__str__": "Antonio Flôres - 2º Vice-Presidente",
+    "metadata": {},
+    "parlamentar": 5,
+    "cargo": 5,
+    "mesa_diretora": 115
+  },
+  {
+    "id": 4,
+    "__str__": "Antonio Flôres - 2º Vice-Presidente",
+    "metadata": {},
+    "parlamentar": 5,
+    "cargo": 5,
+    "mesa_diretora": 110
+  },
+  {
+    "id": 5,
+    "__str__": "Antonio Flôres - 2º Vice-Presidente",
+    "metadata": {},
+    "parlamentar": 5,
+    "cargo": 5,
+    "mesa_diretora": 111
+  },
+  {
+    "id": 62,
+    "__str__": "Antonio Garcia - 2º Vice-Presidente",
+    "metadata": {},
+    "parlamentar": 45,
+    "cargo": 5,
+    "mesa_diretora": 48
+  },
+  {
+    "id": 212,
+    "__str__": "Arnaldo Salvetti - 2º Vice-Presidente",
+    "metadata": {},
+    "parlamentar": 328,
+    "cargo": 5,
+    "mesa_diretora": 120
+  },
+  {
+    "id": 14,
+    "__str__": "Aurélio Cláudio - 2º Vice-Presidente",
+    "metadata": {},
+    "parlamentar": 6,
+    "cargo": 5,
+    "mesa_diretora": 109
+  },
+  {
+    "id": 13,
+    "__str__": "Aurélio Cláudio - 2º Vice-Presidente",
+    "metadata": {},
+    "parlamentar": 6,
+    "cargo": 5,
+    "mesa_diretora": 108
+  },
+  {
+    "id": 12,
+    "__str__": "Aurélio Cláudio - 2º Vice-Presidente",
+    "metadata": {},
+    "parlamentar": 6,
+    "cargo": 5,
+    "mesa_diretora": 107
+  },
+  {
+    "id": 223,
+    "__str__": "Eduardo Magoga - 2º Vice-Presidente",
+    "metadata": {},
+    "parlamentar": 324,
+    "cargo": 5,
+    "mesa_diretora": 121
+  },
+  {
+    "id": 82,
+    "__str__": "Elyseo Guidotti - 2º Vice-Presidente",
+    "metadata": {},
+    "parlamentar": 79,
+    "cargo": 5,
+    "mesa_diretora": 74
+  },
+  {
+    "id": 81,
+    "__str__": "Elyseo Guidotti - 2º Vice-Presidente",
+    "metadata": {},
+    "parlamentar": 79,
+    "cargo": 5,
+    "mesa_diretora": 72
+  },
+  {
+    "id": 105,
+    "__str__": "Feres Salim - 2º Vice-Presidente",
+    "metadata": {},
+    "parlamentar": 103,
+    "cargo": 5,
+    "mesa_diretora": 94
+  },
+  {
+    "id": 42,
+    "__str__": "Francisco Sellin - 2º Vice-Presidente",
+    "metadata": {},
+    "parlamentar": 28,
+    "cargo": 5,
+    "mesa_diretora": 36
+  },
+  {
+    "id": 160,
+    "__str__": "Josias Lech - 2º Vice-Presidente",
+    "metadata": {},
+    "parlamentar": 284,
+    "cargo": 5,
+    "mesa_diretora": 105
+  },
+  {
+    "id": 88,
+    "__str__": "José Nassif Mokarzel - 2º Vice-Presidente",
+    "metadata": {},
+    "parlamentar": 82,
+    "cargo": 5,
+    "mesa_diretora": 55
+  },
+  {
+    "id": 87,
+    "__str__": "José Nassif Mokarzel - 2º Vice-Presidente",
+    "metadata": {},
+    "parlamentar": 82,
+    "cargo": 5,
+    "mesa_diretora": 54
+  },
+  {
+    "id": 86,
+    "__str__": "José Nassif Mokarzel - 2º Vice-Presidente",
+    "metadata": {},
+    "parlamentar": 82,
+    "cargo": 5,
+    "mesa_diretora": 52
+  },
+  {
+    "id": 108,
+    "__str__": "Júlio Silva Batista - 2º Vice-Presidente",
+    "metadata": {},
+    "parlamentar": 117,
+    "cargo": 5,
+    "mesa_diretora": 80
+  },
+  {
+    "id": 71,
+    "__str__": "Lindenberg - 2º Vice-Presidente",
+    "metadata": {},
+    "parlamentar": 65,
+    "cargo": 5,
+    "mesa_diretora": 56
+  },
+  {
+    "id": 73,
+    "__str__": "Luis Antonio Falivene - 2º Vice-Presidente",
+    "metadata": {},
+    "parlamentar": 66,
+    "cargo": 5,
+    "mesa_diretora": 44
+  },
+  {
+    "id": 44,
+    "__str__": "Luis Yabiku - 2º Vice-Presidente",
+    "metadata": {},
+    "parlamentar": 32,
+    "cargo": 5,
+    "mesa_diretora": 15
+  },
+  {
+    "id": 51,
+    "__str__": "Luiz Rossini - 2º Vice-Presidente",
+    "metadata": {},
+    "parlamentar": 33,
+    "cargo": 5,
+    "mesa_diretora": 117
+  },
+  {
+    "id": 52,
+    "__str__": "Luiz Rossini - 2º Vice-Presidente",
+    "metadata": {},
+    "parlamentar": 33,
+    "cargo": 5,
+    "mesa_diretora": 118
+  },
+  {
+    "id": 53,
+    "__str__": "Luiz Rossini - 2º Vice-Presidente",
+    "metadata": {},
+    "parlamentar": 33,
+    "cargo": 5,
+    "mesa_diretora": 119
+  },
+  {
+    "id": 74,
+    "__str__": "Miguel Padilha - 2º Vice-Presidente",
+    "metadata": {},
+    "parlamentar": 68,
+    "cargo": 5,
+    "mesa_diretora": 40
+  },
+  {
+    "id": 63,
+    "__str__": "Odair Schafer - 2º Vice-Presidente",
+    "metadata": {},
+    "parlamentar": 54,
+    "cargo": 5,
+    "mesa_diretora": 32
+  },
+  {
+    "id": 182,
+    "__str__": "Pr. Elias Azevedo - 2º Vice-Presidente",
+    "metadata": {},
+    "parlamentar": 304,
+    "cargo": 5,
+    "mesa_diretora": 116
+  },
+  {
+    "id": 137,
+    "__str__": "Rafa Zimbaldi - 2º Vice-Presidente",
+    "metadata": {},
+    "parlamentar": 271,
+    "cargo": 5,
+    "mesa_diretora": 104
+  },
+  {
+    "id": 96,
+    "__str__": "Ruy Amaral - 2º Vice-Presidente",
+    "metadata": {},
+    "parlamentar": 87,
+    "cargo": 5,
+    "mesa_diretora": 60
+  },
+  {
+    "id": 97,
+    "__str__": "Ruy Amaral - 2º Vice-Presidente",
+    "metadata": {},
+    "parlamentar": 87,
+    "cargo": 5,
+    "mesa_diretora": 62
+  },
+  {
+    "id": 37,
+    "__str__": "Sebastião dos Santos - 2º Vice-Presidente",
+    "metadata": {},
+    "parlamentar": 21,
+    "cargo": 5,
+    "mesa_diretora": 102
+  },
+  {
+    "id": 31,
+    "__str__": "Serafim Júnior - 2º Vice-Presidente",
+    "metadata": {},
+    "parlamentar": 17,
+    "cargo": 5,
+    "mesa_diretora": 19
+  },
+  {
+    "id": 30,
+    "__str__": "Serafim Júnior - 2º Vice-Presidente",
+    "metadata": {},
+    "parlamentar": 17,
+    "cargo": 5,
+    "mesa_diretora": 11
+  },
+  {
+    "id": 104,
+    "__str__": "Sergio José Salvucci - 2º Vice-Presidente",
+    "metadata": {},
+    "parlamentar": 99,
+    "cargo": 5,
+    "mesa_diretora": 68
+  },
+  {
+    "id": 16,
+    "__str__": "Sérgio Benassi - 2º Vice-Presidente",
+    "metadata": {},
+    "parlamentar": 7,
+    "cargo": 5,
+    "mesa_diretora": 31
+  },
+  {
+    "id": 150,
+    "__str__": "Thiago Ferrari - 2º Vice-Presidente",
+    "metadata": {},
+    "parlamentar": 275,
+    "cargo": 5,
+    "mesa_diretora": 106
+  },
+  {
+    "id": 58,
+    "__str__": "Valim - 2º Vice-Presidente",
+    "metadata": {},
+    "parlamentar": 41,
+    "cargo": 5,
+    "mesa_diretora": 27
+  },
+  {
+    "id": 59,
+    "__str__": "Zimbaldi - 2º Vice-Presidente",
+    "metadata": {},
+    "parlamentar": 42,
+    "cargo": 5,
+    "mesa_diretora": 23
+  },
+  {
+    "id": 226,
+    "__str__": "Arnaldo Salvetti - 3º Secretário",
+    "metadata": {},
+    "parlamentar": 328,
     "cargo": 9,
-    "mesa_diretora": 5
+    "mesa_diretora": 121
+  },
+  {
+    "id": 171,
+    "__str__": "Carmo Luiz - 3º Secretário",
+    "metadata": {},
+    "parlamentar": 297,
+    "cargo": 9,
+    "mesa_diretora": 116
+  },
+  {
+    "id": 209,
+    "__str__": "Eduardo Magoga - 3º Secretário",
+    "metadata": {},
+    "parlamentar": 324,
+    "cargo": 9,
+    "mesa_diretora": 118
+  },
+  {
+    "id": 208,
+    "__str__": "Eduardo Magoga - 3º Secretário",
+    "metadata": {},
+    "parlamentar": 324,
+    "cargo": 9,
+    "mesa_diretora": 117
+  },
+  {
+    "id": 210,
+    "__str__": "Eduardo Magoga - 3º Secretário",
+    "metadata": {},
+    "parlamentar": 324,
+    "cargo": 9,
+    "mesa_diretora": 119
+  },
+  {
+    "id": 135,
+    "__str__": "Leonice da Paz - 3º Secretário",
+    "metadata": {},
+    "parlamentar": 268,
+    "cargo": 9,
+    "mesa_diretora": 105
+  },
+  {
+    "id": 46,
+    "__str__": "Luiz Rossini - 3º Secretário",
+    "metadata": {},
+    "parlamentar": 33,
+    "cargo": 9,
+    "mesa_diretora": 110
+  },
+  {
+    "id": 47,
+    "__str__": "Luiz Rossini - 3º Secretário",
+    "metadata": {},
+    "parlamentar": 33,
+    "cargo": 9,
+    "mesa_diretora": 111
+  },
+  {
+    "id": 48,
+    "__str__": "Luiz Rossini - 3º Secretário",
+    "metadata": {},
+    "parlamentar": 33,
+    "cargo": 9,
+    "mesa_diretora": 114
+  },
+  {
+    "id": 49,
+    "__str__": "Luiz Rossini - 3º Secretário",
+    "metadata": {},
+    "parlamentar": 33,
+    "cargo": 9,
+    "mesa_diretora": 115
+  },
+  {
+    "id": 220,
+    "__str__": "Marcelo da Farmácia - 3º Secretário",
+    "metadata": {},
+    "parlamentar": 335,
+    "cargo": 9,
+    "mesa_diretora": 120
+  },
+  {
+    "id": 174,
+    "__str__": "Neusa do São João - 3º Secretário",
+    "metadata": {},
+    "parlamentar": 303,
+    "cargo": 9,
+    "mesa_diretora": 106
+  },
+  {
+    "id": 145,
+    "__str__": "Vinicius Gratti - 3º Secretário",
+    "metadata": {},
+    "parlamentar": 274,
+    "cargo": 9,
+    "mesa_diretora": 107
+  },
+  {
+    "id": 147,
+    "__str__": "Vinicius Gratti - 3º Secretário",
+    "metadata": {},
+    "parlamentar": 274,
+    "cargo": 9,
+    "mesa_diretora": 109
+  },
+  {
+    "id": 146,
+    "__str__": "Vinicius Gratti - 3º Secretário",
+    "metadata": {},
+    "parlamentar": 274,
+    "cargo": 9,
+    "mesa_diretora": 108
+  },
+  {
+    "id": 188,
+    "__str__": "Ailton da Farmácia - 4º Secretário",
+    "metadata": {},
+    "parlamentar": 311,
+    "cargo": 10,
+    "mesa_diretora": 111
+  },
+  {
+    "id": 190,
+    "__str__": "Ailton da Farmácia - 4º Secretário",
+    "metadata": {},
+    "parlamentar": 311,
+    "cargo": 10,
+    "mesa_diretora": 115
+  },
+  {
+    "id": 189,
+    "__str__": "Ailton da Farmácia - 4º Secretário",
+    "metadata": {},
+    "parlamentar": 311,
+    "cargo": 10,
+    "mesa_diretora": 114
+  },
+  {
+    "id": 187,
+    "__str__": "Ailton da Farmácia - 4º Secretário",
+    "metadata": {},
+    "parlamentar": 311,
+    "cargo": 10,
+    "mesa_diretora": 110
+  },
+  {
+    "id": 227,
+    "__str__": "Dr. Yanko - 4º Secretário",
+    "metadata": {},
+    "parlamentar": 347,
+    "cargo": 10,
+    "mesa_diretora": 121
+  },
+  {
+    "id": 172,
+    "__str__": "Edison Ribeiro - 4º Secretário",
+    "metadata": {},
+    "parlamentar": 298,
+    "cargo": 10,
+    "mesa_diretora": 120
+  },
+  {
+    "id": 50,
+    "__str__": "Luiz Rossini - 4º Secretário",
+    "metadata": {},
+    "parlamentar": 33,
+    "cargo": 10,
+    "mesa_diretora": 116
+  },
+  {
+    "id": 217,
+    "__str__": "Marcelo da Farmácia - 4º Secretário",
+    "metadata": {},
+    "parlamentar": 335,
+    "cargo": 10,
+    "mesa_diretora": 117
+  },
+  {
+    "id": 219,
+    "__str__": "Marcelo da Farmácia - 4º Secretário",
+    "metadata": {},
+    "parlamentar": 335,
+    "cargo": 10,
+    "mesa_diretora": 119
+  },
+  {
+    "id": 218,
+    "__str__": "Marcelo da Farmácia - 4º Secretário",
+    "metadata": {},
+    "parlamentar": 335,
+    "cargo": 10,
+    "mesa_diretora": 118
+  },
+  {
+    "id": 138,
+    "__str__": "Rafa Zimbaldi - 4º Secretário",
+    "metadata": {},
+    "parlamentar": 271,
+    "cargo": 10,
+    "mesa_diretora": 105
+  },
+  {
+    "id": 183,
+    "__str__": "Roberto Alves - 4º Secretário",
+    "metadata": {},
+    "parlamentar": 306,
+    "cargo": 10,
+    "mesa_diretora": 106
+  },
+  {
+    "id": 186,
+    "__str__": "Tico Costa - 4º Secretário",
+    "metadata": {},
+    "parlamentar": 307,
+    "cargo": 10,
+    "mesa_diretora": 109
+  },
+  {
+    "id": 184,
+    "__str__": "Tico Costa - 4º Secretário",
+    "metadata": {},
+    "parlamentar": 307,
+    "cargo": 10,
+    "mesa_diretora": 107
+  },
+  {
+    "id": 185,
+    "__str__": "Tico Costa - 4º Secretário",
+    "metadata": {},
+    "parlamentar": 307,
+    "cargo": 10,
+    "mesa_diretora": 108
+  },
+  {
+    "id": 8,
+    "__str__": "Antonio Flôres - Corregedor",
+    "metadata": {},
+    "parlamentar": 5,
+    "cargo": 11,
+    "mesa_diretora": 116
+  },
+  {
+    "id": 228,
+    "__str__": "Carlinhos Camelô - Corregedor",
+    "metadata": {},
+    "parlamentar": 296,
+    "cargo": 11,
+    "mesa_diretora": 121
+  },
+  {
+    "id": 121,
+    "__str__": "Cidão Santos - Corregedor",
+    "metadata": {},
+    "parlamentar": 262,
+    "cargo": 11,
+    "mesa_diretora": 106
+  },
+  {
+    "id": 151,
+    "__str__": "Dr. Elcio Batista - Corregedor",
+    "metadata": {},
+    "parlamentar": 276,
+    "cargo": 11,
+    "mesa_diretora": 105
+  },
+  {
+    "id": 195,
+    "__str__": "Fernando Mendes - Corregedor",
+    "metadata": {},
+    "parlamentar": 312,
+    "cargo": 11,
+    "mesa_diretora": 120
+  },
+  {
+    "id": 129,
+    "__str__": "Jorge Schneider - Corregedor",
+    "metadata": {},
+    "parlamentar": 265,
+    "cargo": 11,
+    "mesa_diretora": 110
+  },
+  {
+    "id": 126,
+    "__str__": "Jorge Schneider - Corregedor",
+    "metadata": {},
+    "parlamentar": 265,
+    "cargo": 11,
+    "mesa_diretora": 107
+  },
+  {
+    "id": 127,
+    "__str__": "Jorge Schneider - Corregedor",
+    "metadata": {},
+    "parlamentar": 265,
+    "cargo": 11,
+    "mesa_diretora": 108
+  },
+  {
+    "id": 128,
+    "__str__": "Jorge Schneider - Corregedor",
+    "metadata": {},
+    "parlamentar": 265,
+    "cargo": 11,
+    "mesa_diretora": 109
+  },
+  {
+    "id": 130,
+    "__str__": "Jorge Schneider - Corregedor",
+    "metadata": {},
+    "parlamentar": 265,
+    "cargo": 11,
+    "mesa_diretora": 111
+  },
+  {
+    "id": 131,
+    "__str__": "Jorge Schneider - Corregedor",
+    "metadata": {},
+    "parlamentar": 265,
+    "cargo": 11,
+    "mesa_diretora": 114
+  },
+  {
+    "id": 132,
+    "__str__": "Jorge Schneider - Corregedor",
+    "metadata": {},
+    "parlamentar": 265,
+    "cargo": 11,
+    "mesa_diretora": 115
+  },
+  {
+    "id": 203,
+    "__str__": "Rodrigo Farmadic - Corregedor",
+    "metadata": {},
+    "parlamentar": 319,
+    "cargo": 11,
+    "mesa_diretora": 119
+  },
+  {
+    "id": 201,
+    "__str__": "Rodrigo Farmadic - Corregedor",
+    "metadata": {},
+    "parlamentar": 319,
+    "cargo": 11,
+    "mesa_diretora": 117
+  },
+  {
+    "id": 202,
+    "__str__": "Rodrigo Farmadic - Corregedor",
+    "metadata": {},
+    "parlamentar": 319,
+    "cargo": 11,
+    "mesa_diretora": 118
+  },
+  {
+    "id": 152,
+    "__str__": "Sebá Torres - Corregedor",
+    "metadata": {},
+    "parlamentar": 277,
+    "cargo": 11,
+    "mesa_diretora": 104
+  },
+  {
+    "id": 191,
+    "__str__": "Ailton da Farmácia - Corregedor Substituto",
+    "metadata": {},
+    "parlamentar": 311,
+    "cargo": 12,
+    "mesa_diretora": 116
+  },
+  {
+    "id": 168,
+    "__str__": "Carmo Luiz - Corregedor Substituto",
+    "metadata": {},
+    "parlamentar": 297,
+    "cargo": 12,
+    "mesa_diretora": 111
+  },
+  {
+    "id": 170,
+    "__str__": "Carmo Luiz - Corregedor Substituto",
+    "metadata": {},
+    "parlamentar": 297,
+    "cargo": 12,
+    "mesa_diretora": 115
+  },
+  {
+    "id": 167,
+    "__str__": "Carmo Luiz - Corregedor Substituto",
+    "metadata": {},
+    "parlamentar": 297,
+    "cargo": 12,
+    "mesa_diretora": 110
+  },
+  {
+    "id": 169,
+    "__str__": "Carmo Luiz - Corregedor Substituto",
+    "metadata": {},
+    "parlamentar": 297,
+    "cargo": 12,
+    "mesa_diretora": 114
+  },
+  {
+    "id": 124,
+    "__str__": "Cidão Santos - Corregedor Substituto",
+    "metadata": {},
+    "parlamentar": 262,
+    "cargo": 12,
+    "mesa_diretora": 109
+  },
+  {
+    "id": 122,
+    "__str__": "Cidão Santos - Corregedor Substituto",
+    "metadata": {},
+    "parlamentar": 262,
+    "cargo": 12,
+    "mesa_diretora": 107
+  },
+  {
+    "id": 123,
+    "__str__": "Cidão Santos - Corregedor Substituto",
+    "metadata": {},
+    "parlamentar": 262,
+    "cargo": 12,
+    "mesa_diretora": 108
+  },
+  {
+    "id": 216,
+    "__str__": "Jair da Farmácia - Corregedor Substituto",
+    "metadata": {},
+    "parlamentar": 333,
+    "cargo": 12,
+    "mesa_diretora": 120
+  },
+  {
+    "id": 45,
+    "__str__": "Luiz Rossini - Corregedor Substituto",
+    "metadata": {},
+    "parlamentar": 33,
+    "cargo": 12,
+    "mesa_diretora": 106
+  },
+  {
+    "id": 207,
+    "__str__": "Paulo Haddad - Corregedor Substituto",
+    "metadata": {},
+    "parlamentar": 321,
+    "cargo": 12,
+    "mesa_diretora": 119
+  },
+  {
+    "id": 205,
+    "__str__": "Paulo Haddad - Corregedor Substituto",
+    "metadata": {},
+    "parlamentar": 321,
+    "cargo": 12,
+    "mesa_diretora": 117
+  },
+  {
+    "id": 206,
+    "__str__": "Paulo Haddad - Corregedor Substituto",
+    "metadata": {},
+    "parlamentar": 321,
+    "cargo": 12,
+    "mesa_diretora": 118
+  },
+  {
+    "id": 229,
+    "__str__": "Roberto Alves - Corregedor Substituto",
+    "metadata": {},
+    "parlamentar": 306,
+    "cargo": 12,
+    "mesa_diretora": 121
+  },
+  {
+    "id": 109,
+    "__str__": "Adolpho Carlos Guimarães - Presidente",
+    "metadata": {},
+    "parlamentar": 123,
+    "cargo": 1,
+    "mesa_diretora": 90
+  },
+  {
+    "id": 66,
+    "__str__": "Alduino Zini - Presidente",
+    "metadata": {},
+    "parlamentar": 58,
+    "cargo": 1,
+    "mesa_diretora": 74
+  },
+  {
+    "id": 110,
+    "__str__": "Alfredo Gomes Júlio - Presidente",
+    "metadata": {},
+    "parlamentar": 124,
+    "cargo": 1,
+    "mesa_diretora": 10
+  },
+  {
+    "id": 6,
+    "__str__": "Antonio Flôres - Presidente",
+    "metadata": {},
+    "parlamentar": 5,
+    "cargo": 1,
+    "mesa_diretora": 114
+  },
+  {
+    "id": 117,
+    "__str__": "Antonio Mendonça de Barros - Presidente",
+    "metadata": {},
+    "parlamentar": 133,
+    "cargo": 1,
+    "mesa_diretora": 99
+  },
+  {
+    "id": 101,
+    "__str__": "Antonio Rodrigues dos Santos Júnior - Presidente",
+    "metadata": {},
+    "parlamentar": 91,
+    "cargo": 1,
+    "mesa_diretora": 64
+  },
+  {
+    "id": 119,
+    "__str__": "Arlindo Joaquim de Lemos Junior - Presidente",
+    "metadata": {},
+    "parlamentar": 170,
+    "cargo": 1,
+    "mesa_diretora": 2
+  },
+  {
+    "id": 10,
+    "__str__": "Aurélio Cláudio - Presidente",
+    "metadata": {},
+    "parlamentar": 6,
+    "cargo": 1,
+    "mesa_diretora": 103
+  },
+  {
+    "id": 11,
+    "__str__": "Aurélio Cláudio - Presidente",
+    "metadata": {},
+    "parlamentar": 6,
+    "cargo": 1,
+    "mesa_diretora": 104
+  },
+  {
+    "id": 18,
+    "__str__": "Campos Filho - Presidente",
+    "metadata": {},
+    "parlamentar": 8,
+    "cargo": 1,
+    "mesa_diretora": 106
+  },
+  {
+    "id": 67,
+    "__str__": "Carlos Cruz - Presidente",
+    "metadata": {},
+    "parlamentar": 60,
+    "cargo": 1,
+    "mesa_diretora": 44
+  },
+  {
+    "id": 23,
+    "__str__": "Carlos F. Signorelli - Presidente",
+    "metadata": {},
+    "parlamentar": 9,
+    "cargo": 1,
+    "mesa_diretora": 31
+  },
+  {
+    "id": 215,
+    "__str__": "Debora Palermo - Presidente",
+    "metadata": {},
+    "parlamentar": 330,
+    "cargo": 1,
+    "mesa_diretora": 119
+  },
+  {
+    "id": 25,
+    "__str__": "Dário Saadi - Presidente",
+    "metadata": {},
+    "parlamentar": 11,
+    "cargo": 1,
+    "mesa_diretora": 102
+  },
+  {
+    "id": 40,
+    "__str__": "Francisco Sellin - Presidente",
+    "metadata": {},
+    "parlamentar": 28,
+    "cargo": 1,
+    "mesa_diretora": 15
   },
   {
     "id": 83,
-    "__str__": "Tony Henrique - Terceiro Vice-Presidente",
-    "link_detail_backend": "",
+    "__str__": "Geraldo Bassoli - Presidente",
     "metadata": {},
-    "parlamentar": 97,
-    "cargo": 9,
-    "mesa_diretora": 9
+    "parlamentar": 80,
+    "cargo": 1,
+    "mesa_diretora": 56
+  },
+  {
+    "id": 162,
+    "__str__": "Gilberto Vermelho - Presidente",
+    "metadata": {},
+    "parlamentar": 290,
+    "cargo": 1,
+    "mesa_diretora": 111
+  },
+  {
+    "id": 113,
+    "__str__": "Jamil Gadia - Presidente",
+    "metadata": {},
+    "parlamentar": 126,
+    "cargo": 1,
+    "mesa_diretora": 92
+  },
+  {
+    "id": 69,
+    "__str__": "Jorge Antonio - Presidente",
+    "metadata": {},
+    "parlamentar": 63,
+    "cargo": 1,
+    "mesa_diretora": 48
+  },
+  {
+    "id": 84,
+    "__str__": "José Carlos Scolfaro - Presidente",
+    "metadata": {},
+    "parlamentar": 81,
+    "cargo": 1,
+    "mesa_diretora": 52
+  },
+  {
+    "id": 85,
+    "__str__": "José Carlos Scolfaro - Presidente",
+    "metadata": {},
+    "parlamentar": 81,
+    "cargo": 1,
+    "mesa_diretora": 68
+  },
+  {
+    "id": 90,
+    "__str__": "José Nassif Mokarzel - Presidente",
+    "metadata": {},
+    "parlamentar": 82,
+    "cargo": 1,
+    "mesa_diretora": 62
+  },
+  {
+    "id": 89,
+    "__str__": "José Nassif Mokarzel - Presidente",
+    "metadata": {},
+    "parlamentar": 82,
+    "cargo": 1,
+    "mesa_diretora": 60
+  },
+  {
+    "id": 114,
+    "__str__": "Laerte de Moraes - Presidente",
+    "metadata": {},
+    "parlamentar": 129,
+    "cargo": 1,
+    "mesa_diretora": 94
+  },
+  {
+    "id": 115,
+    "__str__": "Laerte de Moraes - Presidente",
+    "metadata": {},
+    "parlamentar": 129,
+    "cargo": 1,
+    "mesa_diretora": 98
+  },
+  {
+    "id": 72,
+    "__str__": "Lindenberg - Presidente",
+    "metadata": {},
+    "parlamentar": 65,
+    "cargo": 1,
+    "mesa_diretora": 72
+  },
+  {
+    "id": 91,
+    "__str__": "Lucídio Cazotti - Presidente",
+    "metadata": {},
+    "parlamentar": 84,
+    "cargo": 1,
+    "mesa_diretora": 54
+  },
+  {
+    "id": 158,
+    "__str__": "Luiz Cirilo - Presidente",
+    "metadata": {},
+    "parlamentar": 280,
+    "cargo": 1,
+    "mesa_diretora": 108
+  },
+  {
+    "id": 54,
+    "__str__": "Luiz Rossini - Presidente",
+    "metadata": {},
+    "parlamentar": 33,
+    "cargo": 1,
+    "mesa_diretora": 120
+  },
+  {
+    "id": 221,
+    "__str__": "Luiz Rossini - Presidente",
+    "metadata": {},
+    "parlamentar": 33,
+    "cargo": 1,
+    "mesa_diretora": 121
+  },
+  {
+    "id": 118,
+    "__str__": "Luiz Signorelli - Presidente",
+    "metadata": {},
+    "parlamentar": 142,
+    "cargo": 1,
+    "mesa_diretora": 100
+  },
+  {
+    "id": 60,
+    "__str__": "Mamizuka - Presidente",
+    "metadata": {},
+    "parlamentar": 44,
+    "cargo": 1,
+    "mesa_diretora": 32
+  },
+  {
+    "id": 56,
+    "__str__": "Marco Abi Chedid - Presidente",
+    "metadata": {},
+    "parlamentar": 40,
+    "cargo": 1,
+    "mesa_diretora": 23
+  },
+  {
+    "id": 57,
+    "__str__": "Marco Abi Chedid - Presidente",
+    "metadata": {},
+    "parlamentar": 40,
+    "cargo": 1,
+    "mesa_diretora": 36
+  },
+  {
+    "id": 173,
+    "__str__": "Marcos Bernardelli - Presidente",
+    "metadata": {},
+    "parlamentar": 302,
+    "cargo": 1,
+    "mesa_diretora": 116
+  },
+  {
+    "id": 103,
+    "__str__": "Natal Gale - Presidente",
+    "metadata": {},
+    "parlamentar": 98,
+    "cargo": 1,
+    "mesa_diretora": 78
   },
   {
     "id": 75,
-    "__str__": "Tony Henrique - Terceiro Vice-Presidente",
-    "link_detail_backend": "",
+    "__str__": "Ozair Rizzo - Presidente",
     "metadata": {},
-    "parlamentar": 97,
-    "cargo": 9,
-    "mesa_diretora": 8
+    "parlamentar": 70,
+    "cargo": 1,
+    "mesa_diretora": 40
+  },
+  {
+    "id": 116,
+    "__str__": "Pedro Magalhães Júnior - Presidente",
+    "metadata": {},
+    "parlamentar": 132,
+    "cargo": 1,
+    "mesa_diretora": 101
+  },
+  {
+    "id": 139,
+    "__str__": "Rafa Zimbaldi - Presidente",
+    "metadata": {},
+    "parlamentar": 271,
+    "cargo": 1,
+    "mesa_diretora": 107
+  },
+  {
+    "id": 142,
+    "__str__": "Rafa Zimbaldi - Presidente",
+    "metadata": {},
+    "parlamentar": 271,
+    "cargo": 1,
+    "mesa_diretora": 115
+  },
+  {
+    "id": 141,
+    "__str__": "Rafa Zimbaldi - Presidente",
+    "metadata": {},
+    "parlamentar": 271,
+    "cargo": 1,
+    "mesa_diretora": 110
+  },
+  {
+    "id": 140,
+    "__str__": "Rafa Zimbaldi - Presidente",
+    "metadata": {},
+    "parlamentar": 271,
+    "cargo": 1,
+    "mesa_diretora": 109
+  },
+  {
+    "id": 33,
+    "__str__": "Romeu Santini - Presidente",
+    "metadata": {},
+    "parlamentar": 19,
+    "cargo": 1,
+    "mesa_diretora": 11
+  },
+  {
+    "id": 34,
+    "__str__": "Romeu Santini - Presidente",
+    "metadata": {},
+    "parlamentar": 19,
+    "cargo": 1,
+    "mesa_diretora": 27
+  },
+  {
+    "id": 35,
+    "__str__": "Romeu Santini - Presidente",
+    "metadata": {},
+    "parlamentar": 19,
+    "cargo": 1,
+    "mesa_diretora": 80
+  },
+  {
+    "id": 36,
+    "__str__": "Romeu Santini - Presidente",
+    "metadata": {},
+    "parlamentar": 19,
+    "cargo": 1,
+    "mesa_diretora": 88
+  },
+  {
+    "id": 95,
+    "__str__": "Ruy Amaral - Presidente",
+    "metadata": {},
+    "parlamentar": 87,
+    "cargo": 1,
+    "mesa_diretora": 55
+  },
+  {
+    "id": 38,
+    "__str__": "Tadeu Marcos - Presidente",
+    "metadata": {},
+    "parlamentar": 22,
+    "cargo": 1,
+    "mesa_diretora": 19
+  },
+  {
+    "id": 149,
+    "__str__": "Thiago Ferrari - Presidente",
+    "metadata": {},
+    "parlamentar": 275,
+    "cargo": 1,
+    "mesa_diretora": 105
+  },
+  {
+    "id": 133,
+    "__str__": "Zé Carlos - Presidente",
+    "metadata": {},
+    "parlamentar": 266,
+    "cargo": 1,
+    "mesa_diretora": 117
+  },
+  {
+    "id": 134,
+    "__str__": "Zé Carlos - Presidente (licenciado)",
+    "metadata": {},
+    "parlamentar": 266,
+    "cargo": 13,
+    "mesa_diretora": 118
+  },
+  {
+    "id": 214,
+    "__str__": "Debora Palermo - Presidente em exercício",
+    "metadata": {},
+    "parlamentar": 330,
+    "cargo": 2,
+    "mesa_diretora": 118
   }
 ]

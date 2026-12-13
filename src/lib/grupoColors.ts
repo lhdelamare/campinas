@@ -42,7 +42,7 @@ export const GRUPOS_VISUAL: Record<GrupoSlug, GrupoVisual> = {
     titulo: 'Homenagens',
     tituloCurto: 'Homenagens',
     descricaoCard:
-      'Parabéns, votos de pesar, título de cidadão natalense, nome de rua ou praça e datas comemorativas.',
+      'Parabéns, votos de pesar, título de cidadão campineiro, diplomas de mérito, nome de rua ou praça e datas comemorativas.',
     barColor: '#C81E6E',
     textColor: '#C81E6E',
     bgSoft: '#FCEBF4',
@@ -96,6 +96,15 @@ export function partyHeaderBg(partido: string): string {
   if (p.includes('PODE')) return '#FCEEEB';
   if (p.includes('SD') || p.includes('SOLID')) return '#FFF1E5';
   if (p.includes('REDE')) return '#E6F8F0';
+  if (p.includes('MDB')) return '#E8F6EE';
+  if (p.includes('PSB')) return '#FEF3E6';
+  if (p.includes('PSOL')) return '#FDF0F6';
+  if (p.includes('PCDOB') || p.includes('PC DO B')) return '#FDECEF';
+  if (p.includes('NOVO')) return '#FFF0E6';
+  if (p.includes('CIDADANIA')) return '#F4EEFE';
+  if (p.includes('AVANTE')) return '#FFF3E8';
+  if (p.includes('PDT')) return '#EEF4FE';
+  if (p.includes('PRD') || p.includes('AGIR') || p.includes('MOBILIZA')) return '#EFF3F8';
   if (p.includes('DC')) return '#F2EEFE';
   return '#F3F5F7';
 }

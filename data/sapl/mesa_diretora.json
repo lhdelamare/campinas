@@ -1,92 +1,461 @@
 [
   {
-    "id": 7,
-    "__str__": "Mesa da 4º (2020 - 2020)  sessao da 18ª (2017 - 2020)  Legislatura",
-    "link_detail_backend": "",
+    "id": 121,
+    "__str__": "Mesa Diretora (01/01/2025 - 31/12/2026)",
     "metadata": {},
-    "data_inicio": null,
-    "data_fim": null,
+    "data_inicio": "2025-01-01",
+    "data_fim": "2026-12-31",
     "descricao": "",
-    "sessao_legislativa": 10
+    "sessao_legislativa": 112
   },
   {
-    "id": 5,
-    "__str__": "Mesa da 2º (2022 - 2022)  sessao da 19ª (2021 - 2024)  Legislatura",
-    "link_detail_backend": "",
+    "id": 120,
+    "__str__": "Mesa Diretora (01/01/2023 - 31/12/2024)",
     "metadata": {},
-    "data_inicio": null,
-    "data_fim": null,
+    "data_inicio": "2023-01-01",
+    "data_fim": "2024-12-31",
     "descricao": "",
-    "sessao_legislativa": 12
+    "sessao_legislativa": 111
   },
   {
-    "id": 6,
-    "__str__": "Mesa da 3º (2023 - 2023)  sessao da 19ª (2021 - 2024)  Legislatura",
-    "link_detail_backend": "",
+    "id": 119,
+    "__str__": "Mesa Diretora (31/10/2022 - 31/12/2022)",
     "metadata": {},
-    "data_inicio": null,
-    "data_fim": null,
+    "data_inicio": "2022-10-31",
+    "data_fim": "2022-12-31",
     "descricao": "",
-    "sessao_legislativa": 13
+    "sessao_legislativa": 110
   },
   {
-    "id": 8,
-    "__str__": "Mesa da 1º (2025 - 2025)  sessao da 20ª (2025 - 2028) (Atual) Legislatura",
-    "link_detail_backend": "",
+    "id": 118,
+    "__str__": "Mesa Diretora (28/09/2022 - 27/10/2022)",
     "metadata": {},
-    "data_inicio": null,
-    "data_fim": null,
+    "data_inicio": "2022-09-28",
+    "data_fim": "2022-10-27",
     "descricao": "",
-    "sessao_legislativa": 15
+    "sessao_legislativa": 110
   },
   {
-    "id": 9,
-    "__str__": "Mesa da 2º (2026 - 2026) (Atual) sessao da 20ª (2025 - 2028) (Atual) Legislatura",
-    "link_detail_backend": "",
-    "metadata": {},
-    "data_inicio": null,
-    "data_fim": null,
-    "descricao": "",
-    "sessao_legislativa": 16
-  },
-  {
-    "id": 4,
-    "__str__": "Mesa da 1º (2021 - 2021)  sessao da 19ª (2021 - 2024)  Legislatura",
-    "link_detail_backend": "",
+    "id": 117,
+    "__str__": "Mesa Diretora (01/01/2021 - 27/09/2022)",
     "metadata": {},
     "data_inicio": "2021-01-01",
-    "data_fim": "2021-12-31",
+    "data_fim": "2022-09-27",
+    "descricao": "",
+    "sessao_legislativa": 110
+  },
+  {
+    "id": 116,
+    "__str__": "Mesa Diretora (01/01/2019 - 31/12/2020)",
+    "metadata": {},
+    "data_inicio": "2019-01-01",
+    "data_fim": "2020-12-31",
+    "descricao": "",
+    "sessao_legislativa": 109
+  },
+  {
+    "id": 115,
+    "__str__": "Mesa Diretora (05/10/2018 - 31/12/2018)",
+    "metadata": {},
+    "data_inicio": "2018-10-05",
+    "data_fim": "2018-12-31",
+    "descricao": "",
+    "sessao_legislativa": 108
+  },
+  {
+    "id": 114,
+    "__str__": "Mesa Diretora (25/09/2018 - 04/10/2018)",
+    "metadata": {},
+    "data_inicio": "2018-09-25",
+    "data_fim": "2018-10-04",
+    "descricao": "",
+    "sessao_legislativa": 108
+  },
+  {
+    "id": 111,
+    "__str__": "Mesa Diretora (19/09/2018 - 24/09/2018)",
+    "metadata": {},
+    "data_inicio": "2018-09-19",
+    "data_fim": "2018-09-24",
+    "descricao": "",
+    "sessao_legislativa": 108
+  },
+  {
+    "id": 110,
+    "__str__": "Mesa Diretora (01/01/2017 - 18/09/2018)",
+    "metadata": {},
+    "data_inicio": "2017-01-01",
+    "data_fim": "2018-09-18",
+    "descricao": "",
+    "sessao_legislativa": 108
+  },
+  {
+    "id": 109,
+    "__str__": "Mesa Diretora (13/10/2015 - 31/12/2016)",
+    "metadata": {},
+    "data_inicio": "2015-10-13",
+    "data_fim": "2016-12-31",
+    "descricao": "",
+    "sessao_legislativa": 107
+  },
+  {
+    "id": 108,
+    "__str__": "Mesa Diretora (25/09/2015 - 12/10/2015)",
+    "metadata": {},
+    "data_inicio": "2015-09-25",
+    "data_fim": "2015-10-12",
+    "descricao": "",
+    "sessao_legislativa": 107
+  },
+  {
+    "id": 107,
+    "__str__": "Mesa Diretora (01/01/2015 - 24/09/2015)",
+    "metadata": {},
+    "data_inicio": "2015-01-01",
+    "data_fim": "2015-09-24",
+    "descricao": "",
+    "sessao_legislativa": 107
+  },
+  {
+    "id": 106,
+    "__str__": "Mesa Diretora (01/01/2013 - 31/12/2014)",
+    "metadata": {},
+    "data_inicio": "2013-01-01",
+    "data_fim": "2014-12-31",
+    "descricao": "",
+    "sessao_legislativa": 106
+  },
+  {
+    "id": 105,
+    "__str__": "Mesa Diretora (01/01/2011 - 31/12/2012)",
+    "metadata": {},
+    "data_inicio": "2011-01-01",
+    "data_fim": "2012-12-31",
+    "descricao": "",
+    "sessao_legislativa": 105
+  },
+  {
+    "id": 104,
+    "__str__": "Mesa Diretora (01/01/2009 - 31/12/2010)",
+    "metadata": {},
+    "data_inicio": "2009-01-01",
+    "data_fim": "2010-12-31",
+    "descricao": "",
+    "sessao_legislativa": 104
+  },
+  {
+    "id": 103,
+    "__str__": "Mesa Diretora (01/01/2007 - 31/12/2008)",
+    "metadata": {},
+    "data_inicio": "2007-01-01",
+    "data_fim": "2008-12-31",
+    "descricao": "",
+    "sessao_legislativa": 103
+  },
+  {
+    "id": 102,
+    "__str__": "Mesa Diretora (01/02/2005 - 31/12/2006)",
+    "metadata": {},
+    "data_inicio": "2005-02-01",
+    "data_fim": "2006-12-31",
+    "descricao": "",
+    "sessao_legislativa": 102
+  },
+  {
+    "id": 31,
+    "__str__": "Mesa Diretora (01/02/2003 - 31/12/2004)",
+    "metadata": {},
+    "data_inicio": "2003-02-01",
+    "data_fim": "2004-12-31",
+    "descricao": "",
+    "sessao_legislativa": 31
+  },
+  {
+    "id": 11,
+    "__str__": "Mesa Diretora (01/02/2001 - 15/12/2002)",
+    "metadata": {},
+    "data_inicio": "2001-02-01",
+    "data_fim": "2002-12-15",
     "descricao": "",
     "sessao_legislativa": 11
   },
   {
-    "id": 3,
-    "__str__": "Mesa da 3º (2019 - 2019)  sessao da 18ª (2017 - 2020)  Legislatura",
-    "link_detail_backend": "",
+    "id": 19,
+    "__str__": "Mesa Diretora (01/02/1999 - 15/12/2000)",
     "metadata": {},
-    "data_inicio": "2019-01-01",
-    "data_fim": "2019-07-31",
+    "data_inicio": "1999-02-01",
+    "data_fim": "2000-12-15",
     "descricao": "",
-    "sessao_legislativa": 9
+    "sessao_legislativa": 19
   },
   {
-    "id": 1,
-    "__str__": "Mesa da 2º (2018 - 2018)  sessao da 18ª (2017 - 2020)  Legislatura",
-    "link_detail_backend": "",
+    "id": 15,
+    "__str__": "Mesa Diretora (01/02/1997 - 15/12/1998)",
     "metadata": {},
-    "data_inicio": "2018-01-01",
-    "data_fim": "2018-12-31",
+    "data_inicio": "1997-02-01",
+    "data_fim": "1998-12-15",
     "descricao": "",
-    "sessao_legislativa": 6
+    "sessao_legislativa": 15
+  },
+  {
+    "id": 27,
+    "__str__": "Mesa Diretora (01/02/1995 - 15/12/1996)",
+    "metadata": {},
+    "data_inicio": "1995-02-01",
+    "data_fim": "1996-12-15",
+    "descricao": "",
+    "sessao_legislativa": 27
+  },
+  {
+    "id": 23,
+    "__str__": "Mesa Diretora (01/02/1993 - 15/12/1994)",
+    "metadata": {},
+    "data_inicio": "1993-02-01",
+    "data_fim": "1994-12-15",
+    "descricao": "",
+    "sessao_legislativa": 23
+  },
+  {
+    "id": 36,
+    "__str__": "Mesa Diretora (01/02/1991 - 15/12/1992)",
+    "metadata": {},
+    "data_inicio": "1991-02-01",
+    "data_fim": "1992-12-15",
+    "descricao": "",
+    "sessao_legislativa": 36
+  },
+  {
+    "id": 32,
+    "__str__": "Mesa Diretora (03/02/1989 - 15/12/1990)",
+    "metadata": {},
+    "data_inicio": "1989-02-03",
+    "data_fim": "1990-12-15",
+    "descricao": "",
+    "sessao_legislativa": 32
+  },
+  {
+    "id": 48,
+    "__str__": "Mesa Diretora (01/02/1987 - 05/12/1988)",
+    "metadata": {},
+    "data_inicio": "1987-02-01",
+    "data_fim": "1988-12-05",
+    "descricao": "",
+    "sessao_legislativa": 48
+  },
+  {
+    "id": 44,
+    "__str__": "Mesa Diretora (01/02/1985 - 05/12/1986)",
+    "metadata": {},
+    "data_inicio": "1985-02-01",
+    "data_fim": "1986-12-05",
+    "descricao": "",
+    "sessao_legislativa": 44
+  },
+  {
+    "id": 40,
+    "__str__": "Mesa Diretora (01/02/1983 - 05/12/1984)",
+    "metadata": {},
+    "data_inicio": "1983-02-01",
+    "data_fim": "1984-12-05",
+    "descricao": "",
+    "sessao_legislativa": 40
+  },
+  {
+    "id": 62,
+    "__str__": "Mesa Diretora (01/02/1982 - 05/12/1982)",
+    "metadata": {},
+    "data_inicio": "1982-02-01",
+    "data_fim": "1982-12-05",
+    "descricao": "",
+    "sessao_legislativa": 62
+  },
+  {
+    "id": 60,
+    "__str__": "Mesa Diretora (01/02/1981 - 05/12/1981)",
+    "metadata": {},
+    "data_inicio": "1981-02-01",
+    "data_fim": "1981-12-05",
+    "descricao": "",
+    "sessao_legislativa": 60
+  },
+  {
+    "id": 56,
+    "__str__": "Mesa Diretora (01/02/1979 - 05/12/1980)",
+    "metadata": {},
+    "data_inicio": "1979-02-01",
+    "data_fim": "1980-12-05",
+    "descricao": "",
+    "sessao_legislativa": 56
+  },
+  {
+    "id": 55,
+    "__str__": "Mesa Diretora (01/08/1978 - 05/12/1978)",
+    "metadata": {},
+    "data_inicio": "1978-08-01",
+    "data_fim": "1978-12-05",
+    "descricao": "",
+    "sessao_legislativa": 55
+  },
+  {
+    "id": 54,
+    "__str__": "Mesa Diretora (01/02/1978 - 30/06/1978)",
+    "metadata": {},
+    "data_inicio": "1978-02-01",
+    "data_fim": "1978-06-30",
+    "descricao": "",
+    "sessao_legislativa": 54
+  },
+  {
+    "id": 52,
+    "__str__": "Mesa Diretora (01/02/1977 - 05/12/1977)",
+    "metadata": {},
+    "data_inicio": "1977-02-01",
+    "data_fim": "1977-12-05",
+    "descricao": "",
+    "sessao_legislativa": 52
+  },
+  {
+    "id": 68,
+    "__str__": "Mesa Diretora (01/02/1975 - 31/12/1976)",
+    "metadata": {},
+    "data_inicio": "1975-02-01",
+    "data_fim": "1976-12-31",
+    "descricao": "",
+    "sessao_legislativa": 68
+  },
+  {
+    "id": 64,
+    "__str__": "Mesa Diretora (01/02/1973 - 31/12/1974)",
+    "metadata": {},
+    "data_inicio": "1973-02-01",
+    "data_fim": "1974-12-31",
+    "descricao": "",
+    "sessao_legislativa": 64
+  },
+  {
+    "id": 78,
+    "__str__": "Mesa Diretora (01/02/1972 - 31/12/1972)",
+    "metadata": {},
+    "data_inicio": "1972-02-01",
+    "data_fim": "1972-12-31",
+    "descricao": "",
+    "sessao_legislativa": 78
+  },
+  {
+    "id": 74,
+    "__str__": "Mesa Diretora (01/02/1970 - 31/12/1971)",
+    "metadata": {},
+    "data_inicio": "1970-02-01",
+    "data_fim": "1971-12-31",
+    "descricao": "",
+    "sessao_legislativa": 74
+  },
+  {
+    "id": 72,
+    "__str__": "Mesa Diretora (23/01/1969 - 31/12/1969)",
+    "metadata": {},
+    "data_inicio": "1969-01-23",
+    "data_fim": "1969-12-31",
+    "descricao": "",
+    "sessao_legislativa": 72
+  },
+  {
+    "id": 88,
+    "__str__": "Mesa Diretora (23/01/1968 - 20/12/1968)",
+    "metadata": {},
+    "data_inicio": "1968-01-23",
+    "data_fim": "1968-12-20",
+    "descricao": "",
+    "sessao_legislativa": 88
+  },
+  {
+    "id": 80,
+    "__str__": "Mesa Diretora (27/01/1964 - 21/12/1967)",
+    "metadata": {},
+    "data_inicio": "1964-01-27",
+    "data_fim": "1967-12-21",
+    "descricao": "",
+    "sessao_legislativa": 80
+  },
+  {
+    "id": 94,
+    "__str__": "Mesa Diretora (26/01/1962 - 23/12/1963)",
+    "metadata": {},
+    "data_inicio": "1962-01-26",
+    "data_fim": "1963-12-23",
+    "descricao": "",
+    "sessao_legislativa": 94
+  },
+  {
+    "id": 92,
+    "__str__": "Mesa Diretora (27/01/1961 - 22/12/1961)",
+    "metadata": {},
+    "data_inicio": "1961-01-27",
+    "data_fim": "1961-12-22",
+    "descricao": "",
+    "sessao_legislativa": 92
+  },
+  {
+    "id": 90,
+    "__str__": "Mesa Diretora (26/01/1960 - 21/12/1960)",
+    "metadata": {},
+    "data_inicio": "1960-01-26",
+    "data_fim": "1960-12-21",
+    "descricao": "",
+    "sessao_legislativa": 90
+  },
+  {
+    "id": 101,
+    "__str__": "Mesa Diretora (26/01/1959 - 24/12/1959)",
+    "metadata": {},
+    "data_inicio": "1959-01-26",
+    "data_fim": "1959-12-24",
+    "descricao": "",
+    "sessao_legislativa": 101
+  },
+  {
+    "id": 100,
+    "__str__": "Mesa Diretora (27/01/1958 - 22/12/1958)",
+    "metadata": {},
+    "data_inicio": "1958-01-27",
+    "data_fim": "1958-12-22",
+    "descricao": "",
+    "sessao_legislativa": 100
+  },
+  {
+    "id": 99,
+    "__str__": "Mesa Diretora (26/01/1956 - 19/12/1957)",
+    "metadata": {},
+    "data_inicio": "1956-01-26",
+    "data_fim": "1957-12-19",
+    "descricao": "",
+    "sessao_legislativa": 99
+  },
+  {
+    "id": 98,
+    "__str__": "Mesa Diretora (27/01/1955 - 22/12/1955)",
+    "metadata": {},
+    "data_inicio": "1955-01-27",
+    "data_fim": "1955-12-22",
+    "descricao": "",
+    "sessao_legislativa": 98
+  },
+  {
+    "id": 10,
+    "__str__": "Mesa Diretora (31/01/1952 - 23/12/1954)",
+    "metadata": {},
+    "data_inicio": "1952-01-31",
+    "data_fim": "1954-12-23",
+    "descricao": "",
+    "sessao_legislativa": 10
   },
   {
     "id": 2,
-    "__str__": "Mesa da 2º (2015 - 2015)  sessao da 17ª (2013 - 2016)  Legislatura",
-    "link_detail_backend": "",
+    "__str__": "Mesa Diretora (02/01/1948 - 20/12/1951)",
     "metadata": {},
-    "data_inicio": "2015-01-01",
-    "data_fim": "2015-12-31",
+    "data_inicio": "1948-01-02",
+    "data_fim": "1951-12-20",
     "descricao": "",
-    "sessao_legislativa": 8
+    "sessao_legislativa": 2
   }
 ]

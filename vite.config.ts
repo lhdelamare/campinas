@@ -25,7 +25,7 @@ function radarAdminPlugin(): Plugin {
   let activeProc: ChildProcess | null = null;
 
   const listDataFiles = (root: string) => {
-    const dir = path.join(root, 'public', 'data', 'gestoes', 'leg-20');
+    const dir = path.join(root, 'public', 'data', 'gestoes', 'leg-19');
     if (!fs.existsSync(dir)) return [];
     const results: { name: string; sizeKb: number; updatedAt: string; url: string }[] = [];
     for (const name of fs.readdirSync(dir)) {
@@ -36,7 +36,7 @@ function radarAdminPlugin(): Plugin {
           name,
           sizeKb: Math.round((st.size / 1024) * 10) / 10,
           updatedAt: st.mtime.toISOString(),
-          url: `/data/gestoes/leg-20/${name}`,
+          url: `/data/gestoes/leg-19/${name}`,
         });
       }
     }
@@ -49,7 +49,7 @@ function radarAdminPlugin(): Plugin {
           name: `grupos/${name}`,
           sizeKb: Math.round((st.size / 1024) * 10) / 10,
           updatedAt: st.mtime.toISOString(),
-          url: `/data/gestoes/leg-20/grupos/${name}`,
+          url: `/data/gestoes/leg-19/grupos/${name}`,
         });
       }
     }
@@ -57,14 +57,14 @@ function radarAdminPlugin(): Plugin {
   };
 
   return {
-    name: 'radar-natal-admin-api',
+    name: 'radar-campinas-admin-api',
     configureServer(server) {
       const root = server.config.root;
 
       server.middlewares.use('/api/admin/status', (_req, res) => {
         res.setHeader('Content-Type', 'application/json; charset=utf-8');
         res.setHeader('Cache-Control', 'no-store');
-        const metaPath = path.join(root, 'public', 'data', 'gestoes', 'leg-20', 'metadata.json');
+        const metaPath = path.join(root, 'public', 'data', 'gestoes', 'leg-19', 'metadata.json');
         let metadata = null;
         if (fs.existsSync(metaPath)) {
           try {

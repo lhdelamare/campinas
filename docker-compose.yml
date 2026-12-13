@@ -1,5 +1,5 @@
 services:
-  radar-natal:
+  radar-campinas:
     build:
       context: .
       dockerfile: Dockerfile
@@ -9,7 +9,7 @@ services:
     environment:
       - NODE_ENV=production
       - PORT=3000
-      - TZ=America/Fortaleza
+      - TZ=America/Sao_Paulo
     volumes:
       - radar_public_data:/app/public/data
       - radar_raw_data:/app/data

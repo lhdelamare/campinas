@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import { Calendar, ChevronDown, ChevronUp, ExternalLink, FileText, MapPin } from 'lucide-react';
 import type { PedidoRepetidoGrupo } from '../types/dados';
 import { formatDate } from '../lib/format';
-import { saplLinks } from '../lib/saplLinks';
+import { SAPL_TIPO, saplLinks } from '../lib/saplLinks';
 import { Badge } from './Badge';
 import { SourceNumber } from './SourceNumber';
 
@@ -14,7 +14,7 @@ interface PedidoRepetidoCardProps {
 
 export function PedidoRepetidoCard({ grupo, defaultOpen = false }: PedidoRepetidoCardProps) {
   const [open, setOpen] = useState(defaultOpen);
-  const ruaSourceUrl = saplLinks.materiasPorEmenta(grupo.rua, 5);
+  const ruaSourceUrl = saplLinks.materiasPorEmenta(grupo.rua, SAPL_TIPO.IND);
 
   return (
     <article className="bg-white border border-slate-200/90 rounded-3xl p-5 sm:p-6 flex flex-col gap-4 shadow-[0_2px_12px_rgba(15,23,42,0.04)] hover:shadow-[0_8px_24px_rgba(15,23,42,0.07)] hover:border-slate-300/90 transition-all duration-200">

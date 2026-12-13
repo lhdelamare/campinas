@@ -14,7 +14,7 @@ COPY public ./public
 
 RUN npm run build && rm -rf dist/data
 
-# 2) Runtime de produção enxuto (Node + Python 3 para sync via /admin-natal e cron no Coolify)
+# 2) Runtime de produção enxuto (Node + Python 3 para sync via /admin-campinas e cron no Coolify)
 FROM node:22-alpine AS runner
 
 RUN apk add --no-cache python3 ca-certificates tzdata
@@ -22,7 +22,7 @@ RUN apk add --no-cache python3 ca-certificates tzdata
 ENV NODE_ENV=production \
     PORT=3000 \
     HOST=0.0.0.0 \
-    TZ=America/Fortaleza
+    TZ=America/Sao_Paulo
 
 WORKDIR /app
 

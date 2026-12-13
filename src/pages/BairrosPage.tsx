@@ -18,7 +18,7 @@ import {
   loadVereadores,
 } from '../lib/dataLoader';
 import { formatDate, formatNumber, normalizeText } from '../lib/format';
-import { saplLinks } from '../lib/saplLinks';
+import { SAPL_TIPO, saplLinks } from '../lib/saplLinks';
 import type { PedidoRepetidoGrupo, PropostaItem, ResumoData, Vereador } from '../types/dados';
 import { AvisoPedidoRepetido } from '../components/AvisoPedidoRepetido';
 import { Badge } from '../components/Badge';
@@ -193,7 +193,7 @@ export function BairrosPage() {
       <section className="flex flex-col gap-5 pb-7 border-b border-slate-200/80">
         <div className="flex flex-col gap-1.5">
           <span className="font-label text-[11px] uppercase tracking-[0.12em] font-semibold text-slate-500">
-            Busca por endereço · Natal-RN (2025–2026)
+            Busca por endereço · Campinas-SP (2025–2026)
           </span>
           <h1 className="font-headline text-headline-lg-mobile lg:text-headline-lg font-bold tracking-tight text-slate-950">
             O que pediram para o seu bairro ou sua rua
@@ -221,7 +221,7 @@ export function BairrosPage() {
               if (!e.target.value.trim() && qParam) submitSearch('');
             }}
             aria-label="Digite o nome do bairro ou da rua"
-            placeholder="Ex: Ponta Negra, Alecrim, Avenida das Alagoas, Rua dos Caicós..."
+            placeholder="Ex: Cambuí, Barão Geraldo, Campo Grande, Ouro Verde, Avenida John Boyd Dunlop..."
             className="w-full bg-transparent border-0 py-2 px-3 font-body text-body-md text-slate-900 placeholder:text-slate-500 focus:outline-none"
           />
           <button
@@ -235,7 +235,7 @@ export function BairrosPage() {
         {/* Chips rápidos dos bairros mais citados */}
         <div className="flex flex-col gap-2">
           <span className="font-label text-[11px] uppercase tracking-wider text-slate-500">
-            Ou toque em um bairro de Natal:
+            Ou toque em um bairro de Campinas:
           </span>
           <div className="flex gap-1.5 overflow-x-auto pb-1 sm:flex-wrap sm:overflow-visible">
             {qParam && (
@@ -291,7 +291,7 @@ export function BairrosPage() {
               </div>
               {!loadingPedidos && (
                 <SourceNumber
-                  href={saplLinks.materiasPorEmenta(qParam, 5)}
+                  href={saplLinks.materiasPorEmenta(qParam, SAPL_TIPO.IND)}
                   title={`Conferir busca por "${qParam}" no SAPL oficial`}
                   className="font-headline text-headline-md font-bold text-blue-700 shrink-0"
                 >
@@ -412,7 +412,7 @@ export function BairrosPage() {
             </p>
           </div>
           <SourceNumber
-            href={qParam ? saplLinks.materiasPorEmenta(qParam, 5) : saplLinks.materiasPorTipo(5)}
+            href={qParam ? saplLinks.materiasPorEmenta(qParam, SAPL_TIPO.IND) : saplLinks.materiasPorTipo(SAPL_TIPO.IND)}
             title="Conferir pedidos no SAPL oficial"
             className="font-mono text-mono-sm text-slate-500 shrink-0"
             iconClassName="w-3.5 h-3.5"

@@ -260,6 +260,7 @@ export interface Votacao {
   nao: number;
   abstencoes: number;
   observacao: string;
+  votos_sim_ids?: number[];
   votos_contrarios_ids: number[];
   abstencoes_ids: number[];
   presentes_ordem_dia_ids: number[];
