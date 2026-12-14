@@ -32,6 +32,7 @@ import {
   tipoSimples,
 } from '../lib/format';
 import { GRUPOS_VISUAL, partyHeaderBg } from '../lib/grupoColors';
+import { trackMetaCustom } from '../lib/metaPixel';
 import type { GrupoSlug, PropostaItem, ResumoData, Sessao, Vereador, Votacao } from '../types/dados';
 import { Avatar } from '../components/Avatar';
 import { Badge } from '../components/Badge';
@@ -120,6 +121,17 @@ export function VereadorPerfilPage() {
 
   const vereadoresMap = useMemo(() => new Map(vereadores.map((v) => [v.id, v])), [vereadores]);
   const vereador = vereadoresMap.get(parlId);
+
+  useEffect(() => {
+    if (!vereador) return;
+    document.title = `${vereador.nome} (${vereador.partido}) — Radar Político Campinas`;
+    trackMetaCustom('VereadorView', {
+      vereador_id: vereador.id,
+      vereador_nome: vereador.nome,
+      partido: vereador.partido,
+      ativo: vereador.ativo,
+    });
+  }, [vereador]);
 
   const sessoesOrdinarias = useMemo(() => {
     return sessoes

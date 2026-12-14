@@ -16,6 +16,7 @@ import {
 } from 'lucide-react';
 import { loadEmendas } from '../lib/dataLoader';
 import { formatCurrency, formatDate, formatNumber } from '../lib/format';
+import { trackMetaCustom } from '../lib/metaPixel';
 import type { EmendasData } from '../types/dados';
 import { Badge } from '../components/Badge';
 
@@ -144,6 +145,18 @@ export function EmendaDetalhePage() {
       totalMetas: totalMetasPix + totalItensParceria,
     };
   }, [data, decodedCodigo]);
+
+  useEffect(() => {
+    if (!detalhes) return;
+    document.title = `Emenda ${detalhes.codigoEmenda || decodedCodigo} (${detalhes.autor}) — Radar Político Campinas`;
+    trackMetaCustom('EmendaView', {
+      codigo_emenda: detalhes.codigoEmenda || decodedCodigo,
+      autor: detalhes.autor,
+      ano: detalhes.ano,
+      funcao: detalhes.funcao,
+      valor_recebido: detalhes.totalRecebidoCampinas,
+    });
+  }, [detalhes, decodedCodigo]);
 
   if (loading) {
     return (

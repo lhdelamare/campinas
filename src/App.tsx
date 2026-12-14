@@ -1,5 +1,5 @@
-import { useEffect, useState } from 'react';
-import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom';
+import { useEffect, useRef, useState } from 'react';
+import { BrowserRouter, Navigate, Route, Routes, useLocation } from 'react-router-dom';
 import { Layout } from './components/Layout';
 import { HomePage } from './pages/HomePage';
 import { VereadoresPage } from './pages/VereadoresPage';
@@ -15,6 +15,21 @@ import { EmendasPage } from './pages/EmendasPage';
 import { EmendaDetalhePage } from './pages/EmendaDetalhePage';
 import { AdminPage } from './pages/AdminPage';
 import { loadIndex } from './lib/dataLoader';
+import { trackRouteVisit } from './lib/metaPixel';
+
+function MetaPixelTracker() {
+  const { pathname, search, hash } = useLocation();
+  const lastTrackedRef = useRef<string>('');
+
+  useEffect(() => {
+    const key = `${pathname}${search}${hash}`;
+    if (lastTrackedRef.current === key) return;
+    lastTrackedRef.current = key;
+    trackRouteVisit(pathname, search, hash);
+  }, [pathname, search, hash]);
+
+  return null;
+}
 
 export function App() {
   const [updatedAt, setUpdatedAt] = useState<string | undefined>(undefined);
@@ -27,6 +42,7 @@ export function App() {
 
   return (
     <BrowserRouter>
+      <MetaPixelTracker />
       <Layout updatedAt={updatedAt}>
         <Routes>
           <Route path="/" element={<HomePage />} />
