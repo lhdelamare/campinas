@@ -6,6 +6,7 @@ import {
   ExternalLink,
   FileText,
   Home,
+  Landmark,
   MapPin,
   Scale,
   Search,
@@ -25,6 +26,7 @@ const NAV_ITEMS = [
   { to: '/', label: 'Início', icon: Home, end: true },
   { to: '/vereadores', label: 'Vereadores', icon: Users, end: false },
   { to: '/gastos', label: 'Gastos', icon: Wallet, end: false },
+  { to: '/emendas', label: 'Emendas', icon: Landmark, end: false },
   { to: '/bairros', label: 'Bairros', icon: MapPin, end: false },
   { to: '/projetos', label: 'Propostas', icon: FileText, end: false },
   { to: '/votacoes', label: 'Votações', icon: Scale, end: false },
@@ -220,7 +222,7 @@ export function Layout({ children, updatedAt }: LayoutProps) {
                 to={item.to}
                 end={item.end}
                 className={({ isActive }) =>
-                  `px-3.5 py-2 rounded-full font-label text-label-md transition-colors ${
+                  `px-3 py-2 rounded-full font-label text-label-sm transition-colors ${
                     isActive
                       ? 'bg-slate-900 text-white'
                       : 'text-slate-700 hover:bg-slate-100 hover:text-slate-950'
@@ -247,7 +249,12 @@ export function Layout({ children, updatedAt }: LayoutProps) {
             </p>
             <p className="font-mono text-mono-sm text-slate-500 tabular-nums">
               Sem notas, rankings subjetivos ou opiniões · Navegue por todos os dados aqui ou consulte a fonte oficial
-              {updatedAt ? ` · Atualizado em ${formatDateTime(updatedAt)}` : ''}
+              {updatedAt && (
+                <>
+                  <br />
+                  Atualizado em {formatDateTime(updatedAt)}
+                </>
+              )}
             </p>
             <p className="font-body text-[13px] text-slate-600 pt-1">
               Desenvolvido por um cidadão de Campinas baseado no projeto de Gabriel Damasceno{' '}

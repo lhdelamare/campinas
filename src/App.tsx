@@ -11,6 +11,8 @@ import { VotacoesPage } from './pages/VotacoesPage';
 import { SessoesPage } from './pages/SessoesPage';
 import { SessaoDetalhePage } from './pages/SessaoDetalhePage';
 import { GastosPage } from './pages/GastosPage';
+import { EmendasPage } from './pages/EmendasPage';
+import { EmendaDetalhePage } from './pages/EmendaDetalhePage';
 import { AdminPage } from './pages/AdminPage';
 import { loadIndex } from './lib/dataLoader';
 
@@ -37,6 +39,8 @@ export function App() {
           <Route path="/sessoes" element={<SessoesPage />} />
           <Route path="/sessoes/:id" element={<SessaoDetalhePage />} />
           <Route path="/gastos" element={<GastosPage />} />
+          <Route path="/emendas" element={<EmendasPage />} />
+          <Route path="/emendas/:codigo" element={<EmendaDetalhePage />} />
           <Route path="/admin-campinas" element={<AdminPage />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>

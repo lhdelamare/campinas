@@ -301,6 +301,7 @@ export function AdminPage() {
                 { name: 'vereadores.json', sizeKb: 98, updatedAt: metadata?.atualizado_em ?? '', url: '/data/gestoes/leg-19/vereadores.json' },
                 { name: 'gastos.json', sizeKb: 98, updatedAt: metadata?.atualizado_em ?? '', url: '/data/gestoes/leg-19/gastos.json' },
                 { name: 'gastos_detalhe.json', sizeKb: 1923, updatedAt: metadata?.atualizado_em ?? '', url: '/data/gestoes/leg-19/gastos_detalhe.json' },
+                { name: 'emendas.json', sizeKb: 1174, updatedAt: metadata?.atualizado_em ?? '', url: '/data/gestoes/leg-19/emendas.json' },
                 { name: 'sessoes.json', sizeKb: 148, updatedAt: metadata?.atualizado_em ?? '', url: '/data/gestoes/leg-19/sessoes.json' },
                 { name: 'votacoes.json', sizeKb: 2026, updatedAt: metadata?.atualizado_em ?? '', url: '/data/gestoes/leg-19/votacoes.json' },
                 { name: 'pedidos_repetidos.json', sizeKb: 1380, updatedAt: metadata?.atualizado_em ?? '', url: '/data/gestoes/leg-19/pedidos_repetidos.json' },

@@ -7,6 +7,7 @@ import {
   ChevronDown,
   ChevronUp,
   ExternalLink,
+  Landmark,
   MapPin,
   Repeat2,
   Scale,
@@ -421,6 +422,120 @@ export function HomePage() {
                 className="inline-flex items-center justify-between gap-2 px-4 py-2.5 rounded-full bg-blue-50 hover:bg-blue-100/80 font-label text-[13.5px] font-semibold text-[#1D63DC] transition-colors"
               >
                 <span>Ver ranking dos 33 vereadores e assessores</span>
+                <ArrowRight className="w-4 h-4" />
+              </Link>
+            </article>
+          </div>
+        </section>
+      )}
+
+      {/* 2B. RESUMO DE EMENDAS PARLAMENTARES RECEBIDAS POR CAMPINAS */}
+      {resumo.emendas_resumo && (
+        <section
+          id="emendas"
+          aria-labelledby="emendas-home-heading"
+          className="flex flex-col gap-5 pt-8 border-t border-slate-200/80"
+        >
+          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-3">
+            <div className="flex flex-col gap-1">
+              <span className="font-label text-[11px] font-bold uppercase tracking-[0.12em] text-slate-500">
+                Portal da Transparência Federal · Transferegov · SAPL Campinas
+              </span>
+              <h2
+                id="emendas-home-heading"
+                className="font-headline text-[26px] sm:text-[32px] leading-tight font-bold text-slate-950 flex items-center gap-2.5"
+              >
+                <Landmark className="w-6 h-6 text-emerald-700 shrink-0" />
+                <span>Emendas parlamentares recebidas por Campinas</span>
+              </h2>
+              <p className="font-body text-[15px] text-slate-600 max-w-2xl">
+                Recursos federais enviados por deputados e senadores para Campinas (incluindo Emendas Pix e parcerias da
+                saúde) e emendas impositivas municipais dos vereadores.
+              </p>
+            </div>
+            <Link
+              to="/emendas"
+              className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-emerald-700 hover:bg-emerald-800 text-white font-label text-[13.5px] font-semibold transition-colors shrink-0 w-fit"
+            >
+              <span>Explorar todas as emendas</span>
+              <ArrowRight className="w-4 h-4" />
+            </Link>
+          </div>
+
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-4 items-stretch">
+            <div className="lg:col-span-7 grid grid-cols-2 gap-3">
+              <Link
+                to="/emendas"
+                className="col-span-2 bg-emerald-950 text-white rounded-3xl p-5 sm:p-6 flex flex-col justify-between gap-1 hover:bg-emerald-900 transition-colors"
+              >
+                <span className="font-label text-[11px] uppercase tracking-wider text-emerald-300">
+                  Emendas federais recebidas em Campinas (2025–2026)
+                </span>
+                <span className="font-headline text-[30px] sm:text-[36px] font-bold tabular-nums leading-tight">
+                  {formatCurrency(resumo.emendas_resumo.total_federal_2025_2026)}
+                </span>
+                <span className="font-body text-[13px] text-emerald-100/80">
+                  {formatNumber(resumo.emendas_resumo.qtd_repasses_2025_2026)} repasses pagos · Histórico 2014–2026:{' '}
+                  {formatCurrencyCompact(resumo.emendas_resumo.total_federal_historico)}
+                </span>
+              </Link>
+
+              <div className="bg-blue-50/70 border border-blue-200/80 rounded-2xl p-4 flex flex-col gap-0.5">
+                <span className="font-label text-[11px] uppercase tracking-wider text-blue-800">Emendas Pix</span>
+                <span className="font-headline text-[21px] font-bold text-blue-950 tabular-nums">
+                  {formatCurrencyCompact(resumo.emendas_resumo.total_pix_2025_2026)}
+                </span>
+                <span className="font-body text-[11.5px] text-blue-900/75">
+                  {resumo.emendas_resumo.qtd_pix_2025_2026} planos (2025–2026)
+                </span>
+              </div>
+
+              <div className="bg-amber-50/70 border border-amber-200/80 rounded-2xl p-4 flex flex-col gap-0.5">
+                <span className="font-label text-[11px] uppercase tracking-wider text-amber-900">
+                  Impositivas municipais
+                </span>
+                <span className="font-headline text-[21px] font-bold text-amber-950 tabular-nums">
+                  {formatNumber(resumo.emendas_resumo.qtd_municipais_impositivas)}
+                </span>
+                <span className="font-body text-[11.5px] text-amber-900/75">Emendas dos vereadores no SAPL</span>
+              </div>
+            </div>
+
+            <article className="lg:col-span-5 bg-white border border-slate-200/90 rounded-3xl p-5 sm:p-6 shadow-sm flex flex-col justify-between gap-4">
+              <div className="flex flex-col gap-3">
+                <div className="flex items-baseline justify-between gap-2">
+                  <h3 className="font-headline text-[17px] font-bold text-slate-900">
+                    Quem mais enviou verbas federais
+                  </h3>
+                  <span className="font-mono text-[11.5px] text-slate-500">Top 5 (2025–2026)</span>
+                </div>
+
+                <div className="flex flex-col divide-y divide-slate-100">
+                  {resumo.emendas_resumo.top_autores_federais_2025_2026.map((item, idx) => (
+                    <Link
+                      key={item.autor}
+                      to="/emendas"
+                      className="py-2.5 flex items-center justify-between gap-2 hover:bg-slate-50 -mx-2 px-2 rounded-xl transition-colors"
+                    >
+                      <span className="flex items-center gap-2 min-w-0">
+                        <span className="font-mono text-[11.5px] font-bold text-slate-400 w-5">{idx + 1}º</span>
+                        <span className="font-body text-[14px] font-semibold text-slate-900 truncate">
+                          {item.autor}
+                        </span>
+                      </span>
+                      <span className="font-mono text-[13px] font-bold text-emerald-800 tabular-nums shrink-0">
+                        {formatCurrency(item.total)}
+                      </span>
+                    </Link>
+                  ))}
+                </div>
+              </div>
+
+              <Link
+                to="/emendas"
+                className="inline-flex items-center justify-between gap-2 px-4 py-2.5 rounded-full bg-emerald-50 hover:bg-emerald-100/80 font-label text-[13.5px] font-semibold text-emerald-800 transition-colors"
+              >
+                <span>Ver Emendas Pix, parcerias e impositivas</span>
                 <ArrowRight className="w-4 h-4" />
               </Link>
             </article>

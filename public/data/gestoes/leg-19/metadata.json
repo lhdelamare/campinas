@@ -1,6 +1,6 @@
 {
   "gestao_id": "leg-19",
-  "atualizado_em": "2026-12-13T19:53:20-03:00",
+  "atualizado_em": "2026-12-14T08:46:31-03:00",
   "fonte_oficial": "https://sapl.campinas.sp.leg.br/api/",
   "portal_camara": "https://www.campinas.sp.leg.br/",
   "nota_metodologica": "100% dados oficiais da API REST do SAPL da Câmara Municipal de Campinas. Todas as propostas de 2025 e 2026 são classificadas com a mesma regra determinística em 5 grupos (Pedidos de melhoria nos bairros, Perguntas e cobranças, Homenagens, Propostas de lei e Outros). Votações nominais exibem o voto individual registrado no painel eletrônico do SAPL; votações simbólicas exibem o placar oficial e a lista de presença na Ordem do Dia.",
@@ -64,6 +64,27 @@
     "total_pares_repetidos_3plus": 1494
   },
   "historico_sincronizacoes": [
+    {
+      "timestamp": "2026-12-14T08:46:31-03:00",
+      "sessoes": 270,
+      "materias": 31952,
+      "votacoes": 1895,
+      "divergentes_identificadas": "154/208"
+    },
+    {
+      "timestamp": "2026-12-14T08:40:39-03:00",
+      "sessoes": 270,
+      "materias": 31952,
+      "votacoes": 1895,
+      "divergentes_identificadas": "154/208"
+    },
+    {
+      "timestamp": "2026-12-14T08:32:54-03:00",
+      "sessoes": 270,
+      "materias": 31952,
+      "votacoes": 1895,
+      "divergentes_identificadas": "154/208"
+    },
     {
       "timestamp": "2026-12-13T19:53:20-03:00",
       "sessoes": 270,

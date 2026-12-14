@@ -1,0 +1,18 @@
+{
+  "coletado_em": "2026-12-14T11:40:10.214909+00:00",
+  "duracao_segundos": 8.3,
+  "fontes": {
+    "cgu_portal_transparencia": "https://dadosabertos-download.cgu.gov.br/PortalDaTransparencia/saida/emendas-parlamentares/EmendasParlamentares.zip",
+    "transferegov_especiais": "https://api.transferegov.gestao.gov.br/transferenciasespeciais",
+    "dados_abertos_sp_sgri": "https://dadosabertos.sp.gov.br/dataset/4c5d26af-c246-48d9-a726-613d6051493c/resource/0d03a6d3-7bb3-45a5-924b-f5233462f346/download/convenios-sgri-com-municipios.csv"
+  },
+  "contagens": {
+    "cgu_diretas": 68,
+    "cgu_favorecidos": 1864,
+    "cgu_parcerias": 97,
+    "cgu_planos_pix": 56,
+    "cgu_convenios": 51,
+    "transferegov_pix": 51,
+    "sp_sgri_convenios": 3
+  }
+}

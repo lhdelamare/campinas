@@ -1,4 +1,5 @@
 import type {
+  EmendasData,
   GastosData,
   GrupoSlug,
   IndexData,
@@ -85,6 +86,10 @@ export function loadGastos(gestao = GESTAO_ATUAL): Promise<GastosData> {
 
 export function loadGastosDetalhe(gestao = GESTAO_ATUAL): Promise<Record<string, VereadorGastoDetalhe>> {
   return fetchJsonCached<Record<string, VereadorGastoDetalhe>>(`/data/gestoes/${gestao}/gastos_detalhe.json`);
+}
+
+export function loadEmendas(gestao = GESTAO_ATUAL): Promise<EmendasData> {
+  return fetchJsonCached<EmendasData>(`/data/gestoes/${gestao}/emendas.json`);
 }
 
 /**

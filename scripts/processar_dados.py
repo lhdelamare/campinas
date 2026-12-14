@@ -24,6 +24,7 @@ LEGISLATURA_NUM = 19
 SAPL_BASE = "https://sapl.campinas.sp.leg.br"
 TRANSP_BASE = "https://transparencia.campinas.sp.leg.br"
 PORTAL_CAMARA = "https://www.campinas.sp.leg.br/"
+EMENDAS_DIR = ROOT / "data" / "emendas"
 
 OUT_DIR = PUBLIC_DATA_DIR / "gestoes" / GESTAO_ID
 GRUPOS_DIR = OUT_DIR / "grupos"
@@ -1161,6 +1162,347 @@ def process_transparencia(vereadores_out: list, parlamentares_raw: dict, now_iso
     return gastos_out, detalhe_out, gastos_resumo_home, gastos_by_parl_summary
 
 
+def load_emenda_raw(name: str):
+    p = EMENDAS_DIR / name
+    if not p.exists():
+        return []
+    with open(p, "r", encoding="utf-8") as f:
+        return json.load(f)
+
+
+def process_emendas(
+    vereadores_out: list[dict],
+    todas_mat: list[dict],
+    autores_raw: dict,
+    autor_to_parl: dict,
+    now_iso: str,
+):
+    """Consolida emendas federais (CGU + Transferegov), estaduais (SP) e municipais impositivas (SAPL)."""
+    cgu_fav = load_emenda_raw("cgu_favorecidos_campinas.json")
+    cgu_diretas = load_emenda_raw("cgu_emendas_diretas_campinas.json")
+    cgu_parcerias = load_emenda_raw("cgu_parcerias_campinas.json")
+    cgu_planos_pix = load_emenda_raw("cgu_planos_pix_campinas.json")
+    cgu_convenios = load_emenda_raw("cgu_convenios_campinas.json")
+    tg_pix = load_emenda_raw("transferegov_pix_campinas.json")
+    sp_conv = load_emenda_raw("sp_convenios_campinas.json")
+
+    if not cgu_fav and not tg_pix and not sp_conv:
+        return None, None, {}
+
+    # 1. Federal — repasses por favorecido (CGU)
+    repasses_clean = []
+    por_ano_map = defaultdict(lambda: {"ano": 0, "total_recebido": 0.0, "qtd_repasses": 0, "autores": set()})
+    total_geral = 0.0
+    total_25_26 = 0.0
+    total_2025 = 0.0
+    total_2026 = 0.0
+    qtd_25_26 = 0
+    autores_25_26_tot = defaultdict(lambda: {"autor": "", "total": 0.0, "qtd": 0})
+    areas_25_26_tot = defaultdict(float)
+    favs_25_26 = set()
+
+    for r in cgu_fav:
+        val = round(float(r.get("valor_recebido") or 0.0), 2)
+        if val <= 0:
+            continue
+        ano = int(r.get("ano") or 0)
+        mes = int(r.get("mes") or 0)
+        autor = (r.get("autor") or "Sem informação").strip()
+        funcao = (r.get("funcao") or "Não informada").strip()
+        fav = (r.get("favorecido") or "").strip()
+
+        total_geral += val
+        if ano:
+            pa = por_ano_map[ano]
+            pa["ano"] = ano
+            pa["total_recebido"] += val
+            pa["qtd_repasses"] += 1
+            if autor and autor != "Sem informação":
+                pa["autores"].add(autor)
+
+        if ano in (2025, 2026):
+            total_25_26 += val
+            qtd_25_26 += 1
+            if ano == 2025:
+                total_2025 += val
+            else:
+                total_2026 += val
+            if autor and autor != "Sem informação":
+                a_st = autores_25_26_tot[autor]
+                a_st["autor"] = autor
+                a_st["total"] += val
+                a_st["qtd"] += 1
+            areas_25_26_tot[funcao] += val
+            if fav:
+                favs_25_26.add(fav)
+
+        repasses_clean.append({
+            "codigo_emenda": r.get("codigo_emenda") or "",
+            "ano_emenda": int(r.get("ano_emenda") or ano),
+            "ano": ano,
+            "mes": mes,
+            "autor": autor,
+            "tipo": r.get("tipo") or "",
+            "funcao": funcao,
+            "subfuncao": r.get("subfuncao") or "",
+            "acao": r.get("acao") or "",
+            "favorecido": fav,
+            "natureza_juridica": r.get("natureza_juridica") or "",
+            "valor_recebido": val,
+        })
+
+    repasses_clean.sort(key=lambda x: (x["ano"], x["mes"], x["valor_recebido"]), reverse=True)
+
+    por_ano_list = [
+        {
+            "ano": ano,
+            "total_recebido": round(v["total_recebido"], 2),
+            "qtd_repasses": v["qtd_repasses"],
+            "qtd_autores": len(v["autores"]),
+        }
+        for ano, v in sorted(por_ano_map.items(), reverse=True)
+    ]
+
+    # 2. Federal — Emendas Pix: unir Transferegov (status, empenhado, impedimento, custeio/invest.) + CGU (objeto detalhado)
+    cgu_pix_by_plano = {}
+    cgu_pix_by_emenda = {}
+    for cp in cgu_planos_pix:
+        pa_raw = (cp.get("plano_acao") or "").split("/")[0].strip()
+        if pa_raw:
+            cgu_pix_by_plano.setdefault(pa_raw, []).append(cp)
+        ce = (cp.get("codigo_emenda") or "").strip()
+        if ce:
+            cgu_pix_by_emenda.setdefault(ce, []).append(cp)
+
+    pix_merged = []
+    seen_cod_plano = set()
+    for tp in tg_pix:
+        cod_pa = (tp.get("codigo_plano_acao") or "").strip()
+        cod_em_raw = (tp.get("codigo_emenda") or "").strip()
+        cod_em = cod_em_raw.split("-")[0].strip() if cod_em_raw else ""
+        seen_cod_plano.add(cod_pa)
+        matches = cgu_pix_by_plano.get(cod_pa) or cgu_pix_by_emenda.get(cod_em) or []
+        objetos = []
+        sit_pt = ""
+        for m in matches:
+            obj = (m.get("objeto") or "").strip()
+            if obj and obj not in objetos:
+                objetos.append(obj)
+            if not sit_pt and m.get("situacao_plano_trabalho"):
+                sit_pt = m["situacao_plano_trabalho"]
+
+        obj_cgu = " · ".join(objetos)
+        obj_exec = (tp.get("objeto_executor") or "").strip()
+        objeto_final = obj_cgu or obj_exec
+
+        pix_merged.append({
+            "codigo_plano_acao": cod_pa,
+            "codigo_emenda": cod_em,
+            "ano": int(tp.get("ano") or 0),
+            "autor": (tp.get("autor") or "").strip(),
+            "situacao": (tp.get("situacao") or "").strip(),
+            "situacao_plano_trabalho": sit_pt,
+            "motivo_impedimento": (tp.get("motivo_impedimento") or "").strip(),
+            "areas": (tp.get("areas") or "").strip(),
+            "objeto": objeto_final,
+            "valor_custeio": round(float(tp.get("valor_custeio") or 0.0), 2),
+            "valor_investimento": round(float(tp.get("valor_investimento") or 0.0), 2),
+            "valor_total": round(float(tp.get("valor_total") or 0.0), 2),
+            "valor_empenhado": round(float(tp.get("valor_empenhado") or 0.0), 2),
+            "valor_executado": tp.get("valor_executado"),
+            "valor_pendente": tp.get("valor_pendente"),
+            "data_inicio_execucao": tp.get("data_inicio_execucao"),
+            "data_fim_execucao": tp.get("data_fim_execucao"),
+            "ultima_data_empenho": tp.get("ultima_data_empenho"),
+            "metas": tp.get("metas") or [],
+            "relatorios_gestao": tp.get("relatorios_gestao") or [],
+            "pareceres": tp.get("pareceres") or [],
+        })
+
+    # Incluir eventuais planos de trabalho CGU que não vieram no Transferegov (ex.: outra entidade de Campinas)
+    for cp in cgu_planos_pix:
+        pa_raw = (cp.get("plano_acao") or "").split("/")[0].strip()
+        if pa_raw and pa_raw in seen_cod_plano:
+            continue
+        pix_merged.append({
+            "codigo_plano_acao": pa_raw,
+            "codigo_emenda": (cp.get("codigo_emenda") or "").strip(),
+            "ano": int(cp.get("ano") or 0),
+            "autor": (cp.get("autor") or "").strip(),
+            "situacao": (cp.get("situacao_plano_acao") or "").strip(),
+            "situacao_plano_trabalho": (cp.get("situacao_plano_trabalho") or "").strip(),
+            "motivo_impedimento": "",
+            "areas": "",
+            "objeto": (cp.get("objeto") or "").strip(),
+            "valor_custeio": 0.0,
+            "valor_investimento": 0.0,
+            "valor_total": round(float(cp.get("valor") or 0.0), 2),
+            "valor_empenhado": 0.0,
+            "valor_executado": None,
+            "valor_pendente": None,
+            "data_inicio_execucao": None,
+            "data_fim_execucao": None,
+            "ultima_data_empenho": None,
+            "metas": [],
+            "relatorios_gestao": [],
+            "pareceres": [],
+        })
+
+    pix_merged.sort(key=lambda x: (x["ano"], x["valor_total"]), reverse=True)
+    pix_25_26 = [p for p in pix_merged if p["ano"] in (2025, 2026)]
+    pix_total_25_26 = round(sum(p["valor_total"] for p in pix_25_26), 2)
+    pix_emp_25_26 = round(sum(p["valor_empenhado"] for p in pix_25_26), 2)
+    pix_imp_25_26 = sum(1 for p in pix_25_26 if "IMPED" in p["situacao"].upper())
+
+    parcerias_clean = sorted(
+        cgu_parcerias,
+        key=lambda x: (int(x.get("ano") or 0), float(x.get("valor") or 0.0)),
+        reverse=True,
+    )
+    parcerias_total = round(sum(float(x.get("valor") or 0.0) for x in parcerias_clean), 2)
+
+    convenios_clean = sorted(
+        cgu_convenios,
+        key=lambda x: float(x.get("valor") or 0.0),
+        reverse=True,
+    )
+
+    # 3. Municipal — Emendas Impositivas dos vereadores de Campinas (SAPL 2025–2026)
+    ver_by_id = {v["id"]: v for v in vereadores_out}
+    mun_by_parl = defaultdict(lambda: {"qtd_2025": 0, "qtd_2026": 0, "total": 0})
+    mun_itens = []
+    for m in todas_mat:
+        if m.get("tipo") not in (45, 46, 52):
+            continue
+        ano_m = int(m.get("ano") or 0)
+        auts = m.get("autores") or []
+        parl_id = None
+        autor_nome = ""
+        for aid in auts:
+            if aid in autor_to_parl and autor_to_parl[aid] in ver_by_id:
+                parl_id = autor_to_parl[aid]
+                autor_nome = ver_by_id[parl_id]["nome"]
+                break
+            elif aid in autores_raw and not autor_nome:
+                autor_nome = autores_raw[aid].get("nome") or ""
+
+        if parl_id is not None:
+            st_p = mun_by_parl[parl_id]
+            st_p["total"] += 1
+            if ano_m == 2025:
+                st_p["qtd_2025"] += 1
+            elif ano_m == 2026:
+                st_p["qtd_2026"] += 1
+
+        mun_itens.append({
+            "id": m["id"],
+            "titulo": m.get("__str__") or f"Emenda Impositiva {m.get('numero', '')}/{ano_m}",
+            "ano": ano_m,
+            "data": m.get("data_apresentacao"),
+            "ementa": (m.get("ementa") or "").strip(),
+            "autor_nome": autor_nome or "Câmara Municipal",
+            "parl_id": parl_id,
+            "url_sapl": f"{SAPL_BASE}/materia/{m['id']}",
+        })
+
+    mun_itens.sort(key=lambda x: (x.get("data") or "", x["id"]), reverse=True)
+    mun_por_vereador = []
+    emendas_mun_by_parl = {}
+    for pid, st_p in mun_by_parl.items():
+        v = ver_by_id[pid]
+        mun_por_vereador.append({
+            "id": pid,
+            "nome": v["nome"],
+            "partido": v["partido"],
+            "foto": v["foto"],
+            "ativo": v["ativo"],
+            "qtd_2025": st_p["qtd_2025"],
+            "qtd_2026": st_p["qtd_2026"],
+            "total": st_p["total"],
+        })
+        emendas_mun_by_parl[pid] = st_p["total"]
+    mun_por_vereador.sort(key=lambda x: (-x["total"], x["nome"]))
+
+    # 4. Estadual SP (Convênios SGRI / Emendas)
+    sp_clean = sorted(sp_conv, key=lambda x: (int(x.get("ano") or 0), float(x.get("valor_estado") or 0.0)), reverse=True)
+    sp_total = round(sum(float(x.get("valor_estado") or 0.0) for x in sp_clean), 2)
+
+    top_autores_25_26 = sorted(
+        [
+            {"autor": k, "total": round(v["total"], 2), "qtd": v["qtd"]}
+            for k, v in autores_25_26_tot.items()
+        ],
+        key=lambda x: -x["total"],
+    )
+    top_areas_25_26 = sorted(
+        [{"funcao": k, "total": round(v, 2)} for k, v in areas_25_26_tot.items()],
+        key=lambda x: -x["total"],
+    )
+
+    emendas_out = {
+        "atualizado_em": now_iso,
+        "fontes": {
+            "cgu_portal_transparencia": "https://portaldatransparencia.gov.br/emendas",
+            "transferegov_especiais": "https://api-publica.transferegov.gestao.gov.br/",
+            "prefeitura_emendas_impositivas": "https://emendasimpositivas.campinas.sp.gov.br/",
+            "transparencia_sp_emendas": "https://www.transparencia.sp.gov.br/Home/EmendasParlamentares",
+            "sapl_campinas": f"{SAPL_BASE}/",
+        },
+        "federal": {
+            "totais": {
+                "total_recebido_geral": round(total_geral, 2),
+                "total_recebido_2025_2026": round(total_25_26, 2),
+                "total_recebido_2025": round(total_2025, 2),
+                "total_recebido_2026": round(total_2026, 2),
+                "qtd_repasses_geral": len(repasses_clean),
+                "qtd_repasses_2025_2026": qtd_25_26,
+                "qtd_autores_2025_2026": len(autores_25_26_tot),
+                "qtd_favorecidos_2025_2026": len(favs_25_26),
+                "pix_total_indicado_2025_2026": pix_total_25_26,
+                "pix_total_empenhado_2025_2026": pix_emp_25_26,
+                "pix_qtd_2025_2026": len(pix_25_26),
+                "pix_impedidas_2025_2026": pix_imp_25_26,
+                "parcerias_total": parcerias_total,
+                "parcerias_qtd": len(parcerias_clean),
+            },
+            "por_ano": por_ano_list,
+            "repasses": repasses_clean,
+            "diretas": cgu_diretas,
+            "pix_planos": pix_merged,
+            "parcerias": parcerias_clean,
+            "convenios": convenios_clean,
+        },
+        "municipal": {
+            "total_emendas": len(mun_itens),
+            "total_individuais_vereadores": sum(x["total"] for x in mun_por_vereador),
+            "por_vereador": mun_por_vereador,
+            "itens": mun_itens,
+            "portal_execucao_url": "https://emendasimpositivas.campinas.sp.gov.br/",
+        },
+        "estadual": {
+            "total_convenios_abertos": sp_total,
+            "qtd_convenios_abertos": len(sp_clean),
+            "convenios": sp_clean,
+            "portal_oficial_url": "https://www.transparencia.sp.gov.br/Home/EmendasParlamentares",
+            "dados_abertos_url": "https://dadosabertos.sp.gov.br/",
+        },
+    }
+
+    emendas_resumo_home = {
+        "total_federal_2025_2026": round(total_25_26, 2),
+        "total_federal_historico": round(total_geral, 2),
+        "qtd_repasses_2025_2026": qtd_25_26,
+        "qtd_pix_2025_2026": len(pix_25_26),
+        "total_pix_2025_2026": pix_total_25_26,
+        "qtd_parcerias": len(parcerias_clean),
+        "qtd_municipais_impositivas": len(mun_itens),
+        "top_autores_federais_2025_2026": top_autores_25_26[:5],
+        "top_areas_2025_2026": top_areas_25_26[:4],
+    }
+
+    return emendas_out, emendas_resumo_home, emendas_mun_by_parl
+
+
 def main():
     now_iso = datetime.now(timezone.utc).astimezone().isoformat(timespec="seconds")
     print("=== Processando dados oficiais da 19ª Legislatura (Campinas-SP) ===", flush=True)
@@ -1869,6 +2211,13 @@ def main():
         if v["id"] in gastos_by_parl_summary:
             v["gastos"] = gastos_by_parl_summary[v["id"]]
 
+    emendas_out, emendas_resumo_home, emendas_mun_by_parl = process_emendas(
+        vereadores_out, todas_mat, autores_raw, autor_to_parl, now_iso
+    )
+    for v in vereadores_out:
+        if v["id"] in emendas_mun_by_parl:
+            v["emendas_impositivas_qtd"] = emendas_mun_by_parl[v["id"]]
+
     bairros_resumo = []
     for bairro, cnt in bairro_counts.most_common(60):
         bairros_resumo.append({
@@ -2018,6 +2367,7 @@ def main():
         "votacoes_destaque": [v for v in votacoes_out if v["divergente"]][:12],
         "partidos_ativos": sorted(Counter(v["partido"] for v in vereadores_ativos).items(), key=lambda x: (-x[1], x[0])),
         "gastos_resumo": gastos_resumo_home,
+        "emendas_resumo": emendas_resumo_home,
     }
 
     meta_path = OUT_DIR / "metadata.json"
@@ -2069,6 +2419,8 @@ def main():
         write_out(OUT_DIR / "gastos.json", gastos_out)
     if gastos_detalhe_out is not None:
         write_out(OUT_DIR / "gastos_detalhe.json", gastos_detalhe_out)
+    if emendas_out is not None:
+        write_out(OUT_DIR / "emendas.json", emendas_out)
     for g in GRUPOS_DEFINICAO:
         slug = g["slug"]
         write_out(GRUPOS_DIR / f"{slug}.json", grupos_items[slug])

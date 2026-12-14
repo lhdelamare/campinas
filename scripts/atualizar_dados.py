@@ -47,6 +47,7 @@ def main():
     if args.mode in ("incremental", "full"):
         run_step([sys.executable, str(SCRIPTS_DIR / "coletar_sapl.py"), "--mode", args.mode])
         run_step([sys.executable, str(SCRIPTS_DIR / "coletar_transparencia.py"), "--mode", args.mode])
+        run_step([sys.executable, str(SCRIPTS_DIR / "coletar_emendas.py")])
 
     run_step([sys.executable, str(SCRIPTS_DIR / "processar_dados.py")])
     print(f"\n=== Sincronização ({args.mode}) finalizada com sucesso em {time.time() - t0:.1f}s ===", flush=True)

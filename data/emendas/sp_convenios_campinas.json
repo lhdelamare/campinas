@@ -1,0 +1,44 @@
+[
+  {
+    "demanda": "6780",
+    "ano": 2020,
+    "portfolio": "INFRAESTRUTURA URBANA",
+    "obra": "INFRAESTRUTURA URBANA",
+    "demandante": "PREFEITURA MUNICIPAL DE CAMPINAS",
+    "origem": "Delegado Bruno Lima - PP - 2020.031.18129",
+    "origem_tipo": "Emenda LOA",
+    "valor_estado": 500000.0,
+    "valor_demanda": 1029044.53,
+    "data_assinatura": "28/01/2022",
+    "convenio": "100010/2022",
+    "processo": "SDR-PRC-2022-00044-DM"
+  },
+  {
+    "demanda": "11281",
+    "ano": 2021,
+    "portfolio": "INFRAESTRUTURA URBANA",
+    "obra": "INFRAESTRUTURA URBANA",
+    "demandante": "PREFEITURA MUNICIPAL DE CAMPINAS",
+    "origem": "Thiago Auricchio - PL - 2021.092.24685",
+    "origem_tipo": "Transferência Voluntária",
+    "valor_estado": 200000.0,
+    "valor_demanda": 385179.26,
+    "data_assinatura": "30/06/2022",
+    "convenio": "102495/2022",
+    "processo": "SDR-PRC-2022-01106-DM"
+  },
+  {
+    "demanda": "34275",
+    "ano": 2022,
+    "portfolio": "AQUISIÇÃO DE MÁQUINAS OU EQUIPAMENTOS",
+    "obra": "-",
+    "demandante": "PREFEITURA MUNICIPAL DE CAMPINAS",
+    "origem": "CARLOS SAMPAIO - PSDB - 2021.110.32749",
+    "origem_tipo": "Transferência Voluntária",
+    "valor_estado": 870666.68,
+    "valor_demanda": 870666.68,
+    "data_assinatura": "30/06/2022",
+    "convenio": "102496/2022",
+    "processo": "SDR-PRC-2022-02211-DM"
+  }
+]
