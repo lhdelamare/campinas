@@ -40,7 +40,7 @@ import { SourceNumber } from '../components/SourceNumber';
 import { VereadorGastosSection } from '../components/VereadorGastosSection';
 import { VotacaoCard } from '../components/VotacaoCard';
 
-type VoteFilter = 'declarados' | 'contrario' | 'abstencao' | 'presente' | 'ausente';
+type VoteFilter = 'sim' | 'contrario' | 'abstencao' | 'declarados' | 'presente' | 'ausente';
 
 const VALID_GRUPOS: GrupoSlug[] = [
   'melhorias_bairros',
@@ -137,6 +137,7 @@ export function VereadorPerfilPage() {
   }, [sessoes, parlId]);
 
   const votacoesFiltradas = useMemo(() => {
+    const sim = votacoes.filter((v) => (v.votos_sim_ids ?? []).includes(parlId));
     const contrarios = votacoes.filter((v) => v.votos_contrarios_ids.includes(parlId));
     const abstencoes = votacoes.filter((v) => v.abstencoes_ids.includes(parlId));
     const declarados = votacoes.filter(
@@ -146,17 +147,19 @@ export function VereadorPerfilPage() {
     const ausentes = votacoes.filter((v) => !v.presentes_ordem_dia_ids.includes(parlId));
 
     const map: Record<VoteFilter, Votacao[]> = {
-      declarados,
+      sim,
       contrario: contrarios,
       abstencao: abstencoes,
+      declarados,
       presente: presentes,
       ausente: ausentes,
     };
     return {
       counts: {
-        declarados: declarados.length,
+        sim: sim.length,
         contrario: contrarios.length,
         abstencao: abstencoes.length,
+        declarados: declarados.length,
         presente: presentes.length,
         ausente: ausentes.length,
       },
@@ -803,9 +806,10 @@ export function VereadorPerfilPage() {
             <div className="flex gap-1.5 overflow-x-auto pb-1 sm:flex-wrap sm:overflow-visible" role="tablist">
               {(
                 [
-                  ['declarados', `Voto contra ou abstenção (${votacoesFiltradas.counts.declarados})`],
+                  ['sim', `Votou Sim (${votacoesFiltradas.counts.sim})`],
                   ['contrario', `Votou Não (${votacoesFiltradas.counts.contrario})`],
                   ['abstencao', `Abstenção (${votacoesFiltradas.counts.abstencao})`],
+                  ['declarados', `Voto contra ou abstenção (${votacoesFiltradas.counts.declarados})`],
                   ['presente', `Presente na votação (${votacoesFiltradas.counts.presente})`],
                   ['ausente', `Ausente na votação (${votacoesFiltradas.counts.ausente})`],
                 ] as [VoteFilter, string][]
