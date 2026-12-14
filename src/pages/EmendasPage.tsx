@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import {
   AlertTriangle,
@@ -57,6 +57,20 @@ export function EmendasPage() {
   const [verTodosAutores, setVerTodosAutores] = useState(false);
   const [verTodosFavs, setVerTodosFavs] = useState(false);
   const [repLimit, setRepLimit] = useState(25);
+  const [scrollToListaTick, setScrollToListaTick] = useState(0);
+  const repassesRef = useRef<HTMLDivElement | null>(null);
+  const rankingsRef = useRef<HTMLDivElement | null>(null);
+
+  useEffect(() => {
+    if (scrollToListaTick === 0) return;
+    const timer = window.setTimeout(() => {
+      const el = repassesRef.current;
+      if (!el) return;
+      const top = el.getBoundingClientRect().top + window.scrollY - 92;
+      window.scrollTo({ top: Math.max(0, top), behavior: 'smooth' });
+    }, 60);
+    return () => window.clearTimeout(timer);
+  }, [scrollToListaTick]);
 
   // Filtros da aba Emendas Pix (Transferegov + CGU)
   const [periodoPix, setPeriodoPix] = useState<PeriodoPix>('2025_2026');
@@ -452,7 +466,7 @@ export function EmendasPage() {
           </div>
 
           {/* 2 Rankings lado a lado: Quem mais enviou × Quem mais recebeu */}
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-5 items-start">
+          <div ref={rankingsRef} id="emendas-rankings" className="grid grid-cols-1 lg:grid-cols-2 gap-5 items-start scroll-mt-24">
             {/* Ranking de Autores */}
             <article className="bg-white border border-slate-200/90 rounded-3xl p-5 flex flex-col gap-4 shadow-[0_2px_12px_rgba(15,23,42,0.03)]">
               <div className="flex items-start justify-between gap-2">
@@ -479,8 +493,14 @@ export function EmendasPage() {
                       key={item.autor}
                       type="button"
                       onClick={() => {
-                        setAutorFed(active ? 'todos' : item.autor);
-                        setRepLimit(25);
+                        if (active) {
+                          setAutorFed('todos');
+                        } else {
+                          setAutorFed(item.autor);
+                          setFavFed('todos');
+                          setRepLimit(25);
+                          setScrollToListaTick((t) => t + 1);
+                        }
                       }}
                       className={`w-full text-left p-2.5 rounded-2xl border transition-colors ${
                         active
@@ -550,8 +570,14 @@ export function EmendasPage() {
                       key={item.favorecido}
                       type="button"
                       onClick={() => {
-                        setFavFed(active ? 'todos' : item.favorecido);
-                        setRepLimit(25);
+                        if (active) {
+                          setFavFed('todos');
+                        } else {
+                          setFavFed(item.favorecido);
+                          setAutorFed('todos');
+                          setRepLimit(25);
+                          setScrollToListaTick((t) => t + 1);
+                        }
                       }}
                       className={`w-full text-left p-2.5 rounded-2xl border transition-colors ${
                         active
@@ -639,7 +665,53 @@ export function EmendasPage() {
           )}
 
           {/* Barra de busca + filtros ativos + tabela detalhada de repasses */}
-          <div className="bg-white border border-slate-200/90 rounded-3xl p-5 flex flex-col gap-4 shadow-[0_2px_12px_rgba(15,23,42,0.03)]">
+          <div
+            ref={repassesRef}
+            id="emendas-repasses-lista"
+            className={`bg-white rounded-3xl p-5 flex flex-col gap-4 shadow-[0_2px_12px_rgba(15,23,42,0.03)] scroll-mt-24 border transition-colors ${
+              autorFed !== 'todos' || favFed !== 'todos'
+                ? 'border-blue-300 ring-2 ring-blue-100/70'
+                : 'border-slate-200/90'
+            }`}
+          >
+            {(autorFed !== 'todos' || favFed !== 'todos') && (
+              <div className="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-slate-100">
+                <div className="flex flex-col">
+                  <span className="font-label text-[10.5px] font-bold uppercase tracking-wider text-blue-700">
+                    {autorFed !== 'todos' ? 'Repasses enviados por' : 'Repasses recebidos por'}
+                  </span>
+                  <h3 className="font-headline text-[19px] font-bold text-slate-950">
+                    {autorFed !== 'todos' ? autorFed : favFed}
+                  </h3>
+                </div>
+                <div className="flex items-center gap-2">
+                  <button
+                    type="button"
+                    onClick={() => {
+                      const el = rankingsRef.current;
+                      if (!el) return;
+                      const top = el.getBoundingClientRect().top + window.scrollY - 92;
+                      window.scrollTo({ top: Math.max(0, top), behavior: 'smooth' });
+                    }}
+                    className="inline-flex items-center gap-1 px-3 py-1.5 rounded-full bg-slate-100 hover:bg-slate-200 font-label text-[12px] font-semibold text-slate-700 transition-colors"
+                  >
+                    <ChevronUp className="w-3.5 h-3.5" />
+                    <span>Voltar aos rankings</span>
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setAutorFed('todos');
+                      setFavFed('todos');
+                    }}
+                    className="inline-flex items-center gap-1 px-3 py-1.5 rounded-full bg-blue-50 hover:bg-blue-100 font-label text-[12px] font-semibold text-blue-700 transition-colors"
+                  >
+                    <X className="w-3.5 h-3.5" />
+                    <span>Limpar seleção</span>
+                  </button>
+                </div>
+              </div>
+            )}
             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
               <div className="flex items-center bg-slate-100/90 border border-transparent rounded-full px-4 py-2 focus-within:bg-white focus-within:border-slate-300 flex-1 max-w-lg transition-all">
                 <Search className="w-4 h-4 text-slate-400 shrink-0" />
